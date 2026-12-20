@@ -236,10 +236,18 @@ def main():
         cookies = []
         while time.time() < deadline:
             time.sleep(1.0)
+            ready = ""; title = ""; href = ""
             try:
-                ev = ws.call("Runtime.evaluate", {"expression": "document.title + '\\n' + location.href", "returnByValue": True}, session=sid)
-                val = ev.get("result", {}).get("value", "")
-                last_title = val.replace("\n", " | ")[:160]
+                ev = ws.call("Runtime.evaluate", {
+                    "expression": "JSON.stringify({ready: document.readyState, title: document.title, href: location.href})",
+                    "returnByValue": True,
+                }, session=sid)
+                raw = ev.get("result", {}).get("value", "")
+                info = json.loads(raw) if raw else {}
+                ready = info.get("ready", "")
+                title = info.get("title", "")
+                href = info.get("href", "")
+                last_title = f"{title} | {href}"[:200]
             except Exception:
                 last_title = ""
             try:
@@ -247,7 +255,9 @@ def main():
             except Exception:
                 allc = []
             try:
-                netc = ws.call("Network.getCookies", {"urls": ["https://pspkg.com/", "https://pspkg.com/ps5/"]}, session=sid).get("cookies", [])
+                netc = ws.call("Network.getCookies", {
+                    "urls": ["https://pspkg.com/", "https://pspkg.com/ps5/", href] if href else ["https://pspkg.com/"],
+                }, session=sid).get("cookies", [])
             except Exception:
                 netc = []
             merged = {}
@@ -259,12 +269,12 @@ def main():
             cookies = list(merged.values())
             if any(c["name"] == "cf_clearance" for c in cookies):
                 cf_seen = True
-                if "just a moment" not in last_title.lower():
-                    break
-            elif "just a moment" not in last_title.lower() and "pspkg" in last_title.lower():
-                # page loaded; give CF a moment to set clearance
-                time.sleep(1.5)
+            title_low = title.strip().lower()
+            if cf_seen and ready == "complete" and title_low and "just a moment" not in title_low:
                 break
+            # If no cf cookie yet but the page has fully loaded, give CF a moment then re-check.
+            if ready == "complete" and title_low and "just a moment" not in title_low and not cf_seen:
+                time.sleep(1.5)
         if not cookies:
             print("no pspkg cookies retrieved; page title:", last_title, file=sys.stderr)
             return 3
