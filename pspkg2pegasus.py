@@ -70,9 +70,11 @@ from datetime import datetime, timezone
 
 BASE = "https://pspkg.com"
 LIST_PATH = "/ps5/ps5-games-list"
+# Keep this in sync with refresh_cookies.py: Cloudflare's cf_clearance is tied
+# to the User-Agent that obtained it.
 UA = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
 )
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.path.join(HERE, "cache")
