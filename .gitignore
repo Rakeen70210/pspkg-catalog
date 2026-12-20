@@ -1,0 +1,6 @@
+cache/
+catalogs/sample.json
+catalogs/*.partial
+__pycache__/
+*.pyc
+catalogs/sample-light.json

@@ -1,0 +1,42 @@
+name: Refresh PSPKG catalog
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore scrape cache
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: pspkg-cache-${{ github.run_id }}
+          restore-keys: pspkg-cache-
+
+      - name: Build catalog
+        run: python3 pspkg2pegasus.py --delay 6 --cooldown 300 --time-budget 50
+
+      - name: Commit if changed
+        run: |
+          git config user.name  "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add catalogs/pspkg-ps5.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "catalog: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
