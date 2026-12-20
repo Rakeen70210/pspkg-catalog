@@ -6,7 +6,7 @@ headless on this machine, seeds the auth cookies, visits pspkg.com so
 Cloudflare issues a fresh IP-bound cf_clearance, and writes all pspkg
 cookies back out as a Netscape cookies.txt.
 """
-import argparse, base64, json, os, shutil, socket, struct, subprocess, sys, tempfile, time, urllib.request
+import argparse, base64, json, os, re, shutil, socket, struct, subprocess, sys, tempfile, time, urllib.request
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
 
@@ -145,11 +145,33 @@ def fetch_json(url, timeout=10):
     with urllib.request.urlopen(url, timeout=timeout) as r:
         return json.load(r)
 
+
+def pick_detail_url(seeds, fallback="https://pspkg.com/ps5/bht-14859.html"):
+    """Pick a current game detail page (Cloudflare challenges there let the
+    browser mint a full-strength clearance cookie)."""
+    cookie = "; ".join(f"{c['name']}={c['value']}" for c in seeds)
+    req = urllib.request.Request(
+        "https://pspkg.com/ps5/ps5-games-list",
+        headers={"User-Agent": UA, "Cookie": cookie},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as r:
+            html = r.read().decode("utf-8", "replace")
+        m = re.search(r'<li[^>]*>\s*<a[^>]+href="(/ps5/[a-z0-9][a-z0-9-]*\.html)"', html)
+        if not m:
+            m = re.search(r'href="(/ps5/[a-z0-9][a-z0-9-]*\.html)"', html)
+        if m:
+            return "https://pspkg.com" + m.group(1)
+    except Exception:
+        pass
+    return fallback
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cookies", default="/home/rakeen/pspkg-catalog/cookies.txt")
     ap.add_argument("--out", default=None)
-    ap.add_argument("--url", default="https://pspkg.com/ps5/")
+    ap.add_argument("--url", default=None,
+                    help="page to visit after seeding cookies (default: a current game detail page)")
     ap.add_argument("--chromium", default="chromium")
     ap.add_argument("--timeout", type=float, default=50)
     ap.add_argument("--keep-profile", action="store_true")
@@ -162,6 +184,10 @@ def main():
         return 2
     # Drop cf_clearance so Cloudflare issues a fresh one for this host/IP.
     seeds = [c for c in seeds if c["name"] != "cf_clearance"]
+
+    url = args.url
+    if not url:
+        url = pick_detail_url(seeds)
 
     prof = tempfile.mkdtemp(prefix="pspkg-chromium-")
     proc = None
@@ -203,7 +229,7 @@ def main():
             cd_cookies.append(d)
         ws.call("Network.setCookies", {"cookies": cd_cookies}, session=sid)
 
-        ws.call("Page.navigate", {"url": args.url}, session=sid)
+        ws.call("Page.navigate", {"url": url}, session=sid)
         deadline = time.time() + args.timeout
         last_title = ""
         cf_seen = False
