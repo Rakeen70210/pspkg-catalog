@@ -4,3 +4,5 @@ catalogs/*.partial
 __pycache__/
 *.pyc
 catalogs/sample-light.json
+cookies.txt
+captured.json

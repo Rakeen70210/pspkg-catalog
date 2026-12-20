@@ -55,12 +55,25 @@ def main() -> int:
           pkg2 and pkg2["createdAt"])
 
     print("schema validation")
-    for pkg in (pkg, pkg2):
+    for p in (pkg, pkg2):
         for key in ("titleId", "title", "createdAt", "category", "posterUrl",
                     "originalPosterUrl", "description", "downloadSource", "downloadLinks"):
-            check(f"{pkg['title'][:20]}: {key}", key in pkg)
+            check(f"{p['title'][:20]}: {key}", key in p)
         check("links are {name,url}",
-              all(set(l) == {"name", "url"} and l["url"].startswith("http") for l in pkg["downloadLinks"]))
+              all(set(l) == {"name", "url"} and l["url"].startswith("http") for l in p["downloadLinks"]))
+
+    print("captured-link merge (slug keys, pre-enrichment)")
+    import tempfile
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:
+        json.dump({"slug:sf-7521": [{"name": "Mirror", "url": "https://mirror.example/a"}],
+                   "PPSA08560": [{"name": "Dup", "url": "https://mirror.example/a"},
+                                 {"name": "Mirror 2", "url": "https://mirror.example/b"}]}, fh)
+        tmp = fh.name
+    test_pkg = dict(pkg, downloadLinks=list(pkg["downloadLinks"]))
+    added = P.merge_links([test_pkg], tmp)
+    os.unlink(tmp)
+    check("merged 2 unique links (dedup by url)", added == 2 and len(test_pkg["downloadLinks"]) == 3,
+          f"added={added} links={len(test_pkg['downloadLinks'])}")
 
     print("duplicate merge")
     merged, dropped = P.merge_duplicates([dict(pkg, downloadLinks=list(pkg["downloadLinks"])),

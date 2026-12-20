@@ -175,6 +175,71 @@ Runs the parsers against saved fixtures in `tests/fixtures/` (a games-list
 page, a page with a `PPSA` ID, and one without) and validates the emitted
 package schema. No network needed.
 
+## Using your pspkg account (session cookies + captured links)
+
+There are two different gates on pspkg, and a login only helps with one:
+
+1. **Bot / rate check on catalog pages** (`Just a moment...` 403s). A logged-in
+   browser session carries a `cf_clearance` cookie, so requests look like you.
+   Export your cookies and hand them to the scraper:
+
+   ```bash
+   # browser extension: "Get cookies.txt LOCALLY" (Chrome/Firefox) -> export pspkg.com
+   python3 pspkg2pegasus.py --cookie-file cookies.txt --delay 8 --cooldown 300
+   ```
+
+   `cookies.txt` is git-ignored; it dies when the browser session does
+   (usually 30 min - hours), so export fresh when you need it.
+
+2. **Turnstile check on `/ps5/download-*.html`** (the mirror links). This is a
+   one-time JS token validated server-side per page — website cookies alone do
+   not unlock it, logged in or not, and the scraper does not try to bypass it.
+   Pass it once in your browser and save the links instead:
+
+   - Open a game's download page while logged in, complete the check, and let
+     the links appear.
+   - In DevTools console on that page, run:
+
+     ```js
+     (() => {
+       const slug = location.pathname.match(/download-(.+?)\.html$/)?.[1];
+       const out = {};
+       out['slug:' + slug] = [...document.querySelectorAll('.dpx-edition')]
+         .flatMap(ed => {
+           const name = ed.querySelector('.dpx-edition-title')?.innerText.trim() || 'Link';
+           return [...ed.querySelectorAll('a[href^="http"]')]
+             .filter(a => !a.href.includes('pspkg.com'))
+             .map(a => ({ name, url: a.href }));
+         });
+       console.log(JSON.stringify(out, null, 2));  // copy this
+     })();
+     ```
+
+   - Save the output (merge several games into one object) as `captured.json`:
+
+     ```json
+     {
+       "PPSA08560":               [{"name": "USA 14.xx Base — Mirror 1", "url": "https://..."}],
+       "slug:sf-7521":            [{"name": "Overrides / matches by pspkg slug", "url": "https://..."}],
+       "id:7521":                 [{"name": "Or by pspkg numeric id", "url": "https://..."}]
+     }
+     ```
+
+   - Patch the existing catalog in place, no scraping needed:
+
+     ```bash
+     python3 pspkg2pegasus.py --merge-only --links-file captured.json
+     ```
+
+     Keys may be a `PPSA…` titleId, `slug:<pspkg-slug>`, or `id:<pspkg-id>` —
+     the slug/id forms work even before detail enrichment, when the catalog
+     still has synthetic `PSPKG<id>` IDs. Links are de-duplicated by URL.
+
+Note: Pegasus DL+ itself already does the browser-capture flow — open the
+provider page in its built-in browser, clear the check once, and the app
+captures the download into the queue. `captured.json` is for when you want the
+links baked into the hosted catalog file.
+
 ## Hosting the catalog
 
 Pegasus fetches catalogs over HTTPS, so drop the JSON anywhere public:

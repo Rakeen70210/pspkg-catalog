@@ -492,7 +492,14 @@ def enrich_entry(fetcher: "Fetcher", rules: list, entry: dict, args,
 # Build
 # --------------------------------------------------------------------------- #
 def merge_links(packages: list[dict], links_file: str) -> int:
-    """Merge user-captured direct links: {"PPSA08560": [{"name": "...", "url": "..."}]}"""
+    """Merge user-captured direct links.
+
+    Keys in the file may be:
+      * a titleId            "PPSA08560"
+      * a pspkg slug         "slug:sf-7521"   (works before enrichment)
+      * a pspkg numeric id   "id:7521"
+    Values: [{"name": "...", "url": "..."}, ...]
+    """
     try:
         with open(links_file, encoding="utf-8") as fh:
             extra = json.load(fh)
@@ -501,10 +508,22 @@ def merge_links(packages: list[dict], links_file: str) -> int:
         return 0
     added = 0
     for pkg in packages:
-        for link in extra.get(pkg["titleId"], []):
-            if link.get("url") and link["url"] not in {l["url"] for l in pkg["downloadLinks"]}:
-                pkg["downloadLinks"].append({"name": link.get("name", "Direct"), "url": link["url"]})
-                added += 1
+        meta = pkg.get("_pspkg") or {}
+        slug = meta.get("slug") or pkg.get("downloadSource", "")
+        slug = re.sub(r"^.*?/ps5/(?:download-)?", "", slug).replace(".html", "")
+        keys = [pkg["titleId"]]
+        if slug:
+            keys.append(f"slug:{slug}")
+        if meta.get("id"):
+            keys.append(f"id:{meta['id']}")
+        seen = {l["url"] for l in pkg["downloadLinks"]}
+        for key in keys:
+            for link in extra.get(key, []):
+                url = link.get("url")
+                if url and url not in seen:
+                    pkg["downloadLinks"].append({"name": link.get("name", "Direct"), "url": url})
+                    seen.add(url)
+                    added += 1
     return added
 
 
@@ -527,7 +546,26 @@ def merge_duplicates(packages: list[dict]) -> tuple[list[dict], int]:
     return [merged[k] for k in order], dropped
 
 
+def merge_only(args: argparse.Namespace) -> int:
+    """Patch an existing catalog in place with captured direct links."""
+    try:
+        with open(args.out, encoding="utf-8") as fh:
+            catalog = json.load(fh)
+    except (OSError, json.JSONDecodeError) as e:
+        print(f"! could not read catalog {args.out}: {e}", file=sys.stderr)
+        return 2
+    packages = catalog.get("packages", [])
+    added = merge_links(packages, args.links_file)
+    catalog["packageCount"] = len(packages)
+    with open(args.out, "w", encoding="utf-8") as fh:
+        json.dump(catalog, fh, ensure_ascii=False, indent=1)
+    print(f"✓ merged {added} link(s) into {args.out} ({len(packages)} packages)")
+    return 0
+
+
 def build(args: argparse.Namespace) -> int:
+    if args.merge_only:
+        return merge_only(args)
     os.makedirs(CACHE_DIR, exist_ok=True)
     os.makedirs(os.path.dirname(os.path.abspath(args.out)) or ".", exist_ok=True)
 
@@ -712,6 +750,8 @@ def main() -> int:
     ap.add_argument("--checkpoint", type=int, default=250, help="write .partial every N games")
     ap.add_argument("--cookie-file", help="Netscape cookies.txt from a browser session")
     ap.add_argument("--links-file", help='JSON of captured direct links: {"PPSA...": [...]}')
+    ap.add_argument("--merge-only", action="store_true",
+                    help="only merge --links-file into the existing --out catalog (no scraping)")
     ap.add_argument("--ignore-robots", action="store_true")
     args = ap.parse_args()
 
