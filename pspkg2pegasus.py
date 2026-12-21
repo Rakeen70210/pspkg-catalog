@@ -370,10 +370,12 @@ def parse_detail(blob: str, entry: dict) -> dict | None:
 
     if not title_id:
         # No PPSA anywhere on the page (unreleased / no package yet). Keep a
-        # stable, obviously-synthetic id so the entry still browses in-app.
+        # stable, obviously-synthetic id that still matches the 4-letter +
+        # 5-digit title-id shape (PS5 Library drops other ids, and without a
+        # title_id it shows no cover art at all).
         gid = entry.get("id") or (re.search(r"-(\d+)\.html$", entry["path"]).group(1)
                                   if re.search(r"-(\d+)\.html$", entry["path"]) else "0")
-        title_id = f"PSPKG{gid.zfill(5)}"
+        title_id = f"PSPK{gid.zfill(5)}"
 
     links = []
     if dl_path:
@@ -437,7 +439,7 @@ def build_light(entry: dict) -> dict | None:
         bits.append(f"Rating: {entry['rating']}/5")
     bits.append("Source: pspkg.com")
     return {
-        "titleId": f"PSPKG{gid.zfill(5)}",
+        "titleId": f"PSPK{gid.zfill(5)}",
         "title": title,
         "createdAt": iso_date(entry),
         "version": "",
@@ -514,6 +516,9 @@ def merge_links(packages: list[dict], links_file: str) -> int:
         slug = meta.get("slug") or pkg.get("downloadSource", "")
         slug = re.sub(r"^.*?/ps5/(?:download-)?", "", slug).replace(".html", "")
         keys = [pkg["titleId"]]
+        if pkg["titleId"].startswith("PSPK") and not pkg["titleId"].startswith("PSPKG"):
+            # Keep accepting links captured under the old 5-letter synthetic id.
+            keys.append("PSPKG" + pkg["titleId"][4:])
         if slug:
             keys.append(f"slug:{slug}")
         if meta.get("id"):

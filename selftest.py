@@ -49,7 +49,7 @@ def main() -> int:
     print("detail fixture — GTA VI (no PPSA yet)")
     blob = open(os.path.join(FIX, "gtavig6-14552.html"), encoding="utf-8").read()
     pkg2 = P.parse_detail(blob, {"path": "/ps5/gtavig6-14552.html", "title": "", "date": "", "id": "14552"})
-    check("synthetic titleId", pkg2 and pkg2["titleId"] == "PSPKG14552", pkg2 and pkg2["titleId"])
+    check("synthetic titleId", pkg2 and pkg2["titleId"] == "PSPK14552", pkg2 and pkg2["titleId"])
     check("title", pkg2 and pkg2["title"].startswith("Grand Theft Auto VI"), pkg2 and pkg2["title"])
     check("createdAt from blurb release date", pkg2 and pkg2["createdAt"].startswith("2026-11-19"),
           pkg2 and pkg2["createdAt"])
