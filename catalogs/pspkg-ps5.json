@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-22T02:31:25Z",
+ "generatedAt": "2026-12-22T08:38:28Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1268,
  "packages": [
+  {
+   "titleId": "PSPK13997",
+   "title": "Marvel's Wolverine",
+   "createdAt": "2026-10-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
+   "description": "Developer: Insomniac Games\nPublisher: Sony Interactive Entertainment\nGenre: Action, Adventure, Fighting\nRelease: 15/09/2026\nSource: pspkg.com\n\nMarvel s Wolverine - PS5 - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game from Insomniac Games. A vengeful journey through the world of mutants: • An Original, Gripping Story: Follow Logan three years after leaving his team, as he rejoins Team X in their darkest hour to confront his forgotten past and save mutants from Bolivar Trask. • Brutal, Fast-Paced Combat: Use adamantium claws in fast, fluid close-quarters combat, and evolve with swappable Techniques and Adaptations to eviscerate your enemies with relentless rage. • Global Locations: Travel the world from the frozen Canadian wilderness to the narrow streets of Tokyo and the island nation of Madripoor, in a journey full of thrilling set pieces. • Play as Wolverine: Unleash unbridled fury and unrivaled resilience in a strictly single-player, character-driven…",
+   "downloadSource": "https://pspkg.com/ps5/mw-13997.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Marvel's Wolverine (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mw-13997.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14187",
    "title": "Fallout 4",
@@ -9931,23 +9948,6 @@
     {
      "name": "PSPKG — High on Life 2 (size n/a)",
      "url": "https://pspkg.com/ps5/download-hol2-13849.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13997",
-   "title": "Marvel's Wolverine",
-   "createdAt": "2026-10-01T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
-   "description": "Developer: Insomniac Games\nPublisher: Sony Interactive Entertainment\nGenre: Action, Adventure, Fighting\nRelease: 15/09/2026\nSource: pspkg.com\n\nMarvel s Wolverine - PS5 - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game from Insomniac Games. A vengeful journey through the world of mutants: • An Original, Gripping Story: Follow Logan three years after leaving his team, as he rejoins Team X in their darkest hour to confront his forgotten past and save mutants from Bolivar Trask. • Brutal, Fast-Paced Combat: Use adamantium claws in fast, fluid close-quarters combat, and evolve with swappable Techniques and Adaptations to eviscerate your enemies with relentless rage. • Global Locations: Travel the world from the frozen Canadian wilderness to the narrow streets of Tokyo and the island nation of Madripoor, in a journey full of thrilling set pieces. • Play as Wolverine: Unleash unbridled fury and unrivaled resilience in a strictly single-player, character-driven…",
-   "downloadSource": "https://pspkg.com/ps5/mw-13997.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Marvel's Wolverine (size n/a)",
-     "url": "https://pspkg.com/ps5/download-mw-13997.html"
     }
    ]
   },
