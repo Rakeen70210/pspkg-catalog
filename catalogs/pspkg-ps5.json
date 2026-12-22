@@ -2,10 +2,44 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-22T14:45:35Z",
+ "generatedAt": "2026-12-22T20:52:35Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1268,
+ "packageCount": 1269,
  "packages": [
+  {
+   "titleId": "PSPK14908",
+   "title": "Cricket 26",
+   "createdAt": "2026-12-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/c26.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/c26.webp",
+   "description": "Developer: Big Ant Studios Pty Ltd\nPublisher: NACON SA\nGenre: Sports\nRelease: 19/11/2025\nSource: pspkg.com\n\nCricket 26 - PS5 - The official game of the Ashes, with an all-new Management Career, a bigger Pro Team, an in-depth Ashes mode and expanded control on and off the field. Game Features: • Management Career: Take a team to the top by scouting, recruiting and developing players and setting match strategies. • Ashes Mode: Lead Australia or England with team net sessions, press conferences and more. • Pro Team & Academy: Build your ultimate squad and create and share stadiums, players, bats and teams. Keywords: Cricket 26, PS5, The Ashes, Big Ant Studios, NACON, Cricket",
+   "downloadSource": "https://pspkg.com/ps5/c26-14908.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Cricket 26 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-c26-14908.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14821",
+   "title": "Gear.Club Unlimited 3",
+   "createdAt": "2026-12-19T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/gear-club-unlimited-3.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/gear-club-unlimited-3.webp",
+   "description": "Developer: Eden Games S.A.S.\nPublisher: NACON SA\nGenre: Racing\nRelease: 31/10/2026\nSource: pspkg.com\n\nGear.Club Unlimited 3 - PS5 - The Gear.Club series returns: for the first time, race on the mountain roads of Japan and along the French Mediterranean coast, and grow your own Gear.Club in the Land of the Rising Sun. Game Features: • Story mode in Japan: Build the first Gear.Club in Japan, challenge rivals and spread your club's influence. • New highway mode: Weave through traffic in France and Japan, overtaking at high speed. • 40+ iconic cars: Full customization of paint, bodywork, rims and mechanical performance. Keywords: Gear.Club Unlimited 3, Gear Club, racing, Japan, Nacon, Eden Games, PS5",
+   "downloadSource": "https://pspkg.com/ps5/gcu3-14821.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Gear.Club Unlimited 3 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-gcu3-14821.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK13997",
    "title": "Marvel's Wolverine",
@@ -1142,23 +1176,6 @@
     {
      "name": "PSPKG — Rhapsody: Marl Kingdom Chronicles (2.9 GB)",
      "url": "https://pspkg.com/ps5/download-rmkc-14842.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14821",
-   "title": "Gear.Club Unlimited 3",
-   "createdAt": "2026-12-19T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/gear-club-unlimited-3.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/gear-club-unlimited-3.webp",
-   "description": "Developer: Eden Games S.A.S.\nPublisher: NACON SA\nGenre: Racing\nRelease: 31/10/2026\nSource: pspkg.com\n\nGear.Club Unlimited 3 - PS5 - The Gear.Club series returns: for the first time, race on the mountain roads of Japan and along the French Mediterranean coast, and grow your own Gear.Club in the Land of the Rising Sun. Game Features: • Story mode in Japan: Build the first Gear.Club in Japan, challenge rivals and spread your club's influence. • New highway mode: Weave through traffic in France and Japan, overtaking at high speed. • 40+ iconic cars: Full customization of paint, bodywork, rims and mechanical performance. Keywords: Gear.Club Unlimited 3, Gear Club, racing, Japan, Nacon, Eden Games, PS5",
-   "downloadSource": "https://pspkg.com/ps5/gcu3-14821.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Gear.Club Unlimited 3 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-gcu3-14821.html"
     }
    ]
   },
