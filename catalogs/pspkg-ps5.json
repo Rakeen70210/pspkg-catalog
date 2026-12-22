@@ -2,7 +2,7 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-22T08:38:28Z",
+ "generatedAt": "2026-12-22T14:45:35Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1268,
  "packages": [
