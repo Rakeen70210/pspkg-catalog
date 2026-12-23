@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-23T09:07:37Z",
+ "generatedAt": "2026-12-23T15:15:42Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1272,
+ "packageCount": 1273,
  "packages": [
+  {
+   "titleId": "PSPK14913",
+   "title": "FlatOut 2",
+   "createdAt": "2026-12-23T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/f2-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/f2-1.webp",
+   "description": "Developer: Bugbear Entertainment Oy\nPublisher: Strategy First\nGenre: Racing\nRelease: 21/12/2006\nSource: pspkg.com\n\nFlatOut 2 - PS5 (Unofficial Port) - Bugbear's demolition racing classic: throw yourself around on and off the track as fences shatter, tyre walls explode and barrels fly into other cars, now on PS5 as an unofficial port of the PC version. Game Features: • Huge content: 45 vehicles, 12 ragdoll mini-games and 57 track combinations. • Total destruction: Over 5,000 destructible objects per track and 40 deformable car parts. • Rock soundtrack: Rob Zombie, Papa Roach, Fall Out Boy and more. • Unofficial port: PC version ported to PS5 , not an official release. Keywords: FlatOut 2, PS5, Unofficial Port, PC, Bugbear, demolition racing, racing",
+   "downloadSource": "https://pspkg.com/ps5/f2-1-14913.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — FlatOut 2 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-f2-1-14913.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14912",
    "title": "Race Driver GRID",
