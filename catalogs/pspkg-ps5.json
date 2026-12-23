@@ -2,10 +2,78 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-22T20:52:35Z",
+ "generatedAt": "2026-12-23T02:59:54Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1269,
+ "packageCount": 1272,
  "packages": [
+  {
+   "titleId": "PSPK14912",
+   "title": "Race Driver GRID",
+   "createdAt": "2026-12-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/rdg.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/rdg.webp",
+   "description": "Developer: The Codemasters Software Company Limited\nPublisher: The Codemasters Software Company Limited\nGenre: Racing, Simulation\nRelease: 30/05/2008\nSource: pspkg.com\n\nRace Driver GRID - PS5 (Unofficial Port) - Codemasters' 2008 racing game takes you across three continents in a motorsport career of official circuits, city races and road events, now on PS5 as an unofficial port of the PC version. Game Features: • Global career: Europe, Japan and the USA with circuit, drift and street events. • Your own team: Build a team, pick sponsors and grow your reputation. • Damage and replays: Realistic car damage and flashback replays during races. • Unofficial port: PC version ported to PS5 , not an official release. Keywords: Race Driver GRID, GRID 2008, PS5, Unofficial Port, PC, Codemasters, racing",
+   "downloadSource": "https://pspkg.com/ps5/rdg-14912.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Race Driver GRID (size n/a)",
+     "url": "https://pspkg.com/ps5/download-rdg-14912.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14285",
+   "title": "Plants vs. Zombies: Replanted",
+   "createdAt": "2026-11-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Plants%20vs.%20Zombies%20Replanted.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Plants%20vs.%20Zombies%20Replanted.webp",
+   "description": "Genre: Strategy\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/pvzr-14285.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Plants vs. Zombies: Replanted (size n/a)",
+     "url": "https://pspkg.com/ps5/download-pvzr-14285.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14911",
+   "title": "The Legend of Zelda Breath of the Wild",
+   "createdAt": "2026-12-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
+   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 03/03/2017\nSource: pspkg.com\n\nThe Legend of Zelda Breath of the Wild - PS5 (Unofficial Port) - Link wakes from a 100-year slumber with no memories and sets out across the ruined kingdom of Hyrule. Explore fields, forests and mountain peaks freely in this open-air adventure, now on PS5 as an unofficial port. Game Features: • Open world: A vast Hyrule to explore in any direction, climbing almost anything you see. • Survival: Hunt, gather and cook to restore health and withstand heat and cold. • Shrines: Over 100 puzzle shrines built around physics and the Sheikah Slate runes. • Combat: Weapons, bows and shields to use creatively against the monsters of Hyrule. • Unofficial port: Switch to PS5 port , not an official release. Keywords: The Legend of Zelda, Breath of the Wild, BotW, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
+   "downloadSource": "https://pspkg.com/ps5/tlozbotw-14911.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Legend of Zelda Breath of the Wild (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tlozbotw-14911.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14910",
+   "title": "Mario Tennis Fever",
+   "createdAt": "2026-12-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mtf.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mtf.webp",
+   "description": "Developer: Camelot Software Planning\nPublisher: Nintendo\nGenre: Sports\nRelease: 12/02/2026\nSource: pspkg.com\n\nMario Tennis Fever - PS5 (Unofficial Port) - Mario and friends hit the court for explosive, over-the-top tennis action. Charge the Fever Gauge, unleash powerful Fever Shots and play through a full set of modes, now on PS5 as an unofficial port. Game Features: • Fever Shots: 30 Fever Rackets with wild effects like freezing the court or shrinking your opponent. • Big roster: 38 playable characters from the Mario series, the largest in the series. • Adventure mode: Mario and friends turned into babies must relearn tennis on a remote island and beat its monsters. • Many modes: Tournament, Trial Towers and Mix it Up plus local matches for up to 4 players. • Unofficial port: Switch to PS5 port , not an official release. Keywords: Mario Tennis Fever, PS5, Unofficial Port, Switch 2, Nintendo, Mario, tennis, Fever Shots",
+   "downloadSource": "https://pspkg.com/ps5/mtf-14910.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Mario Tennis Fever (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mtf-14910.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14908",
    "title": "Cricket 26",
@@ -4627,23 +4695,6 @@
     {
      "name": "PSPKG — Ratchet Clank Size Matters (size n/a)",
      "url": "https://pspkg.com/ps5/download-rcsm-14291.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14285",
-   "title": "Plants vs. Zombies: Replanted",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Plants%20vs.%20Zombies%20Replanted.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Plants%20vs.%20Zombies%20Replanted.webp",
-   "description": "Genre: Strategy\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/pvzr-14285.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Plants vs. Zombies: Replanted (size n/a)",
-     "url": "https://pspkg.com/ps5/download-pvzr-14285.html"
     }
    ]
   },
