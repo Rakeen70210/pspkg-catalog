@@ -2,10 +2,44 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-23T15:15:42Z",
+ "generatedAt": "2026-12-23T21:23:28Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1273,
  "packages": [
+  {
+   "titleId": "PPSA14002",
+   "title": "Baldur’s Gate 3",
+   "createdAt": "2026-04-12T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Baldur%27s%20Gate%203.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Baldur%27s%20Gate%203.webp",
+   "description": "Region: EUR\nSize: 122GB\nGenre: RPG\nRelease: September 6, 2023\nSource: pspkg.com\n\nBaldur s Gate 3 PS5 - Embark on the biggest role-playing adventure of the modern era, where your choices shape your destiny and every decision becomes a cornerstone in an epic story spanning dozens of hours within the Forgotten Realms. Release Date: 06/09/2023 Core Game Features: • Unprecedented Freedom: Approach any situation however you choose , from direct combat to deception and diplomacy, as the game world reacts to every small and large decision you make. • Unique Companions: Build deep relationships with seven playable companions , each with their own story, goals, and secrets that unfold throughout your journey together. • Spectacular Tactical Combat: Engage in turn-based battles inspired by the D&D 5e system , where you can exploit the environment, push enemies from heights, or turn the tide in countless creative ways. • Fully Interactive World: Explore vast areas filled with…",
+   "downloadSource": "https://pspkg.com/ps5/bg3-7378.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Baldur’s Gate 3 (122GB)",
+     "url": "https://pspkg.com/ps5/download-bg3-7378.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14819",
+   "title": "Aliens Fireteam Elite 2",
+   "createdAt": "2026-12-19T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/aliens-fireteam-elite-2.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/aliens-fireteam-elite-2.webp",
+   "description": "Developer: Cold Iron Studios\nPublisher: Daybreak Games\nGenre: Action, Shooter\nRelease: 25/08/2026\nSource: pspkg.com\n\nAliens Fireteam Elite 2 - PS5 - Drop into the boots of Colonial Marines with up to four players, deployed to the most hostile corners of the Aliens universe. This is not a rescue mission, it is a fight for survival. Game Features: • 4-player co-op: A bigger fireteam with deeper squad mechanics that reward coordination and smart class choices. • Overwhelming xenomorphs: A huge variety of new enemies that ambush from the shadows and swarm in massive numbers. • The Specialist class: Play your way with a fully customizable class, new weapons, stun batons and pyro or electric ammo. Keywords: Aliens Fireteam Elite 2, Aliens, Xenomorph, Colonial Marines, co-op shooter, Cold Iron Studios, PS5",
+   "downloadSource": "https://pspkg.com/ps5/afe2-14819.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Aliens Fireteam Elite 2 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-afe2-14819.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14913",
    "title": "FlatOut 2",
@@ -1176,23 +1210,6 @@
     {
      "name": "PSPKG — The Legend of Zelda: Link's Awakening (size n/a)",
      "url": "https://pspkg.com/ps5/download-tlozla-14848.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14819",
-   "title": "Aliens Fireteam Elite 2",
-   "createdAt": "2026-12-19T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/aliens-fireteam-elite-2.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/aliens-fireteam-elite-2.webp",
-   "description": "Developer: Cold Iron Studios\nPublisher: Daybreak Games\nGenre: Action, Shooter\nRelease: 25/08/2026\nSource: pspkg.com\n\nAliens Fireteam Elite 2 - PS5 - Drop into the boots of Colonial Marines with up to four players, deployed to the most hostile corners of the Aliens universe. This is not a rescue mission, it is a fight for survival. Game Features: • 4-player co-op: A bigger fireteam with deeper squad mechanics that reward coordination and smart class choices. • Overwhelming xenomorphs: A huge variety of new enemies that ambush from the shadows and swarm in massive numbers. • The Specialist class: Play your way with a fully customizable class, new weapons, stun batons and pyro or electric ammo. Keywords: Aliens Fireteam Elite 2, Aliens, Xenomorph, Colonial Marines, co-op shooter, Cold Iron Studios, PS5",
-   "downloadSource": "https://pspkg.com/ps5/afe2-14819.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Aliens Fireteam Elite 2 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-afe2-14819.html"
     }
    ]
   },
@@ -16612,23 +16629,6 @@
     {
      "name": "PSPKG — Crash Bandicoot 4 Its About Time (48GB)",
      "url": "https://pspkg.com/ps5/download-cb4iat-7396.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA14002",
-   "title": "Baldur’s Gate 3",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Baldur%27s%20Gate%203.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Baldur%27s%20Gate%203.webp",
-   "description": "Region: EUR\nSize: 122GB\nGenre: RPG\nRelease: September 6, 2023\nSource: pspkg.com\n\nBaldur s Gate 3 PS5 - Embark on the biggest role-playing adventure of the modern era, where your choices shape your destiny and every decision becomes a cornerstone in an epic story spanning dozens of hours within the Forgotten Realms. Release Date: 06/09/2023 Core Game Features: • Unprecedented Freedom: Approach any situation however you choose , from direct combat to deception and diplomacy, as the game world reacts to every small and large decision you make. • Unique Companions: Build deep relationships with seven playable companions , each with their own story, goals, and secrets that unfold throughout your journey together. • Spectacular Tactical Combat: Engage in turn-based battles inspired by the D&D 5e system , where you can exploit the environment, push enemies from heights, or turn the tide in countless creative ways. • Fully Interactive World: Explore vast areas filled with…",
-   "downloadSource": "https://pspkg.com/ps5/bg3-7378.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Baldur’s Gate 3 (122GB)",
-     "url": "https://pspkg.com/ps5/download-bg3-7378.html"
     }
    ]
   },
