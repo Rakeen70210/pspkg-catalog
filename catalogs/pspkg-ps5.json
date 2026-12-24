@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-24T03:30:52Z",
+ "generatedAt": "2026-12-24T09:37:58Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1273,
+ "packageCount": 1274,
  "packages": [
+  {
+   "titleId": "PSPK14917",
+   "title": "Harry Potter and the Philosopher's Stone",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/hpatps.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hpatps.webp",
+   "description": "Developer: Argonaut Games\nPublisher: Electronic Arts\nGenre: Adventure, Action\nRelease: 16/11/2001\nSource: pspkg.com\n\nHarry Potter and the Philosopher s Stone - PS5 (Unofficial Port) - The 2001 PlayStation classic by Argonaut Games returns as a native port on PS5: join Harry in his first year at Hogwarts, learn spells, play Quidditch and uncover the secret of the Philosopher s Stone. Game Features: • Native port: Game engine and rendering rewritten in C++ , running natively without PS1 emulation. • Improved visuals: Better lighting system on PS5. • Modern controls: Controls redesigned for modern gamepads . • Unofficial port: PS1 game ported to PS5 , not an official release. Keywords: Harry Potter, Philosopher s Stone, Sorcerer s Stone, PS5, Unofficial Port, PS1, Argonaut Games, EA",
+   "downloadSource": "https://pspkg.com/ps5/hpatps-14917.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Harry Potter and the Philosopher's Stone (size n/a)",
+     "url": "https://pspkg.com/ps5/download-hpatps-14917.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA14002",
    "title": "Baldur’s Gate 3",
