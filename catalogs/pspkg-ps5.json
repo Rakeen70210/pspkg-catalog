@@ -2,10 +2,248 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-24T15:45:09Z",
+ "generatedAt": "2026-12-24T21:54:11Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1274,
+ "packageCount": 1284,
  "packages": [
+  {
+   "titleId": "PSPK14908",
+   "title": "Cricket 26",
+   "createdAt": "2026-12-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/c26.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/c26.webp",
+   "description": "Developer: Big Ant Studios Pty Ltd\nPublisher: NACON SA\nGenre: Sports\nRelease: 19/11/2025\nSource: pspkg.com\n\nCricket 26 - PS5 - The official game of the Ashes, with an all-new Management Career, a bigger Pro Team, an in-depth Ashes mode and expanded control on and off the field. Game Features: • Management Career: Take a team to the top by scouting, recruiting and developing players and setting match strategies. • Ashes Mode: Lead Australia or England with team net sessions, press conferences and more. • Pro Team & Academy: Build your ultimate squad and create and share stadiums, players, bats and teams. Keywords: Cricket 26, PS5, The Ashes, Big Ant Studios, NACON, Cricket",
+   "downloadSource": "https://pspkg.com/ps5/c26-14908.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Cricket 26 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-c26-14908.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14928",
+   "title": "UFL",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/u-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/u-1.webp",
+   "description": "Size: 62.28 GB\nPublisher: XTEN Limited\nGenre: Sports, Multiplayer\nRelease: 05/12/2024\nSource: pspkg.com\n\nUFL - PS5 - UFL is a free-to-play football game where victory is decided by skill alone: create your own club, build a squad of your favourite footballers and write your own football story. Game Features: • Football Your Way: Precise passes, one-on-one skills and smart tactics to dictate the tempo and develop your own style of play. • Game Modes: Online PvP, PvE and Couch Co-op face players worldwide, train against AI or play with friends on the same screen. • Player Cards: World-class stars, legends and rising talents collect cards, experiment with formations and manage your squad. • Offline Patch: Patched to play offline np-fake-signin is required. Keywords: UFL, PS5, football, soccer, XTEN, free-to-play, couch co-op",
+   "downloadSource": "https://pspkg.com/ps5/u-1-14928.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — UFL (62.28 GB)",
+     "url": "https://pspkg.com/ps5/download-u-1-14928.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14927",
+   "title": "Harry Potter: Quidditch Champions",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/hpqc.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hpqc.webp",
+   "description": "Size: 13.59 GB\nPublisher: Warner Bros. Interactive\nGenre: Sports, Action, Multiplayer\nRelease: 03/09/2024\nSource: pspkg.com\n\nHarry Potter: Quidditch Champions - PS5 - Immerse yourself in the enchanting world of Quidditch, playing solo or sharing the magic with friends and family. Game Features: • Every Position: Chaser, Seeker, Keeper or Beater each with its own unique play style, in legendary Quidditch arenas. • Multiple Ways to Play: Career Mode, Exhibition and Player vs Player from the Weasley Burrow to the Quidditch World Cup, solo or in teams of up to 3. • Your Quidditch, Your Way: Skill points, brooms and cosmetics tailor your play style and play as yourself or iconic Harry Potter characters. • Offline Patch: Patched to play offline np-fake-signin is required and the BackPort is mandatory. Keywords: Harry Potter Quidditch Champions, PS5, Quidditch, Warner Bros, Hogwarts, sports, co-op",
+   "downloadSource": "https://pspkg.com/ps5/hpqc-14927.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Harry Potter: Quidditch Champions (13.59 GB)",
+     "url": "https://pspkg.com/ps5/download-hpqc-14927.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14926",
+   "title": "HELLDIVERS 2",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/h2-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/h2-1.webp",
+   "description": "Size: 114.89 GB\nDeveloper: Arrowhead Game Studios AB\nPublisher: Sony Interactive Entertainment\nGenre: Action, Shooter, Multiplayer\nRelease: 08/02/2024\nSource: pspkg.com\n\nHELLDIVERS 2 - PS5 - Join the Helldivers and fight for freedom across a hostile galaxy in a fast, frantic third-person shooter from Arrowhead Game Studios. Game Features: • Squad Up: Dive solo or with up to 4 players and complete operations together across alien worlds. • Stratagems: Call in air strikes, turrets and support weapons to turn the battle in your favour. • Galactic War: Every mission counts as the community fights to liberate planets in an ongoing war. • Offline Patch: Patched to play offline the patch works only with the English language. Keywords: HELLDIVERS 2, PS5, Arrowhead Game Studios, Sony Interactive Entertainment, third-person shooter, co-op, stratagems",
+   "downloadSource": "https://pspkg.com/ps5/h2-1-14926.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — HELLDIVERS 2 (114.89 GB)",
+     "url": "https://pspkg.com/ps5/download-h2-1-14926.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14917",
+   "title": "Harry Potter and the Philosopher's Stone",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/hpatps.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hpatps.webp",
+   "description": "Developer: Argonaut Games\nPublisher: Electronic Arts\nGenre: Adventure, Action\nRelease: 16/11/2001\nSource: pspkg.com\n\nHarry Potter and the Philosopher s Stone - PS5 (Unofficial Port) - The 2001 PlayStation classic by Argonaut Games returns as a native port on PS5: join Harry in his first year at Hogwarts, learn spells, play Quidditch and uncover the secret of the Philosopher s Stone. Game Features: • Native port: Game engine and rendering rewritten in C++ , running natively without PS1 emulation. • Improved visuals: Better lighting system on PS5. • Modern controls: Controls redesigned for modern gamepads . • Unofficial port: PS1 game ported to PS5 , not an official release. Keywords: Harry Potter, Philosopher s Stone, Sorcerer s Stone, PS5, Unofficial Port, PS1, Argonaut Games, EA",
+   "downloadSource": "https://pspkg.com/ps5/hpatps-14917.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Harry Potter and the Philosopher's Stone (size n/a)",
+     "url": "https://pspkg.com/ps5/download-hpatps-14917.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA04677",
+   "title": "Five Nights at Freddy’s: Security Breach",
+   "createdAt": "2026-04-12T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Five%20Nights%20at%20Freddy%E2%80%99s_%20Security%20Breach%20PS5.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Five%20Nights%20at%20Freddy%E2%80%99s_%20Security%20Breach%20PS5.webp",
+   "description": "Region: EUR\nSize: Approx. 25GB\nRelease: December 16, 2021\nSource: pspkg.com\n\nFive Nights at Freddy’s: Security Breach is a single-player survival horror game on PS5, developed by Steel Wool Studios and released on December 16, 2021. Play as Gregory, a young boy trapped overnight inside Freddy Fazbear’s Mega Pizzaplex, and survive until dawn with help from Freddy himself. Key Features - Explore the large and dangerous Mega Pizzaplex after closing time. - Hide, run, and use the environment to avoid hostile animatronics and other threats. - Uncover secrets and investigate the truth behind the Pizzaplex. - Experience a story-driven horror adventure designed for single-player play. - Move through themed attractions and corridors while making careful choices to survive the night. Story and World Gregory finds himself trapped inside Freddy Fazbear’s Mega Pizzaplex overnight. With Freddy’s assistance, he must search the complex, discover its secrets, and remain alive…",
+   "downloadSource": "https://pspkg.com/ps5/fnafsb-7252.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Five Nights at Freddy’s: Security Breach (Approx. 25GB)",
+     "url": "https://pspkg.com/ps5/download-fnafsb-7252.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14782",
+   "title": "KYOTO XANADU -the Blooming Phantom-",
+   "createdAt": "2026-12-18T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/kyoto-xanadu-the-blooming-phantom.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/kyoto-xanadu-the-blooming-phantom.webp",
+   "description": "Publisher: Clouded Leopard Entertainment\nGenre: RPG, Action\nRelease: 15/07/2026\nSource: pspkg.com\n\nKYOTO XANADU -the Blooming Phantom- - PS5 - In a modern-day Japan where Kyoto has become the capital, young \"eligibles\" awaken to their power and travel to the otherworld of Xanadu. Game Features: • Two action styles: 2D exploration and 3D battles combining melee and ranged attacks with elemental gimmicks. • Soul Accel and Issen: Powerful combat systems that boost your abilities and reward perfectly timed guards with one-hit counters. • Daily life in Kyoto: School and city life strengthen your bonds and party between dungeon runs. Keywords: KYOTO XANADU, Blooming Phantom, Action RPG, Xanadu, Kyoto, PS5",
+   "downloadSource": "https://pspkg.com/ps5/kxtbp-14782.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — KYOTO XANADU -the Blooming Phantom- (size n/a)",
+     "url": "https://pspkg.com/ps5/download-kxtbp-14782.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14925",
+   "title": "Project Motor Racing",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/pmr.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/pmr.webp",
+   "description": "Publisher: GIANTS Software GmbH\nGenre: Racing, Simulation\nRelease: 25/11/2025\nSource: pspkg.com\n\nProject Motor Racing - PS5 - Professional motorsport simulation with 70 licensed cars, 13 classes and 28 laser-scanned track layouts. Game Features: • The Best Cars: From LMDh Hypercars to history's most iconic legends. • Racing For All: Single player career online modes and in-game events. • Refined Physics: A new physics engine with authentic handling approved by racing pros. Keywords: Project Motor Racing PS5, racing simulation PS5, GIANTS Software",
+   "downloadSource": "https://pspkg.com/ps5/pmr-14925.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Project Motor Racing (size n/a)",
+     "url": "https://pspkg.com/ps5/download-pmr-14925.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14924",
+   "title": "SpongeBob SquarePants: The Cosmic Shake",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/sstcs.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/sstcs.webp",
+   "description": "Publisher: THQ Nordic\nGenre: Adventure, Platform\nRelease: 31/01/2023\nSource: pspkg.com\n\nSpongeBob SquarePants: The Cosmic Shake - PS5 - Wish-granting Mermaid s Tears open portals into Wishworlds full of knights, cowboys and pirates. Only SpongeBob can fix it! Game Features: • 7 Wishworlds: Travel to places like Wild West Jellyfish Fields and Halloween Rock Bottom. • 30+ Costumes: Wear outfits like SnailBob and SpongeGar. • Original Voices: Meet your favorite Bikini Bottomites voiced by the series actors. Keywords: SpongeBob The Cosmic Shake PS5, SpongeBob PS5, platformer PS5, THQ Nordic",
+   "downloadSource": "https://pspkg.com/ps5/sstcs-14924.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — SpongeBob SquarePants: The Cosmic Shake (size n/a)",
+     "url": "https://pspkg.com/ps5/download-sstcs-14924.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14923",
+   "title": "C-Smash VRS New Dimension",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/csvnd.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/csvnd.webp",
+   "description": "Publisher: RapidEyeMovers Ltd.\nGenre: Sports, Action\nRelease: 23/06/2023\nSource: pspkg.com\n\nC-Smash VRS New Dimension (PS VR2) - PS5 - SEGA's futuristic racket sport reimagined: low-gravity rallies, block-breaking challenges and stunning style in a cosmic setting. Game Features: • New Dimension: Hundreds of new animations and spectacular special moves on PS5. • Hybrid Multiplayer: Play between PS5 and PS VR2 solo, versus or co-op. • Infinity Mode: Build up a sweat alone or with a friend. Keywords: C-Smash VRS PS5, C-Smash VRS PS VR2, VR sports game, SEGA",
+   "downloadSource": "https://pspkg.com/ps5/csvnd-14923.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — C-Smash VRS New Dimension (size n/a)",
+     "url": "https://pspkg.com/ps5/download-csvnd-14923.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14922",
+   "title": "Synth Riders",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/sr-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/sr-1.webp",
+   "description": "Publisher: KLUGE STRATEGIC, INC.\nGenre: Sports\nRelease: 10/08/2021\nSource: pspkg.com\n\nSynth Riders (PS VR2) - PS5 - Let the music move you in this mix of freestyle dance and fitness workout built for PS VR2. Game Features: • 80+ Tracks: Dance and exercise to licensed music with many difficulty levels and modifiers. • Multiplayer: Dance with friends with cross-platform play for up to 10 players. • Compete: Climb the global leaderboards to prove your skills. Keywords: Synth Riders PS VR2, Synth Riders PS5, VR rhythm game, VR fitness",
+   "downloadSource": "https://pspkg.com/ps5/sr-1-14922.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Synth Riders (size n/a)",
+     "url": "https://pspkg.com/ps5/download-sr-1-14922.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14921",
+   "title": "Formula Legends",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/fl.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/fl.webp",
+   "description": "Publisher: 3DClouds S.r.l.\nGenre: Racing\nRelease: 18/09/2025\nSource: pspkg.com\n\nFormula Legends - PS5 - A stylized journey through the most iconic eras of open-wheel racing, from the roaring machines of the 60s to today s cutting-edge cars. Game Features: • Drive Through Time: 16 legendary cars inspired by designs from the 60s to modern day. • Iconic Circuits: 14 tracks reimagined each evolving through the years. • Master the Elements: Rain, pit stops and slipstreams demand more than raw speed. Keywords: Formula Legends PS5, F1 racing game PS5, racing PS5, 3DClouds",
+   "downloadSource": "https://pspkg.com/ps5/fl-14921.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Formula Legends (size n/a)",
+     "url": "https://pspkg.com/ps5/download-fl-14921.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14920",
+   "title": "Dora: Rainforest Rescue",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/drr.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/drr.webp",
+   "description": "Publisher: Outright Games LLC\nGenre: Adventure, Platform\nRelease: 24/10/2025\nSource: pspkg.com\n\nDora: Rainforest Rescue - PS5 - Swiper has cloned himself with the Super-Duper Duplicator! Join Dora and Boots to fix it and restore the magical Alebrije Tree. Game Features: • Join Your Amigos: Play as Dora and Boots solo or in local co-op. • Explore the Rainforest: Run, jump and swing through five colorful locations. • Save the Tree: Find the lost leaves and pods and bring back the magic. Keywords: Dora Rainforest Rescue PS5, Dora PS5, kids game PS5, Outright Games",
+   "downloadSource": "https://pspkg.com/ps5/drr-14920.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Dora: Rainforest Rescue (size n/a)",
+     "url": "https://pspkg.com/ps5/download-drr-14920.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14919",
+   "title": "CATAN - Console Edition",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/cce.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/cce.webp",
+   "description": "Publisher: Dovetail Games\nGenre: Strategy\nRelease: 28/02/2023\nSource: pspkg.com\n\nCATAN - Console Edition - PS5 - The official video game of the classic board game: gather resources, trade with rivals and build your settlements across an island that comes to life. Game Features: • Living Board: Every tile animates as you grow from towering mountains to bustling pastures. • Play Your Way: Local and online matches or face smart, dynamic AI opponents. • Never the Same: Variable boards every game so each match looks and plays differently. Keywords: CATAN Console Edition PS5, Catan PS5, board game PS5, strategy game PS5, Dovetail Games",
+   "downloadSource": "https://pspkg.com/ps5/cce-14919.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — CATAN - Console Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-cce-14919.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK13791",
    "title": "Assassin's Creed Shadows",
@@ -37,23 +275,6 @@
     {
      "name": "PSPKG — Instant Sports All-Stars (1.0 GB)",
      "url": "https://pspkg.com/ps5/download-isas-14826.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14917",
-   "title": "Harry Potter and the Philosopher's Stone",
-   "createdAt": "2026-12-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/hpatps.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hpatps.webp",
-   "description": "Developer: Argonaut Games\nPublisher: Electronic Arts\nGenre: Adventure, Action\nRelease: 16/11/2001\nSource: pspkg.com\n\nHarry Potter and the Philosopher s Stone - PS5 (Unofficial Port) - The 2001 PlayStation classic by Argonaut Games returns as a native port on PS5: join Harry in his first year at Hogwarts, learn spells, play Quidditch and uncover the secret of the Philosopher s Stone. Game Features: • Native port: Game engine and rendering rewritten in C++ , running natively without PS1 emulation. • Improved visuals: Better lighting system on PS5. • Modern controls: Controls redesigned for modern gamepads . • Unofficial port: PS1 game ported to PS5 , not an official release. Keywords: Harry Potter, Philosopher s Stone, Sorcerer s Stone, PS5, Unofficial Port, PS1, Argonaut Games, EA",
-   "downloadSource": "https://pspkg.com/ps5/hpatps-14917.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Harry Potter and the Philosopher's Stone (size n/a)",
-     "url": "https://pspkg.com/ps5/download-hpatps-14917.html"
     }
    ]
   },
@@ -173,23 +394,6 @@
     {
      "name": "PSPKG — Mario Tennis Fever (size n/a)",
      "url": "https://pspkg.com/ps5/download-mtf-14910.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14908",
-   "title": "Cricket 26",
-   "createdAt": "2026-12-22T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/c26.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/c26.webp",
-   "description": "Developer: Big Ant Studios Pty Ltd\nPublisher: NACON SA\nGenre: Sports\nRelease: 19/11/2025\nSource: pspkg.com\n\nCricket 26 - PS5 - The official game of the Ashes, with an all-new Management Career, a bigger Pro Team, an in-depth Ashes mode and expanded control on and off the field. Game Features: • Management Career: Take a team to the top by scouting, recruiting and developing players and setting match strategies. • Ashes Mode: Lead Australia or England with team net sessions, press conferences and more. • Pro Team & Academy: Build your ultimate squad and create and share stadiums, players, bats and teams. Keywords: Cricket 26, PS5, The Ashes, Big Ant Studios, NACON, Cricket",
-   "downloadSource": "https://pspkg.com/ps5/c26-14908.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Cricket 26 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-c26-14908.html"
     }
    ]
   },
@@ -1941,23 +2145,6 @@
     {
      "name": "PSPKG — The Silent Swan (size n/a)",
      "url": "https://pspkg.com/ps5/download-tss-14784.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14782",
-   "title": "KYOTO XANADU -the Blooming Phantom-",
-   "createdAt": "2026-12-18T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/kyoto-xanadu-the-blooming-phantom.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/kyoto-xanadu-the-blooming-phantom.webp",
-   "description": "Publisher: Clouded Leopard Entertainment\nGenre: RPG, Action\nRelease: 15/07/2026\nSource: pspkg.com\n\nKYOTO XANADU -the Blooming Phantom- - PS5 - In a modern-day Japan where Kyoto has become the capital, young \"eligibles\" awaken to their power and travel to the otherworld of Xanadu. Game Features: • Two action styles: 2D exploration and 3D battles combining melee and ranged attacks with elemental gimmicks. • Soul Accel and Issen: Powerful combat systems that boost your abilities and reward perfectly timed guards with one-hit counters. • Daily life in Kyoto: School and city life strengthen your bonds and party between dungeon runs. Keywords: KYOTO XANADU, Blooming Phantom, Action RPG, Xanadu, Kyoto, PS5",
-   "downloadSource": "https://pspkg.com/ps5/kxtbp-14782.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — KYOTO XANADU -the Blooming Phantom- (size n/a)",
-     "url": "https://pspkg.com/ps5/download-kxtbp-14782.html"
     }
    ]
   },
@@ -17734,23 +17921,6 @@
     {
      "name": "PSPKG — Abandoned Realtime Trailers Demo (size n/a)",
      "url": "https://pspkg.com/ps5/download-artd-7254.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA04677",
-   "title": "Five Nights at Freddy’s: Security Breach",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Five%20Nights%20at%20Freddy%E2%80%99s_%20Security%20Breach%20PS5.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Five%20Nights%20at%20Freddy%E2%80%99s_%20Security%20Breach%20PS5.webp",
-   "description": "Region: EUR\nSize: Approx. 25GB\nRelease: December 16, 2021\nSource: pspkg.com\n\nFive Nights at Freddy’s: Security Breach is a single-player survival horror game on PS5, developed by Steel Wool Studios and released on December 16, 2021. Play as Gregory, a young boy trapped overnight inside Freddy Fazbear’s Mega Pizzaplex, and survive until dawn with help from Freddy himself. Key Features - Explore the large and dangerous Mega Pizzaplex after closing time. - Hide, run, and use the environment to avoid hostile animatronics and other threats. - Uncover secrets and investigate the truth behind the Pizzaplex. - Experience a story-driven horror adventure designed for single-player play. - Move through themed attractions and corridors while making careful choices to survive the night. Story and World Gregory finds himself trapped inside Freddy Fazbear’s Mega Pizzaplex overnight. With Freddy’s assistance, he must search the complex, discover its secrets, and remain alive…",
-   "downloadSource": "https://pspkg.com/ps5/fnafsb-7252.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Five Nights at Freddy’s: Security Breach (Approx. 25GB)",
-     "url": "https://pspkg.com/ps5/download-fnafsb-7252.html"
     }
    ]
   },
