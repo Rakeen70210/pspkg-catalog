@@ -2,10 +2,44 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-24T09:37:58Z",
+ "generatedAt": "2026-12-24T15:45:09Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1274,
  "packages": [
+  {
+   "titleId": "PSPK13791",
+   "title": "Assassin's Creed Shadows",
+   "createdAt": "2026-09-26T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Assassins%20Creed%20Shadows-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Assassins%20Creed%20Shadows-1.webp",
+   "description": "Developer: Ubisoft Quebec\nPublisher: Ubisoft\nGenre: Action, RPG, Open World, Stealth\nRelease: 20/03/2025\nSource: pspkg.com\n\nAssassin s Creed Shadows - PS5 - Experience an epic historical action-adventure set in feudal Japan. Switch between a lethal shinobi Assassin and a legendary samurai as two unlikely allies discover their common destiny in a time of chaos. Game Features: • Two heroes: Naoe and Yasuke with complementary playstyles: silent stealth or devastating melee combat. • Living open world: Feudal Japan from castle towns and busy ports to peaceful shrines, with changing seasons and weather. • Your own league: Build a shinobi league and customize your hideout as you usher in a new era for Japan. Keywords: Assassin s Creed Shadows, AC Shadows, Ubisoft, feudal Japan, shinobi, samurai, open world, PS5",
+   "downloadSource": "https://pspkg.com/ps5/acs-13791.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Assassin's Creed Shadows (size n/a)",
+     "url": "https://pspkg.com/ps5/download-acs-13791.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA07520",
+   "title": "Instant Sports All-Stars",
+   "createdAt": "2026-12-19T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/instant-sports-all-stars.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/instant-sports-all-stars.webp",
+   "description": "Size: 1.0 GB\nPublisher: Maximum Entertainment France SAS\nGenre: Sports, Multiplayer\nSource: pspkg.com\n\nInstant Sports All-Stars - PS5 - A collection of easy-to-play sports inspired by American favorites, from baseball and hockey to basketball, bowling and the Burger Tower. Play across three environments with special rules, alone or with up to four players. Keywords: Instant Sports, All-Stars, party, sports, PS5, PPSA07520",
+   "downloadSource": "https://pspkg.com/ps5/isas-14826.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Instant Sports All-Stars (1.0 GB)",
+     "url": "https://pspkg.com/ps5/download-isas-14826.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14917",
    "title": "Harry Potter and the Philosopher's Stone",
@@ -1571,23 +1605,6 @@
    ]
   },
   {
-   "titleId": "PPSA07520",
-   "title": "Instant Sports All-Stars",
-   "createdAt": "2026-12-19T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/instant-sports-all-stars.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/instant-sports-all-stars.webp",
-   "description": "Size: 1.0 GB\nPublisher: Maximum Entertainment France SAS\nGenre: Sports, Multiplayer\nSource: pspkg.com\n\nInstant Sports All-Stars - PS5 - A collection of easy-to-play sports inspired by American favorites, from baseball and hockey to basketball, bowling and the Burger Tower. Play across three environments with special rules, alone or with up to four players. Keywords: Instant Sports, All-Stars, party, sports, PS5, PPSA07520",
-   "downloadSource": "https://pspkg.com/ps5/isas-14826.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Instant Sports All-Stars (1.0 GB)",
-     "url": "https://pspkg.com/ps5/download-isas-14826.html"
-    }
-   ]
-  },
-  {
    "titleId": "PPSA16492",
    "title": "Gigantosaurus: Dino Sports",
    "createdAt": "2026-12-19T00:00:00.000Z",
@@ -1618,23 +1635,6 @@
     {
      "name": "PSPKG — Cuisineer (3.0 GB)",
      "url": "https://pspkg.com/ps5/download-c-5-14824.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13791",
-   "title": "Assassin's Creed Shadows",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Assassins%20Creed%20Shadows-1.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Assassins%20Creed%20Shadows-1.webp",
-   "description": "Developer: Ubisoft Quebec\nPublisher: Ubisoft\nGenre: Action, RPG, Open World, Stealth\nRelease: 20/03/2025\nSource: pspkg.com\n\nAssassin s Creed Shadows - PS5 - Experience an epic historical action-adventure set in feudal Japan. Switch between a lethal shinobi Assassin and a legendary samurai as two unlikely allies discover their common destiny in a time of chaos. Game Features: • Two heroes: Naoe and Yasuke with complementary playstyles: silent stealth or devastating melee combat. • Living open world: Feudal Japan from castle towns and busy ports to peaceful shrines, with changing seasons and weather. • Your own league: Build a shinobi league and customize your hideout as you usher in a new era for Japan. Keywords: Assassin s Creed Shadows, AC Shadows, Ubisoft, feudal Japan, shinobi, samurai, open world, PS5",
-   "downloadSource": "https://pspkg.com/ps5/acs-13791.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Assassin's Creed Shadows (size n/a)",
-     "url": "https://pspkg.com/ps5/download-acs-13791.html"
     }
    ]
   },
