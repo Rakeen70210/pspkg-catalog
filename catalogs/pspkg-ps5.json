@@ -2,10 +2,146 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-25T10:08:13Z",
+ "generatedAt": "2026-12-25T16:15:43Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1284,
+ "packageCount": 1288,
  "packages": [
+  {
+   "titleId": "PSPK14026",
+   "title": "eFootball 2027",
+   "createdAt": "2026-10-04T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/efootball-2027.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/efootball-2027.webp",
+   "description": "Developer: Konami Digital Entertainment\nPublisher: Konami Digital Entertainment\nGenre: Sports\nRelease: 12/08/2026\nSource: pspkg.com\n\neFootball 2027 - PS5 - Step onto the pitch for the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game. The world s game, redefined for a new season: • Fluid Formation System: Adapt your tactics in real-time with the new Fluid Formation system, allowing your team s shape to shift dynamically between attacking and defending phases, mirroring the tactical evolution of modern football. • Custom Tournaments: Create and host your own competitions for up to eight players, setting custom rules and themes to prove who truly rules the pitch among your friends. • Overload Team Playstyle: Dominate the midfield with the new Overload Team Playstyle, designed to move multiple players toward the ball to create numerical superiority and overwhelm your opponent's defense. • Arabic Commentary & Menus: Immerse yourself in the beautiful game with…",
+   "downloadSource": "https://pspkg.com/ps5/e2027-14026.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — eFootball 2027 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-e2027-14026.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14932",
+   "title": "Mortal Kombat Komplete Edition",
+   "createdAt": "2026-12-25T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mkke.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mkke.webp",
+   "description": "Developer: Netherrealm Studios\nPublisher: Warner Bros. Interactive Entertainment\nGenre: Fighting\nRelease: 2012-02-28\nSource: pspkg.com\n\nMortal Kombat Komplete Edition (Unofficial Port) - PS5 - An unofficial native PS5 port of Mortal Kombat Komplete Edition, the 2011 reboot of the series with all of its downloadable content, running on jailbroken PS5 consoles. Game Features: • Smooth play: A steady 60 FPS in fights, with up to 4K output through AMD FSR. • Trophies: 50 PS5 trophies including Platinum that unlock even offline. • Online play: Ranked and Player Matches on the project's own servers, with leaderboards and no Online Pass. • Every mode: Story, Ladder, Tag Ladder, Challenge Tower, Krypt and Training are all available. Keywords: Mortal Kombat Komplete Edition, MK9, PS5, unofficial port, native PS5, NetherRealm, fighting",
+   "downloadSource": "https://pspkg.com/ps5/mkke-14932.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Mortal Kombat Komplete Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mkke-14932.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14931",
+   "title": "Mortal Kombat Arcade Kollection",
+   "createdAt": "2026-12-25T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mkak.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mkak.webp",
+   "description": "Developer: Netherrealm Studios, Other Ocean Interactive\nPublisher: Warner Bros. Interactive Entertainment\nGenre: Fighting\nRelease: 2011-08-30\nSource: pspkg.com\n\nMortal Kombat Arcade Kollection (Unofficial Port) - PS5 - An unofficial PS5 port of the PS3 version of Mortal Kombat Arcade Kollection, which brings three arcade classics together in their original arcade form. Game Features: • Three classics: Mortal Kombat, Mortal Kombat II and Ultimate Mortal Kombat 3 in one collection. • Arcade original: Each game as it was in the arcades. • Versus: Local 1v1 fights for two players. • Unofficial port: Fan-made PS5 port of the PS3 version, not an official release. Keywords: Mortal Kombat Arcade Kollection, PS5, unofficial port, PS3 to PS5, Ultimate Mortal Kombat 3, fighting",
+   "downloadSource": "https://pspkg.com/ps5/mkak-14931.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Mortal Kombat Arcade Kollection (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mkak-14931.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14930",
+   "title": "DuckTales: Remastered",
+   "createdAt": "2026-12-25T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/dr-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/dr-1.webp",
+   "description": "Developer: WayForward Technologies\nPublisher: Capcom\nGenre: Platform, Adventure\nRelease: 2013-08-13\nSource: pspkg.com\n\nDuckTales: Remastered (Unofficial Port) - PS5 - An unofficial PS5 port of the PS3 version of DuckTales: Remastered, the WayForward remake of the classic 8-bit platformer. Join Scrooge McDuck on a worldwide treasure hunt. Game Features: • Hand-drawn visuals: Redrawn sprites over re-imagined level backgrounds. • Pogo-cane action: Classic platforming with Scrooge's famous cane bounce. • Treasure hunt: Adventures around the world from the Amazon to the Moon. • Unofficial port: Fan-made PS5 port of the PS3 version, not an official release. Keywords: DuckTales Remastered, PS5, unofficial port, PS3 to PS5, WayForward, Capcom, Scrooge McDuck, platformer",
+   "downloadSource": "https://pspkg.com/ps5/dr-1-14930.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — DuckTales: Remastered (size n/a)",
+     "url": "https://pspkg.com/ps5/download-dr-1-14930.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14373",
+   "title": "Vampire The Masquerade Bloodlines 2",
+   "createdAt": "2026-11-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Vampire%20The%20Masquerade%20Bloodlines%202.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Vampire%20The%20Masquerade%20Bloodlines%202.webp",
+   "description": "Genre: RPG\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/vtmb2-14373.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Vampire The Masquerade Bloodlines 2 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-vtmb2-14373.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA34342",
+   "title": "Nickelodeon Extreme Tennis: Next!",
+   "createdAt": "2026-12-19T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/nickelodeon-extreme-tennis-next.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/nickelodeon-extreme-tennis-next.webp",
+   "description": "Size: 3.8 GB\nPublisher: Gameloft S.E.\nGenre: Sports, Multiplayer\nRelease: 2026-05-28\nSource: pspkg.com\n\nNickelodeon Extreme Tennis: Next! - PS5 - Play fast tennis matches as SpongeBob, Aang, the Ninja Turtles and other Nickelodeon stars. Customize your character with hundreds of outfits, use unique ultimate abilities, and play Story Mode or local split-screen 1v1. Keywords: Nickelodeon, Extreme Tennis, SpongeBob, tennis, PS5, PPSA34342",
+   "downloadSource": "https://pspkg.com/ps5/netn-14828.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Nickelodeon Extreme Tennis: Next! (3.8 GB)",
+     "url": "https://pspkg.com/ps5/download-netn-14828.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14911",
+   "title": "The Legend of Zelda Breath of the Wild",
+   "createdAt": "2026-12-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
+   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 03/03/2017\nSource: pspkg.com\n\nThe Legend of Zelda Breath of the Wild - PS5 (Unofficial Port) - Link wakes from a 100-year slumber with no memories and sets out across the ruined kingdom of Hyrule. Explore fields, forests and mountain peaks freely in this open-air adventure, now on PS5 as an unofficial port. Game Features: • Open world: A vast Hyrule to explore in any direction, climbing almost anything you see. • Survival: Hunt, gather and cook to restore health and withstand heat and cold. • Shrines: Over 100 puzzle shrines built around physics and the Sheikah Slate runes. • Combat: Weapons, bows and shields to use creatively against the monsters of Hyrule. • Unofficial port: Switch to PS5 port , not an official release. Keywords: The Legend of Zelda, Breath of the Wild, BotW, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
+   "downloadSource": "https://pspkg.com/ps5/tlozbotw-14911.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Legend of Zelda Breath of the Wild (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tlozbotw-14911.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14929",
+   "title": "Metroid Prime 4: Beyond",
+   "createdAt": "2026-12-25T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mp4b.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mp4b.webp",
+   "description": "Publisher: Nintendo\nGenre: Action, Adventure, Shooter\nRelease: 04/12/2025\nSource: pspkg.com\n\nMetroid Prime 4: Beyond - PS5 - The galaxy s greatest bounty hunter, Samus Aran, embarks on a new mission. Stranded on a mysterious planet, she must explore its ruins and find a way home. Game Features: • A World Unknown: Explore a mysterious planet and scan stone statues and ruins for clues on how to move forward. • First-Person Action: Fight hostile creatures with Samus s arm cannon. • Vi-O-La Bike: Ride across vast regions on Samus's new motorbike. • Unofficial PS5 Port: An experimental community build with an in-game settings menu (L1 + Touchpad Click). Keywords: Metroid Prime 4 Beyond, PS5, Port, Samus Aran, Nintendo, first-person shooter, adventure",
+   "downloadSource": "https://pspkg.com/ps5/mp4b-14929.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Metroid Prime 4: Beyond (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mp4b-14929.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14552",
    "title": "Grand Theft Auto VI (GTA 6)",
@@ -377,23 +513,6 @@
     {
      "name": "PSPKG — Plants vs. Zombies: Replanted (size n/a)",
      "url": "https://pspkg.com/ps5/download-pvzr-14285.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14911",
-   "title": "The Legend of Zelda Breath of the Wild",
-   "createdAt": "2026-12-22T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
-   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 03/03/2017\nSource: pspkg.com\n\nThe Legend of Zelda Breath of the Wild - PS5 (Unofficial Port) - Link wakes from a 100-year slumber with no memories and sets out across the ruined kingdom of Hyrule. Explore fields, forests and mountain peaks freely in this open-air adventure, now on PS5 as an unofficial port. Game Features: • Open world: A vast Hyrule to explore in any direction, climbing almost anything you see. • Survival: Hunt, gather and cook to restore health and withstand heat and cold. • Shrines: Over 100 puzzle shrines built around physics and the Sheikah Slate runes. • Combat: Weapons, bows and shields to use creatively against the monsters of Hyrule. • Unofficial port: Switch to PS5 port , not an official release. Keywords: The Legend of Zelda, Breath of the Wild, BotW, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
-   "downloadSource": "https://pspkg.com/ps5/tlozbotw-14911.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — The Legend of Zelda Breath of the Wild (size n/a)",
-     "url": "https://pspkg.com/ps5/download-tlozbotw-14911.html"
     }
    ]
   },
@@ -1771,23 +1890,6 @@
     {
      "name": "PSPKG — Nicktoons & The Dice of Destiny (19.2 GB)",
      "url": "https://pspkg.com/ps5/download-ntdod-14829.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA34342",
-   "title": "Nickelodeon Extreme Tennis: Next!",
-   "createdAt": "2026-12-19T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/nickelodeon-extreme-tennis-next.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/nickelodeon-extreme-tennis-next.webp",
-   "description": "Size: 3.8 GB\nPublisher: Gameloft S.E.\nGenre: Sports, Multiplayer\nRelease: 2026-05-28\nSource: pspkg.com\n\nNickelodeon Extreme Tennis: Next! - PS5 - Play fast tennis matches as SpongeBob, Aang, the Ninja Turtles and other Nickelodeon stars. Customize your character with hundreds of outfits, use unique ultimate abilities, and play Story Mode or local split-screen 1v1. Keywords: Nickelodeon, Extreme Tennis, SpongeBob, tennis, PS5, PPSA34342",
-   "downloadSource": "https://pspkg.com/ps5/netn-14828.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Nickelodeon Extreme Tennis: Next! (3.8 GB)",
-     "url": "https://pspkg.com/ps5/download-netn-14828.html"
     }
    ]
   },
@@ -10343,23 +10445,6 @@
    ]
   },
   {
-   "titleId": "PSPK14026",
-   "title": "eFootball 2027",
-   "createdAt": "2026-10-04T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/efootball-2027.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/efootball-2027.webp",
-   "description": "Developer: Konami Digital Entertainment\nPublisher: Konami Digital Entertainment\nGenre: Sports\nRelease: 12/08/2026\nSource: pspkg.com\n\neFootball 2027 - PS5 - Step onto the pitch for the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game. The world s game, redefined for a new season: • Fluid Formation System: Adapt your tactics in real-time with the new Fluid Formation system, allowing your team s shape to shift dynamically between attacking and defending phases, mirroring the tactical evolution of modern football. • Custom Tournaments: Create and host your own competitions for up to eight players, setting custom rules and themes to prove who truly rules the pitch among your friends. • Overload Team Playstyle: Dominate the midfield with the new Overload Team Playstyle, designed to move multiple players toward the ball to create numerical superiority and overwhelm your opponent's defense. • Arabic Commentary & Menus: Immerse yourself in the beautiful game with…",
-   "downloadSource": "https://pspkg.com/ps5/e2027-14026.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — eFootball 2027 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-e2027-14026.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK14020",
    "title": "Trails in the Sky 2nd Chapter",
    "createdAt": "2026-10-03T00:00:00.000Z",
@@ -11410,23 +11495,6 @@
     {
      "name": "PSPKG — Industria (size n/a)",
      "url": "https://pspkg.com/ps5/download-i-3-14476.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14373",
-   "title": "Vampire The Masquerade Bloodlines 2",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Vampire%20The%20Masquerade%20Bloodlines%202.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Vampire%20The%20Masquerade%20Bloodlines%202.webp",
-   "description": "Genre: RPG\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/vtmb2-14373.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Vampire The Masquerade Bloodlines 2 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-vtmb2-14373.html"
     }
    ]
   },
