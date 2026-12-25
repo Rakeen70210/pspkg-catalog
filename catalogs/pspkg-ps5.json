@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-25T16:15:43Z",
+ "generatedAt": "2026-12-25T22:23:45Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1288,
  "packages": [
+  {
+   "titleId": "PSPK14007",
+   "title": "EA Sports FC 27",
+   "createdAt": "2026-10-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
+   "description": "Developer: EA Canada (www.eacanada.com), EA Romania\nPublisher: Electronic Arts\nGenre: Sports\nRelease: 25/09/2026\nSource: pspkg.com\n\nEA Sports FC 27 - PS5 - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game. The world s game, redefined: • True-to-Football Gameplay: Feel greater control in every mode with more fluid, lifelike gameplay, featuring dynamic corners, enhanced attacking awareness, and player-focused defending tailored for competitive play. • The Grounds: Step into a social football playground where the streets meet the stadium. From Kickabouts and 1v1s to teaming up with friends in Clubs, connect with renowned football mentors and express yourself on and off the pitch. • Rebuilt Transfer Market: Sign your next star in Manager Career through a rebuilt Transfer Market with realistic player values and active club bidding, mastering new negotiation tactics and clauses. • Unrivalled Authenticity: Experience the world s game with 21,000+…",
+   "downloadSource": "https://pspkg.com/ps5/esf27-14007.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — EA Sports FC 27 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-esf27-14007.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14026",
    "title": "eFootball 2027",
@@ -5460,23 +5477,6 @@
     {
      "name": "PSPKG — Onimusha: Way of the Sword (size n/a)",
      "url": "https://pspkg.com/ps5/download-owots-14010.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14007",
-   "title": "EA Sports FC 27",
-   "createdAt": "2026-10-01T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
-   "description": "Developer: EA Canada (www.eacanada.com), EA Romania\nPublisher: Electronic Arts\nGenre: Sports\nRelease: 25/09/2026\nSource: pspkg.com\n\nEA Sports FC 27 - PS5 - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game. The world s game, redefined: • True-to-Football Gameplay: Feel greater control in every mode with more fluid, lifelike gameplay, featuring dynamic corners, enhanced attacking awareness, and player-focused defending tailored for competitive play. • The Grounds: Step into a social football playground where the streets meet the stadium. From Kickabouts and 1v1s to teaming up with friends in Clubs, connect with renowned football mentors and express yourself on and off the pitch. • Rebuilt Transfer Market: Sign your next star in Manager Career through a rebuilt Transfer Market with realistic player values and active club bidding, mastering new negotiation tactics and clauses. • Unrivalled Authenticity: Experience the world s game with 21,000+…",
-   "downloadSource": "https://pspkg.com/ps5/esf27-14007.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — EA Sports FC 27 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-esf27-14007.html"
     }
    ]
   },
