@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-24T21:54:11Z",
+ "generatedAt": "2026-12-25T04:01:12Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1284,
  "packages": [
+  {
+   "titleId": "PSPK14552",
+   "title": "Grand Theft Auto VI (GTA 6)",
+   "createdAt": "2026-11-25T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-vi.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-vi.webp",
+   "description": "Developer: Rockstar Games\nPublisher: Rockstar Games\nGenre: Action, Adventure\nSource: pspkg.com\n\nGrand Theft Auto VI - PS5 - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit street. Release date: 19/11/2026 A living open world with endless adventures: • The story of Lucia and Jason: the series first female protagonist, Lucia Caminos, and her partner Jason Duval — a Bonnie-and-Clyde style duo on the run from the law after a job gone wrong, pulled into a conspiracy that spans the entire state. • Vice City and Leonida: a massive map stretching from Vice City s vibrant beaches to the Leonida Keys, Port Gellhorn and Mount Kalaga, packed with detail and life. • Total freedom of play: drive, explore and heist your way through a dynamic world that reacts to your every move, with countless main and side missions and a thriving nightlife. • A current-gen experience: a more realistic, reactive world than any…",
+   "downloadSource": "https://pspkg.com/ps5/gtavig6-14552.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Grand Theft Auto VI (GTA 6) (size n/a)",
+     "url": "https://pspkg.com/ps5/download-gtavig6-14552.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14908",
    "title": "Cricket 26",
@@ -513,23 +530,6 @@
     {
      "name": "PSPKG — Call of Duty Modern Warfare 4 (size n/a)",
      "url": "https://pspkg.com/ps5/download-codmw4-14820.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14552",
-   "title": "Grand Theft Auto VI (GTA 6)",
-   "createdAt": "2026-11-25T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-vi.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-vi.webp",
-   "description": "Developer: Rockstar Games\nPublisher: Rockstar Games\nGenre: Action, Adventure\nSource: pspkg.com\n\nGrand Theft Auto VI - PS5 - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit street. Release date: 19/11/2026 A living open world with endless adventures: • The story of Lucia and Jason: the series first female protagonist, Lucia Caminos, and her partner Jason Duval — a Bonnie-and-Clyde style duo on the run from the law after a job gone wrong, pulled into a conspiracy that spans the entire state. • Vice City and Leonida: a massive map stretching from Vice City s vibrant beaches to the Leonida Keys, Port Gellhorn and Mount Kalaga, packed with detail and life. • Total freedom of play: drive, explore and heist your way through a dynamic world that reacts to your every move, with countless main and side missions and a thriving nightlife. • A current-gen experience: a more realistic, reactive world than any…",
-   "downloadSource": "https://pspkg.com/ps5/gtavig6-14552.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Grand Theft Auto VI (GTA 6) (size n/a)",
-     "url": "https://pspkg.com/ps5/download-gtavig6-14552.html"
     }
    ]
   },
