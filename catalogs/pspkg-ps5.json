@@ -2,10 +2,61 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-26T10:38:32Z",
+ "generatedAt": "2026-12-26T16:46:19Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1288,
+ "packageCount": 1289,
  "packages": [
+  {
+   "titleId": "PPSA14455",
+   "title": "Empire of the Ants",
+   "createdAt": "2025-11-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Empire%20of%20the%20Ants%20PS5.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Empire%20of%20the%20Ants%20PS5.webp",
+   "description": "Region: USA\nSize: 57GB\nGenre: Adventure, Strategy\nRelease: 2024\nSource: pspkg.com\n\nEmpire of the Ants is a photorealistic third-person real-time strategy game developed by Tower Five and published for PS5 by Microids. Take the role of a determined ant and guide a colony through a changing forest where survival depends on cooperation, planning, and adaptation. Features - Explore a living forest rendered with detailed environments, wildlife, changing weather, and a day-night cycle. - Command ant legions, gather resources, build alliances, and use different species to support the colony. - Plan battles and manage territory in real-time while responding to threats and opportunities. - Follow a single-player campaign inspired by Bernard Werber's universe and learn the rhythms of the colony. Gameplay Players scout the terrain, organize workers and soldiers, and choose when to expand or defend. Observation and strategy work together as the colony adapts to seasonal changes…",
+   "downloadSource": "https://pspkg.com/ps5/eota-6914.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Empire of the Ants (57GB)",
+     "url": "https://pspkg.com/ps5/download-eota-6914.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA23616",
+   "title": "Citizen Sleeper 2: Starward Vector",
+   "createdAt": "2026-12-26T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/cs2sv.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/cs2sv.webp",
+   "description": "Developer: Jump Over The Age\nPublisher: Fellow Traveller Games\nGenre: RPG\nRelease: 31/01/2025\nSource: pspkg.com\n\nCitizen Sleeper 2: Starward Vector - PS5 - The sequel to the acclaimed tabletop-inspired RPG: you are a Sleeper, an emulated human mind in an artificial body, on the run from the corporation that made you and the gang that wants to control you. Game Features: • Dice system: The award-winning dice system returns revised with stress, damaged dice and system glitches. • Push your luck: Each class has a unique Push ability to reroll your fate or bet everything on one die. • Your crew: Build a network of crew and allies and take on dangerous contracts together. • Navigate the Belt: Chart your own course from hub to hub with complete freedom across the system. Keywords: Citizen Sleeper 2, Starward Vector, PS5, PPSA23616.",
+   "downloadSource": "https://pspkg.com/ps5/cs2sv-14955.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Citizen Sleeper 2: Starward Vector (size n/a)",
+     "url": "https://pspkg.com/ps5/download-cs2sv-14955.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA19590",
+   "title": "Darkest Dungeon II",
+   "createdAt": "2026-04-12T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Darkest%20Dungeon%20II%20PS5.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Darkest%20Dungeon%20II%20PS5.webp",
+   "description": "Region: USA\nSize: 5GB\nGenre: RPG, Roguelike, Turn-Based\nRelease: July 15, 2024\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/ddii-7423.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Darkest Dungeon II (5GB)",
+     "url": "https://pspkg.com/ps5/download-ddii-7423.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14927",
    "title": "Harry Potter: Quidditch Champions",
@@ -18146,23 +18197,6 @@
    ]
   },
   {
-   "titleId": "PPSA14455",
-   "title": "Empire of the Ants",
-   "createdAt": "2025-11-22T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Empire%20of%20the%20Ants%20PS5.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Empire%20of%20the%20Ants%20PS5.webp",
-   "description": "Region: USA\nSize: 57GB\nGenre: Adventure, Strategy\nRelease: 2024\nSource: pspkg.com\n\nEmpire of the Ants is a photorealistic third-person real-time strategy game developed by Tower Five and published for PS5 by Microids. Take the role of a determined ant and guide a colony through a changing forest where survival depends on cooperation, planning, and adaptation. Features - Explore a living forest rendered with detailed environments, wildlife, changing weather, and a day-night cycle. - Command ant legions, gather resources, build alliances, and use different species to support the colony. - Plan battles and manage territory in real-time while responding to threats and opportunities. - Follow a single-player campaign inspired by Bernard Werber's universe and learn the rhythms of the colony. Gameplay Players scout the terrain, organize workers and soldiers, and choose when to expand or defend. Observation and strategy work together as the colony adapts to seasonal changes…",
-   "downloadSource": "https://pspkg.com/ps5/eota-6914.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Empire of the Ants (57GB)",
-     "url": "https://pspkg.com/ps5/download-eota-6914.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK06695",
    "title": "Elex 2",
    "createdAt": "2025-11-22T00:00:00.000Z",
@@ -20403,23 +20437,6 @@
     {
      "name": "PSPKG — PAC-Man World Re-PAC (8GB)",
      "url": "https://pspkg.com/ps5/download-pmwrp-7460.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA19590",
-   "title": "Darkest Dungeon II",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Darkest%20Dungeon%20II%20PS5.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Darkest%20Dungeon%20II%20PS5.webp",
-   "description": "Region: USA\nSize: 5GB\nGenre: RPG, Roguelike, Turn-Based\nRelease: July 15, 2024\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/ddii-7423.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Darkest Dungeon II (5GB)",
-     "url": "https://pspkg.com/ps5/download-ddii-7423.html"
     }
    ]
   },
