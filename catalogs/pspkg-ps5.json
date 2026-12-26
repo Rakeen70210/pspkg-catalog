@@ -2,10 +2,44 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-26T04:31:17Z",
+ "generatedAt": "2026-12-26T10:38:32Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1288,
  "packages": [
+  {
+   "titleId": "PSPK14927",
+   "title": "Harry Potter: Quidditch Champions",
+   "createdAt": "2026-12-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/hpqc.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hpqc.webp",
+   "description": "Size: 13.59 GB\nPublisher: Warner Bros. Interactive\nGenre: Sports, Action, Multiplayer\nRelease: 03/09/2024\nSource: pspkg.com\n\nHarry Potter: Quidditch Champions - PS5 - Immerse yourself in the enchanting world of Quidditch, playing solo or sharing the magic with friends and family. Game Features: • Every Position: Chaser, Seeker, Keeper or Beater each with its own unique play style, in legendary Quidditch arenas. • Multiple Ways to Play: Career Mode, Exhibition and Player vs Player from the Weasley Burrow to the Quidditch World Cup, solo or in teams of up to 3. • Your Quidditch, Your Way: Skill points, brooms and cosmetics tailor your play style and play as yourself or iconic Harry Potter characters. • Offline Patch: Patched to play offline np-fake-signin is required and the BackPort is mandatory. Keywords: Harry Potter Quidditch Champions, PS5, Quidditch, Warner Bros, Hogwarts, sports, co-op",
+   "downloadSource": "https://pspkg.com/ps5/hpqc-14927.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Harry Potter: Quidditch Champions (13.59 GB)",
+     "url": "https://pspkg.com/ps5/download-hpqc-14927.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14866",
+   "title": "Ereban: Shadow Legacy",
+   "createdAt": "2026-12-21T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/esl.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/esl.webp",
+   "description": "Publisher: SelectaVisión S.L.U.\nGenre: Stealth, Platform\nRelease: 16/04/2026\nSource: pspkg.com\n\nEreban: Shadow Legacy - PS5 - A fast-paced stealth platformer where you play as Ayana, the last descendant of a forgotten race. Game Features: • Shadow Merge: Dive into shadows to climb walls and move unseen. • Your playstyle: Lethal or non-lethal powers and high-tech gadgets. • Your legacy: Uncover the truth about your past in a morally grey universe. Keywords: Ereban Shadow Legacy, stealth, platformer, PS5",
+   "downloadSource": "https://pspkg.com/ps5/esl-14866.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Ereban: Shadow Legacy (size n/a)",
+     "url": "https://pspkg.com/ps5/download-esl-14866.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14820",
    "title": "Call of Duty Modern Warfare 4",
@@ -224,23 +258,6 @@
     {
      "name": "PSPKG — UFL (62.28 GB)",
      "url": "https://pspkg.com/ps5/download-u-1-14928.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14927",
-   "title": "Harry Potter: Quidditch Champions",
-   "createdAt": "2026-12-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/hpqc.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hpqc.webp",
-   "description": "Size: 13.59 GB\nPublisher: Warner Bros. Interactive\nGenre: Sports, Action, Multiplayer\nRelease: 03/09/2024\nSource: pspkg.com\n\nHarry Potter: Quidditch Champions - PS5 - Immerse yourself in the enchanting world of Quidditch, playing solo or sharing the magic with friends and family. Game Features: • Every Position: Chaser, Seeker, Keeper or Beater each with its own unique play style, in legendary Quidditch arenas. • Multiple Ways to Play: Career Mode, Exhibition and Player vs Player from the Weasley Burrow to the Quidditch World Cup, solo or in teams of up to 3. • Your Quidditch, Your Way: Skill points, brooms and cosmetics tailor your play style and play as yourself or iconic Harry Potter characters. • Offline Patch: Patched to play offline np-fake-signin is required and the BackPort is mandatory. Keywords: Harry Potter Quidditch Champions, PS5, Quidditch, Warner Bros, Hogwarts, sports, co-op",
-   "downloadSource": "https://pspkg.com/ps5/hpqc-14927.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Harry Potter: Quidditch Champions (13.59 GB)",
-     "url": "https://pspkg.com/ps5/download-hpqc-14927.html"
     }
    ]
   },
@@ -1210,23 +1227,6 @@
     {
      "name": "PSPKG — Gundam Breaker 4 (35GB)",
      "url": "https://pspkg.com/ps5/download-gb4-7465.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14866",
-   "title": "Ereban: Shadow Legacy",
-   "createdAt": "2026-12-21T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/esl.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/esl.webp",
-   "description": "Publisher: SelectaVisión S.L.U.\nGenre: Stealth, Platform\nRelease: 16/04/2026\nSource: pspkg.com\n\nEreban: Shadow Legacy - PS5 - A fast-paced stealth platformer where you play as Ayana, the last descendant of a forgotten race. Game Features: • Shadow Merge: Dive into shadows to climb walls and move unseen. • Your playstyle: Lethal or non-lethal powers and high-tech gadgets. • Your legacy: Uncover the truth about your past in a morally grey universe. Keywords: Ereban Shadow Legacy, stealth, platformer, PS5",
-   "downloadSource": "https://pspkg.com/ps5/esl-14866.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Ereban: Shadow Legacy (size n/a)",
-     "url": "https://pspkg.com/ps5/download-esl-14866.html"
     }
    ]
   },
