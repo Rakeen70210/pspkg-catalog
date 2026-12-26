@@ -2,10 +2,78 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-26T16:46:19Z",
+ "generatedAt": "2026-12-26T22:54:46Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1289,
+ "packageCount": 1288,
  "packages": [
+  {
+   "titleId": "PPSA08194",
+   "title": "Asterigos Curse of the Stars",
+   "createdAt": "2026-04-12T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Asterigos%20Curse%20of%20the%20Stars%20PS5.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Asterigos%20Curse%20of%20the%20Stars%20PS5.webp",
+   "description": "Region: EUR\nSize: 27GB\nGenre: Action, Adventure, RPG\nRelease: October 11, 2022\nSource: pspkg.com\n\nAsterigos: Curse of the Stars is a single-player action RPG from Acme Gamestudio and tinyBuild. Released for PS5 on October 8, 2022 , it follows Hilda, a Northwind Legion warrior who enters the cursed city of Aphes to find her lost father. Key Features: • Explore Aphes: Discover a magical city inspired by ancient Rome and classical Greek designs, from misty bazaars and sewers to forests and crystal-filled chasms. • Choose your weapons: Combine two of six distinct weapons—sword and shield, dual blades, spear, hammer, staff, or magic bracelets—to shape your combat style. • Master the talent system: Expand Hilda’s abilities and switch between close-range, defensive, precise, and magical approaches. • Face dangerous foes: Battle dozens of monsters and unique bosses, each designed around different mechanics and challenges. • Uncover a city’s curse: Piece together Aphes’ history through…",
+   "downloadSource": "https://pspkg.com/ps5/acots-7335.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Asterigos Curse of the Stars (27GB)",
+     "url": "https://pspkg.com/ps5/download-acots-7335.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA07570",
+   "title": "Mortal Kombat 1",
+   "createdAt": "2026-04-12T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b28d24d8ac17.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b28d24d8ac17.webp",
+   "description": "Region: USA\nSize: 77GB\nGenre: Fighting\nRelease: 2023\nSource: pspkg.com\n\nThis PS5 title offers a القتال experience with a Single Player / Multiplayer focus, presented through a structured profile that makes its gameplay identity easy to explore. Its recorded release date is September 19, 2023, and the experience is built around discovering its world and meeting its challenges. Key Features - A PS5 experience presented in a clear and readable game profile. - Gameplay centered on Single Player / Multiplayer with room to explore the title s content. - Organized information that introduces the game s broad genre and visual identity. Story and World The game places players in its own world and invites them to explore the environments, characters, and challenges that shape the experience, without adding unverified claims. Keywords PS5 game, PlayStation 5, القتال, Single Player / Multiplayer, game information.",
+   "downloadSource": "https://pspkg.com/ps5/mk1-7260.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Mortal Kombat 1 (77GB)",
+     "url": "https://pspkg.com/ps5/download-mk1-7260.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK13993",
+   "title": "007 First Light",
+   "createdAt": "2026-09-29T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
+   "description": "Developer: IO Interactive\nPublisher: IO Interactive, Amazon MGM Studios\nGenre: Action, Adventure\nRelease: 27/05/2026\nSource: pspkg.com\n\n007 First Light - PS5 - Discover the origin story of the world s most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behind HITMAN. Earn the Number. Become the legend: • A Reimagined Origin: Follow a young, resourceful, and sometimes reckless James Bond as he earns his place in MI6 s newly revived Double 0 program, uncovering the events that forge a legend. • Your Approach, Your Mission: Go silent or go loud — fight with fists or firepower, use high-tech gadgets to infiltrate, or bluff your way past guards. Every mission offers complete freedom in how you execute it. • A Cinematic Espionage Adventure: Embark on missions across breathtaking locations , drive iconic vehicles, and pursue a rogue agent who is always one step ahead in a globe-trotting campaign. • Replayable Stealth Action: Test your skills and replay favorite missions with additional…",
+   "downloadSource": "https://pspkg.com/ps5/007fl-13993.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — 007 First Light (size n/a)",
+     "url": "https://pspkg.com/ps5/download-007fl-13993.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK13997",
+   "title": "Marvel's Wolverine",
+   "createdAt": "2026-10-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
+   "description": "Developer: Insomniac Games\nPublisher: Sony Interactive Entertainment\nGenre: Action, Adventure, Fighting\nRelease: 15/09/2026\nSource: pspkg.com\n\nMarvel s Wolverine - PS5 - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game from Insomniac Games. A vengeful journey through the world of mutants: • An Original, Gripping Story: Follow Logan three years after leaving his team, as he rejoins Team X in their darkest hour to confront his forgotten past and save mutants from Bolivar Trask. • Brutal, Fast-Paced Combat: Use adamantium claws in fast, fluid close-quarters combat, and evolve with swappable Techniques and Adaptations to eviscerate your enemies with relentless rage. • Global Locations: Travel the world from the frozen Canadian wilderness to the narrow streets of Tokyo and the island nation of Madripoor, in a journey full of thrilling set pieces. • Play as Wolverine: Unleash unbridled fury and unrivaled resilience in a strictly single-player, character-driven…",
+   "downloadSource": "https://pspkg.com/ps5/mw-13997.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Marvel's Wolverine (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mw-13997.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA14455",
    "title": "Empire of the Ants",
@@ -649,23 +717,6 @@
     {
      "name": "PSPKG — Gear.Club Unlimited 3 (size n/a)",
      "url": "https://pspkg.com/ps5/download-gcu3-14821.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13997",
-   "title": "Marvel's Wolverine",
-   "createdAt": "2026-10-01T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
-   "description": "Developer: Insomniac Games\nPublisher: Sony Interactive Entertainment\nGenre: Action, Adventure, Fighting\nRelease: 15/09/2026\nSource: pspkg.com\n\nMarvel s Wolverine - PS5 - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game from Insomniac Games. A vengeful journey through the world of mutants: • An Original, Gripping Story: Follow Logan three years after leaving his team, as he rejoins Team X in their darkest hour to confront his forgotten past and save mutants from Bolivar Trask. • Brutal, Fast-Paced Combat: Use adamantium claws in fast, fluid close-quarters combat, and evolve with swappable Techniques and Adaptations to eviscerate your enemies with relentless rage. • Global Locations: Travel the world from the frozen Canadian wilderness to the narrow streets of Tokyo and the island nation of Madripoor, in a journey full of thrilling set pieces. • Play as Wolverine: Unleash unbridled fury and unrivaled resilience in a strictly single-player, character-driven…",
-   "downloadSource": "https://pspkg.com/ps5/mw-13997.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Marvel's Wolverine (size n/a)",
-     "url": "https://pspkg.com/ps5/download-mw-13997.html"
     }
    ]
   },
@@ -5545,23 +5596,6 @@
     {
      "name": "PSPKG — Ready or Not (size n/a)",
      "url": "https://pspkg.com/ps5/download-ron-13998.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13993",
-   "title": "007 First Light",
-   "createdAt": "2026-09-29T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
-   "description": "Developer: IO Interactive\nPublisher: IO Interactive, Amazon MGM Studios\nGenre: Action, Adventure\nRelease: 27/05/2026\nSource: pspkg.com\n\n007 First Light - PS5 - Discover the origin story of the world s most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behind HITMAN. Earn the Number. Become the legend: • A Reimagined Origin: Follow a young, resourceful, and sometimes reckless James Bond as he earns his place in MI6 s newly revived Double 0 program, uncovering the events that forge a legend. • Your Approach, Your Mission: Go silent or go loud — fight with fists or firepower, use high-tech gadgets to infiltrate, or bluff your way past guards. Every mission offers complete freedom in how you execute it. • A Cinematic Espionage Adventure: Embark on missions across breathtaking locations , drive iconic vehicles, and pursue a rogue agent who is always one step ahead in a globe-trotting campaign. • Replayable Stealth Action: Test your skills and replay favorite missions with additional…",
-   "downloadSource": "https://pspkg.com/ps5/007fl-13993.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — 007 First Light (size n/a)",
-     "url": "https://pspkg.com/ps5/download-007fl-13993.html"
     }
    ]
   },
@@ -14882,23 +14916,6 @@
    ]
   },
   {
-   "titleId": "PSPK14259",
-   "title": "Mortal Kombat 1 + DLCs",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Mortal%20Kombat%201%20%2B%20DLCs.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Mortal%20Kombat%201%20%2B%20DLCs.webp",
-   "description": "Genre: Fighting\nRelease: 2025-05-14\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/mk1d-14259.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Mortal Kombat 1 + DLCs (size n/a)",
-     "url": "https://pspkg.com/ps5/download-mk1d-14259.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK14256",
    "title": "Minecraft Dungeons II",
    "createdAt": "2026-11-24T00:00:00.000Z",
@@ -16973,23 +16990,6 @@
    ]
   },
   {
-   "titleId": "PPSA08194",
-   "title": "Asterigos Curse of the Stars",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Asterigos%20Curse%20of%20the%20Stars%20PS5.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Asterigos%20Curse%20of%20the%20Stars%20PS5.webp",
-   "description": "Region: EUR\nSize: 27GB\nGenre: Action, Adventure, RPG\nRelease: October 11, 2022\nSource: pspkg.com\n\nAsterigos: Curse of the Stars is a single-player action RPG from Acme Gamestudio and tinyBuild. Released for PS5 on October 8, 2022 , it follows Hilda, a Northwind Legion warrior who enters the cursed city of Aphes to find her lost father. Key Features: • Explore Aphes: Discover a magical city inspired by ancient Rome and classical Greek designs, from misty bazaars and sewers to forests and crystal-filled chasms. • Choose your weapons: Combine two of six distinct weapons—sword and shield, dual blades, spear, hammer, staff, or magic bracelets—to shape your combat style. • Master the talent system: Expand Hilda’s abilities and switch between close-range, defensive, precise, and magical approaches. • Face dangerous foes: Battle dozens of monsters and unique bosses, each designed around different mechanics and challenges. • Uncover a city’s curse: Piece together Aphes’ history through…",
-   "downloadSource": "https://pspkg.com/ps5/acots-7335.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Asterigos Curse of the Stars (27GB)",
-     "url": "https://pspkg.com/ps5/download-acots-7335.html"
-    }
-   ]
-  },
-  {
    "titleId": "PPSA03524",
    "title": "Grand Theft Auto: San Andreas – The Definitive Edition",
    "createdAt": "2026-04-12T00:00:00.000Z",
@@ -17003,23 +17003,6 @@
     {
      "name": "PSPKG — Grand Theft Auto: San Andreas – The Definitive Edition (30GB)",
      "url": "https://pspkg.com/ps5/download-gtasatde-7305.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA07570",
-   "title": "Mortal Kombat 1",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b28d24d8ac17.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b28d24d8ac17.webp",
-   "description": "Region: USA\nSize: 77GB\nGenre: Fighting\nRelease: 2023\nSource: pspkg.com\n\nThis PS5 title offers a القتال experience with a Single Player / Multiplayer focus, presented through a structured profile that makes its gameplay identity easy to explore. Its recorded release date is September 19, 2023, and the experience is built around discovering its world and meeting its challenges. Key Features - A PS5 experience presented in a clear and readable game profile. - Gameplay centered on Single Player / Multiplayer with room to explore the title s content. - Organized information that introduces the game s broad genre and visual identity. Story and World The game places players in its own world and invites them to explore the environments, characters, and challenges that shape the experience, without adding unverified claims. Keywords PS5 game, PlayStation 5, القتال, Single Player / Multiplayer, game information.",
-   "downloadSource": "https://pspkg.com/ps5/mk1-7260.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Mortal Kombat 1 (77GB)",
-     "url": "https://pspkg.com/ps5/download-mk1-7260.html"
     }
    ]
   },
