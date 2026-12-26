@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-25T22:23:45Z",
+ "generatedAt": "2026-12-26T04:31:17Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1288,
  "packages": [
+  {
+   "titleId": "PSPK14820",
+   "title": "Call of Duty Modern Warfare 4",
+   "createdAt": "2026-12-19T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/call-of-duty-modern-warfare-4.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/call-of-duty-modern-warfare-4.webp",
+   "description": "Developer: Infinity Ward\nPublisher: Activision\nGenre: Action, Shooter\nRelease: 23/10/2026\nSource: pspkg.com\n\nCall of Duty Modern Warfare 4 - PS5 - War erupts on the Korean Peninsula as North Korea launches a full-scale invasion that threatens the whole world. Fight as Private Park, a young South Korean soldier facing live combat for the first time, as the story of Captain Price continues. Game Features: • Gripping campaign: 13 missions across three acts from the Korean front lines to New York, Paris and Mumbai. • Warfare without limits: Large-scale battles and covert missions with combined-arms warfare and cinematic set pieces. • Authentic gunplay: A new weapon-first technology with precise aiming, physical handling and realistic audio. Keywords: Call of Duty, Modern Warfare 4, MW4, Captain Price, Infinity Ward, FPS, campaign, PS5",
+   "downloadSource": "https://pspkg.com/ps5/codmw4-14820.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Call of Duty Modern Warfare 4 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-codmw4-14820.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14007",
    "title": "EA Sports FC 27",
@@ -649,23 +666,6 @@
     {
      "name": "PSPKG — Enotria The Last Song Deluxe Edition (8 GB)",
      "url": "https://pspkg.com/ps5/download-etlsde-7019.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14820",
-   "title": "Call of Duty Modern Warfare 4",
-   "createdAt": "2026-12-19T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/call-of-duty-modern-warfare-4.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/call-of-duty-modern-warfare-4.webp",
-   "description": "Developer: Infinity Ward\nPublisher: Activision\nGenre: Action, Shooter\nRelease: 23/10/2026\nSource: pspkg.com\n\nCall of Duty Modern Warfare 4 - PS5 - War erupts on the Korean Peninsula as North Korea launches a full-scale invasion that threatens the whole world. Fight as Private Park, a young South Korean soldier facing live combat for the first time, as the story of Captain Price continues. Game Features: • Gripping campaign: 13 missions across three acts from the Korean front lines to New York, Paris and Mumbai. • Warfare without limits: Large-scale battles and covert missions with combined-arms warfare and cinematic set pieces. • Authentic gunplay: A new weapon-first technology with precise aiming, physical handling and realistic audio. Keywords: Call of Duty, Modern Warfare 4, MW4, Captain Price, Infinity Ward, FPS, campaign, PS5",
-   "downloadSource": "https://pspkg.com/ps5/codmw4-14820.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Call of Duty Modern Warfare 4 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-codmw4-14820.html"
     }
    ]
   },
