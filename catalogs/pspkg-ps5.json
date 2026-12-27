@@ -2,10 +2,112 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-27T11:10:27Z",
+ "generatedAt": "2026-12-27T17:18:19Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1282,
+ "packageCount": 1284,
  "packages": [
+  {
+   "titleId": "PSPK14612",
+   "title": "Mario Kart World",
+   "createdAt": "2026-12-07T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
+   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Racing, Multiplayer\nRelease: 05/06/2025\nSource: pspkg.com\n\nMario Kart World - PS5 (Unofficial Port) - Hit the open road with Mario and friends and race across a sprawling, interconnected world, now on PS5 as an unofficial port. A world of racing awaits: • An interconnected world: Drive between courses and regions like the Mushroom Kingdom, Crown City and Starview Peak. • Race with friends: Up to 4 players on one system and up to 24 racers online. • Knockout Tour: Survive elimination checkpoints across long routes that link the courses. • Unofficial port: Fan-made PS5 port , not an official release. Keywords: Mario Kart World, PS5, Unofficial Port, Nintendo, kart racing, multiplayer, Knockout Tour, Mushroom Kingdom",
+   "downloadSource": "https://pspkg.com/ps5/mkw-14612.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Mario Kart World (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mkw-14612.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA25717",
+   "title": "End of Abyss",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b3125a68ded0.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b3125a68ded0.webp",
+   "description": "Developer: Section 9\nPublisher: Epic Games\nGenre: Action, Shooter\nRelease: 01/10/2026\nSource: pspkg.com\n\nEnd of Abyss - PS5 - End of Abyss is a third-person action shooter from Section 9, a small studio in Malmö, Sweden. You play as Cel, a young combat technician sent into a vast underground compound to investigate strange disturbances, and the mission soon turns into a desperate descent through a broken, abandoned facility full of twisted creatures. Game Features: • Descend into the Abyss: a sprawling underground complex where broken machines whisper from the depths and nothing you meet is fully human. • Fight to survive: upgrade your gear and adapt to outlast the monstrous horrors that roam the facility. • Explore lost paths: branching routes and hidden areas open up with your Scanner and new tools, letting you return to sealed corridors and secrets. Keywords: End of Abyss PS5, End of Abyss FPKG, End of Abyss PPSA25717, Section 9 third-person shooter",
+   "downloadSource": "https://pspkg.com/ps5/eoa-14960.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — End of Abyss (size n/a)",
+     "url": "https://pspkg.com/ps5/download-eoa-14960.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK13919",
+   "title": "Sonic Racing CrossWorlds Deluxe Edition",
+   "createdAt": "2026-09-26T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b2845cecd49c.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b2845cecd49c.webp",
+   "description": "Developer: Sonic Team\nPublisher: SEGA\nGenre: Racing\nRelease: 25/09/2025\nSource: pspkg.com\n\nSonic Racing: CrossWorlds - PS5 - Race across land, sea, air, space and time as Sonic and friends warp through Travel Rings into new worlds mid-race. Game Features: • Travel Rings: jump between dimensions with new routes and surprises in every race. • Your machine: build and customize your vehicle and gadgets to match your racing style. • Play your way: solo or as a team, offline and online against players from around the world. Keywords: Sonic Racing CrossWorlds, Sonic Team, SEGA, kart racing, PS5",
+   "downloadSource": "https://pspkg.com/ps5/srcde-13919.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Sonic Racing CrossWorlds Deluxe Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-srcde-13919.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA08604",
+   "title": "DreadOut 2",
+   "createdAt": "2026-12-19T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/dreadout-2.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/dreadout-2.webp",
+   "description": "Size: 16.0 GB\nPublisher: Digerati Distribution\nGenre: Horror, Action\nRelease: 2022-07-20\nSource: pspkg.com\n\nDreadOut 2 - PS5 - A third-person horror adventure inspired by Indonesian folklore. Play as Linda, a high school student who can see ghosts, and use her smartphone camera and melee weapons to hunt the spirits threatening her hometown. Keywords: DreadOut 2, horror, Indonesian folklore, ghosts, PS5, PPSA08604",
+   "downloadSource": "https://pspkg.com/ps5/d2-14834.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — DreadOut 2 (16.0 GB)",
+     "url": "https://pspkg.com/ps5/download-d2-14834.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA21629",
+   "title": "Green Hell",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/gh.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/gh.webp",
+   "description": "Developer: Creepy Jar\nPublisher: Creepy Jar SA\nGenre: Survival, Simulation\nRelease: 08/07/2024\nSource: pspkg.com\n\nGreen Hell - PS5 - Green Hell is an open-world survival simulator set deep in the Amazon rainforest. Stranded and alone, you must stay alive against hunger, wild animals, disease and the dangers of the unknown, while solitude slowly wears down not only your body but your mind. Game Features: • Survive the Amazon: a dense and hostile rainforest where every choice about food, water and shelter matters. • Body and mind: isolation takes its toll on your sanity as well as your health, so you must care for both. • How long can you last? craft, hunt and build to push your survival further against the jungle. Keywords: Green Hell PS5, Green Hell FPKG, Green Hell PPSA21629, Creepy Jar survival game",
+   "downloadSource": "https://pspkg.com/ps5/gh-14959.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Green Hell (size n/a)",
+     "url": "https://pspkg.com/ps5/download-gh-14959.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA24516",
+   "title": "DreadOut Remastered Collection",
+   "createdAt": "2026-12-18T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/dreadout-remastered-collection.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/dreadout-remastered-collection.webp",
+   "description": "Size: 6.7 GB\nDeveloper: Digital Happiness\nPublisher: Soft Source\nGenre: Horror, Adventure\nRelease: 2025-01-16\nSource: pspkg.com\n\nDreadOut Remastered Collection - PS5 - A collection of the original DreadOut and DreadOut: Keepers of the Dark. Play as Linda, a high school student trapped in an abandoned town, using her phone and camera against terrifying ghosts. Keywords: DreadOut, Remastered Collection, horror, PS5, PPSA24516.",
+   "downloadSource": "https://pspkg.com/ps5/drc-14746.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — DreadOut Remastered Collection (6.7 GB)",
+     "url": "https://pspkg.com/ps5/download-drc-14746.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA31215",
    "title": "Atelier Ryza 2 Lost Legends & the Secret Fairy DX",
@@ -1622,23 +1724,6 @@
    ]
   },
   {
-   "titleId": "PSPK13919",
-   "title": "Sonic Racing CrossWorlds Deluxe Edition",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b2845cecd49c.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b2845cecd49c.webp",
-   "description": "Developer: Sonic Team\nPublisher: SEGA\nGenre: Racing\nRelease: 25/09/2025\nSource: pspkg.com\n\nSonic Racing: CrossWorlds - PS5 - Race across land, sea, air, space and time as Sonic and friends warp through Travel Rings into new worlds mid-race. Game Features: • Travel Rings: jump between dimensions with new routes and surprises in every race. • Your machine: build and customize your vehicle and gadgets to match your racing style. • Play your way: solo or as a team, offline and online against players from around the world. Keywords: Sonic Racing CrossWorlds, Sonic Team, SEGA, kart racing, PS5",
-   "downloadSource": "https://pspkg.com/ps5/srcde-13919.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Sonic Racing CrossWorlds Deluxe Edition (size n/a)",
-     "url": "https://pspkg.com/ps5/download-srcde-13919.html"
-    }
-   ]
-  },
-  {
    "titleId": "PPSA31217",
    "title": "Atelier Ryza 3 Alchemist of the End & the Secret Key DX",
    "createdAt": "2026-11-24T00:00:00.000Z",
@@ -1924,23 +2009,6 @@
     {
      "name": "PSPKG — Kamla (2.3 GB)",
      "url": "https://pspkg.com/ps5/download-k-2-14835.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA08604",
-   "title": "DreadOut 2",
-   "createdAt": "2026-12-19T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/dreadout-2.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/dreadout-2.webp",
-   "description": "Size: 16.0 GB\nPublisher: Digerati Distribution\nGenre: Horror, Action\nRelease: 2022-07-20\nSource: pspkg.com\n\nDreadOut 2 - PS5 - A third-person horror adventure inspired by Indonesian folklore. Play as Linda, a high school student who can see ghosts, and use her smartphone camera and melee weapons to hunt the spirits threatening her hometown. Keywords: DreadOut 2, horror, Indonesian folklore, ghosts, PS5, PPSA08604",
-   "downloadSource": "https://pspkg.com/ps5/d2-14834.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — DreadOut 2 (16.0 GB)",
-     "url": "https://pspkg.com/ps5/download-d2-14834.html"
     }
    ]
   },
@@ -2417,23 +2485,6 @@
     {
      "name": "PSPKG — Warhammer 40000 Space Marine 2 (size n/a)",
      "url": "https://pspkg.com/ps5/download-w40000sm2-13950.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA24516",
-   "title": "DreadOut Remastered Collection",
-   "createdAt": "2026-12-18T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/dreadout-remastered-collection.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/dreadout-remastered-collection.webp",
-   "description": "Size: 6.7 GB\nDeveloper: Digital Happiness\nPublisher: Soft Source\nGenre: Horror, Adventure\nRelease: 2025-01-16\nSource: pspkg.com\n\nDreadOut Remastered Collection - PS5 - A collection of the original DreadOut and DreadOut: Keepers of the Dark. Play as Linda, a high school student trapped in an abandoned town, using her phone and camera against terrifying ghosts. Keywords: DreadOut, Remastered Collection, horror, PS5, PPSA24516.",
-   "downloadSource": "https://pspkg.com/ps5/drc-14746.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — DreadOut Remastered Collection (6.7 GB)",
-     "url": "https://pspkg.com/ps5/download-drc-14746.html"
     }
    ]
   },
@@ -3454,23 +3505,6 @@
     {
      "name": "PSPKG — PAW Patrol: Dino World (size n/a)",
      "url": "https://pspkg.com/ps5/download-ppdw-14627.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14612",
-   "title": "Mario Kart World",
-   "createdAt": "2026-12-07T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
-   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Racing, Multiplayer\nRelease: 05/06/2025\nSource: pspkg.com\n\nMario Kart World - PS5 (Unofficial Port) - Hit the open road with Mario and friends and race across a sprawling, interconnected world, now on PS5 as an unofficial port. A world of racing awaits: • An interconnected world: Drive between courses and regions like the Mushroom Kingdom, Crown City and Starview Peak. • Race with friends: Up to 4 players on one system and up to 24 racers online. • Knockout Tour: Survive elimination checkpoints across long routes that link the courses. • Unofficial port: Fan-made PS5 port , not an official release. Keywords: Mario Kart World, PS5, Unofficial Port, Nintendo, kart racing, multiplayer, Knockout Tour, Mushroom Kingdom",
-   "downloadSource": "https://pspkg.com/ps5/mkw-14612.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Mario Kart World (size n/a)",
-     "url": "https://pspkg.com/ps5/download-mkw-14612.html"
     }
    ]
   },
