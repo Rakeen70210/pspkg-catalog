@@ -2,10 +2,44 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-27T05:02:13Z",
+ "generatedAt": "2026-12-27T11:10:27Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1288,
+ "packageCount": 1282,
  "packages": [
+  {
+   "titleId": "PPSA31215",
+   "title": "Atelier Ryza 2 Lost Legends & the Secret Fairy DX",
+   "createdAt": "2026-11-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/PPSA31215.jpg",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/PPSA31215.jpg",
+   "description": "Source: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/ar2lltsfd-14541.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Atelier Ryza 2 Lost Legends & the Secret Fairy DX (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ar2lltsfd-14541.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA30304",
+   "title": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
+   "createdAt": "2026-11-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
+   "description": "Genre: RPG, Simulation\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/aredtshd-14544.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Atelier Ryza: Ever Darkness & the Secret Hideout DX (size n/a)",
+     "url": "https://pspkg.com/ps5/download-aredtshd-14544.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK13860",
    "title": "Kingdom Come Deliverance 2 Royal Edition",
@@ -1618,40 +1652,6 @@
     {
      "name": "PSPKG — Atelier Ryza 3 Alchemist of the End & the Secret Key DX (size n/a)",
      "url": "https://pspkg.com/ps5/download-ar3aotetskd-14539.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA31215",
-   "title": "Atelier Ryza 2 Lost Legends & the Secret Fairy DX",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/PPSA31215.jpg",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/PPSA31215.jpg",
-   "description": "Source: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/ar2lltsfd-14541.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Atelier Ryza 2 Lost Legends & the Secret Fairy DX (size n/a)",
-     "url": "https://pspkg.com/ps5/download-ar2lltsfd-14541.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA30304",
-   "title": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
-   "description": "Genre: RPG, Simulation\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/aredtshd-14544.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Atelier Ryza: Ever Darkness & the Secret Hideout DX (size n/a)",
-     "url": "https://pspkg.com/ps5/download-aredtshd-14544.html"
     }
    ]
   },
@@ -6093,23 +6093,6 @@
    ]
   },
   {
-   "titleId": "PSPK14177",
-   "title": "Dragon Ball Sparking! Zero NEO + DLCs!",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Dragon%20Ball%20Sparking%21%20Zero%20NEO%20%2B%20DLCs%21.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Dragon%20Ball%20Sparking%21%20Zero%20NEO%20%2B%20DLCs%21.webp",
-   "description": "Genre: Action\nRelease: 2024-10-10\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/dbsznd-14177.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Dragon Ball Sparking! Zero NEO + DLCs! (size n/a)",
-     "url": "https://pspkg.com/ps5/download-dbsznd-14177.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK14563",
    "title": "Serious Sam 4",
    "createdAt": "2026-12-06T00:00:00.000Z",
@@ -6480,23 +6463,6 @@
     {
      "name": "PSPKG — Grounded (size n/a)",
      "url": "https://pspkg.com/ps5/download-g-5-14585.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13926",
-   "title": "STALKER 2: Heart of Chornobyl",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/STALKER%202_%20Heart%20of%20Chornobyl.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/STALKER%202_%20Heart%20of%20Chornobyl.webp",
-   "description": "Genre: Adventure, Shooter, Horror\nRelease: 2025-11-20\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/s2hoc-13926.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — STALKER 2: Heart of Chornobyl (size n/a)",
-     "url": "https://pspkg.com/ps5/download-s2hoc-13926.html"
     }
    ]
   },
@@ -13012,23 +12978,6 @@
    ]
   },
   {
-   "titleId": "PSPK14378",
-   "title": "World War Z: Aftermath",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/World%20War%20Z%20Aftermath.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/World%20War%20Z%20Aftermath.webp",
-   "description": "Genre: Shooter, Action\nRelease: 2023-01-24\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/wwza-14378.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — World War Z: Aftermath (size n/a)",
-     "url": "https://pspkg.com/ps5/download-wwza-14378.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK14377",
    "title": "Wonder Boy: The Dragon's Trap",
    "createdAt": "2026-11-24T00:00:00.000Z",
@@ -13671,23 +13620,6 @@
     {
      "name": "PSPKG — Undisputed Championship Edition (size n/a)",
      "url": "https://pspkg.com/ps5/download-uce-13949.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13947",
-   "title": "UFC 5",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/UFC%205.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/UFC%205.webp",
-   "description": "Genre: Fighting\nRelease: 2023-10-26\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/u5-13947.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — UFC 5 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-u5-13947.html"
     }
    ]
   },
@@ -15902,23 +15834,6 @@
    ]
   },
   {
-   "titleId": "PSPK13866",
-   "title": "Little Nightmares lll",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Little%20Nightmares%20lll.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Little%20Nightmares%20lll.webp",
-   "description": "Genre: Action\nRelease: 2025-10-10\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/lnl-13866.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Little Nightmares lll (size n/a)",
-     "url": "https://pspkg.com/ps5/download-lnl-13866.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK13865",
    "title": "Little Nightmares 3: Deluxe Edition",
    "createdAt": "2026-09-26T00:00:00.000Z",
@@ -17904,23 +17819,6 @@
     {
      "name": "PSPKG — A Quiet Place The Road Ahead (30GB)",
      "url": "https://pspkg.com/ps5/download-aqptra-7387.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA18191",
-   "title": "Hot Wheels Monster Trucks",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Hot%20Wheels%20Monster%20Trucks%20PS5.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Hot%20Wheels%20Monster%20Trucks%20PS5.webp",
-   "description": "Region: USA\nSize: 15GB\nGenre: Racing, Arcade\nRelease: September 20, 2024\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/hwmt-7385.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Hot Wheels Monster Trucks (15GB)",
-     "url": "https://pspkg.com/ps5/download-hwmt-7385.html"
     }
    ]
   },
