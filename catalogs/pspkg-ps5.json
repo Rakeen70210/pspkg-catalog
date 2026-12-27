@@ -2,10 +2,95 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-27T17:18:19Z",
+ "generatedAt": "2026-12-27T23:26:06Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1284,
+ "packageCount": 1287,
  "packages": [
+  {
+   "titleId": "PPSA25717",
+   "title": "End of Abyss",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b3125a68ded0.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b3125a68ded0.webp",
+   "description": "Developer: Section 9\nPublisher: Epic Games\nGenre: Action, Shooter\nRelease: 01/10/2026\nSource: pspkg.com\n\nEnd of Abyss - PS5 - End of Abyss is a third-person action shooter from Section 9, a small studio in Malmö, Sweden. You play as Cel, a young combat technician sent into a vast underground compound to investigate strange disturbances, and the mission soon turns into a desperate descent through a broken, abandoned facility full of twisted creatures. Game Features: • Descend into the Abyss: a sprawling underground complex where broken machines whisper from the depths and nothing you meet is fully human. • Fight to survive: upgrade your gear and adapt to outlast the monstrous horrors that roam the facility. • Explore lost paths: branching routes and hidden areas open up with your Scanner and new tools, letting you return to sealed corridors and secrets. Keywords: End of Abyss PS5, End of Abyss FPKG, End of Abyss PPSA25717, Section 9 third-person shooter",
+   "downloadSource": "https://pspkg.com/ps5/eoa-14960.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — End of Abyss (size n/a)",
+     "url": "https://pspkg.com/ps5/download-eoa-14960.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA41320",
+   "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/ylatilde.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ylatilde.webp",
+   "description": "Developer: Playtonic Limited\nPublisher: Playtonic Limited\nGenre: Platform, Adventure, Puzzle\nRelease: 15/12/2026\nSource: pspkg.com\n\nYooka-Laylee and the Impossible Lair: Definitive Edition - PS5 - One of the best platforming adventures of its generation is back, enhanced for PlayStation 5. Yooka & Laylee return for a full-scale 2.5D adventure, with a 3D Overworld that s an adventure in its own right, levels you can alter to create new ways to play, and Capital B s Impossible Lair waiting to test your skills. Game Features: • Optimized for PS5: 4K resolution at 120fps — enhanced lighting, ambient occlusion and higher-fidelity shadows. • 2.5D Platforming: Run, jump, roll and dodge — then take on each level again in radically altered forms. • More Than a Hub: An adventure-filled Overworld — solve its mysteries and open new routes to more levels. • Bee-at the Impossible Lair: Rescue the Royal Beettalion — every bee saved is one more hit you can survive. • Extras Included: Two orchestrated soundtracks — plus the…",
+   "downloadSource": "https://pspkg.com/ps5/ylatilde-14963.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Yooka-Laylee and the Impossible Lair: Definitive Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ylatilde-14963.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA34569",
+   "title": "Rayman Origins: Enhanced Edition",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/roee.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/roee.webp",
+   "description": "Developer: Ubisoft Montpellier\nPublisher: Ubisoft\nGenre: Platform, Adventure\nRelease: 03/12/2026\nSource: pspkg.com\n\nRayman Origins: Enhanced Edition - PS5 - Ubisoft's acclaimed 2D platformer returns in an enhanced edition. When the Glade of Dreams is overrun by the Darktoons, the Fairy Council calls on Rayman, joined by his best friend Globox and two Teensies, to restore balance before their world fades away like a bad dream. Game Features: • Timeless Platforming: Over 60 handcrafted levels — hidden paths, evolving abilities and memorable boss fights. • The Definitive Experience: 4K resolution and 60 FPS — with modern enhancements and new quality-of-life features. • New Collectibles: 60 hidden Relics — track your progress in the Snoring Tree and unlock new rewards. • Hand-Drawn World: Over 100 characters — a colourful cast across wildly imaginative worlds. • 4-Player Co-op: Couch co-op for up to 4 players — work together and compete for rewards. Keywords: Rayman Origins Enhanced Edition PS5, Rayman…",
+   "downloadSource": "https://pspkg.com/ps5/roee-14962.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Rayman Origins: Enhanced Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-roee-14962.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA04021",
+   "title": "The Witcher 3: Wild Hunt — Remastered",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
+   "description": "Developer: CD Projekt RED\nPublisher: CD Projekt RED\nGenre: Action, RPG\nRelease: 14/12/2022\nSource: pspkg.com\n\nThe Witcher 3: Wild Hunt — Remastered - PS5 - A modernized version of the generation-defining RPG by CD PROJEKT RED, with upgrades to visuals, performance and gameplay. Play as Geralt of Rivia, a monster slayer for hire, and travel across the war-torn Northern Kingdoms to find your adopted daughter Ciri before the Wild Hunt claims her power. Both expansions, Hearts of Stone and Blood and Wine, are included. Game Features: • Dark Fantasy World: Huge open regions — busy cities, ancient ruins and superstitious villages across the Northern Kingdoms. • Unforgettable Story: Search for Ciri — the Child of Prophecy, hunted by the spectral Wild Hunt. • Witcher's Arsenal: Swords, potions, bombs and magic — fight your foes the witcher way. • Modernized and Upgraded: Improved visuals and combat — an upgraded skill system and revamped gameplay. • Two Expansions: Hearts of Stone and Blood and Wine —…",
+   "downloadSource": "https://pspkg.com/ps5/tw3whr-14961.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Witcher 3: Wild Hunt — Remastered (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tw3whr-14961.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK13809",
+   "title": "Cronos The New Dawn",
+   "createdAt": "2026-09-26T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Cronos%20The%20New%20Dawn.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Cronos%20The%20New%20Dawn.webp",
+   "description": "Genre: Horror\nRelease: 2025-09-03\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/ctnd-13809.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Cronos The New Dawn (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ctnd-13809.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14612",
    "title": "Mario Kart World",
@@ -24,19 +109,19 @@
    ]
   },
   {
-   "titleId": "PPSA25717",
-   "title": "End of Abyss",
-   "createdAt": "2026-12-27T00:00:00.000Z",
+   "titleId": "PPSA03921",
+   "title": "The Witcher III Wild Hunt Complete Edition",
+   "createdAt": "2026-04-12T00:00:00.000Z",
    "version": "",
    "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b3125a68ded0.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b3125a68ded0.webp",
-   "description": "Developer: Section 9\nPublisher: Epic Games\nGenre: Action, Shooter\nRelease: 01/10/2026\nSource: pspkg.com\n\nEnd of Abyss - PS5 - End of Abyss is a third-person action shooter from Section 9, a small studio in Malmö, Sweden. You play as Cel, a young combat technician sent into a vast underground compound to investigate strange disturbances, and the mission soon turns into a desperate descent through a broken, abandoned facility full of twisted creatures. Game Features: • Descend into the Abyss: a sprawling underground complex where broken machines whisper from the depths and nothing you meet is fully human. • Fight to survive: upgrade your gear and adapt to outlast the monstrous horrors that roam the facility. • Explore lost paths: branching routes and hidden areas open up with your Scanner and new tools, letting you return to sealed corridors and secrets. Keywords: End of Abyss PS5, End of Abyss FPKG, End of Abyss PPSA25717, Section 9 third-person shooter",
-   "downloadSource": "https://pspkg.com/ps5/eoa-14960.html",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b28d2547de18.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b28d2547de18.webp",
+   "description": "Region: USA\nSize: 127 GB\nGenre: Action, RPG\nRelease: December 14, 2022\nSource: pspkg.com\n\nThe Witcher 3: Wild Hunt – Complete Edition is an expansive single-player action RPG for PlayStation 5, developed by CD PROJEKT RED and published by CD PROJEKT. Step into the role of Geralt of Rivia, a highly trained monster hunter searching for Ciri, the Child of Prophecy, across a war-torn and monster-infested continent. This Complete Edition includes the base game, Hearts of Stone, Blood and Wine, and additional content for a vast dark-fantasy adventure. Release Date: December 14, 2022. Core Game Features: • Play as Geralt of Rivia: Use swordplay, witcher Signs, potions, bombs, and specialized equipment to hunt dangerous creatures as a professional monster slayer. • Explore a Vast Open World: Travel through the Northern Kingdoms, exploring cities, villages, forests, mountains, seas, caves, ruins, and hidden locations filled with quests and secrets. • Choices with Consequences: Make…",
+   "downloadSource": "https://pspkg.com/ps5/twiiiwhce-7504.html",
    "downloadLinks": [
     {
-     "name": "PSPKG — End of Abyss (size n/a)",
-     "url": "https://pspkg.com/ps5/download-eoa-14960.html"
+     "name": "PSPKG — The Witcher III Wild Hunt Complete Edition (127 GB)",
+     "url": "https://pspkg.com/ps5/download-twiiiwhce-7504.html"
     }
    ]
   },
@@ -12723,23 +12808,6 @@
    ]
   },
   {
-   "titleId": "PPSA03921",
-   "title": "The Witcher III Wild Hunt Complete Edition",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b28d2547de18.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b28d2547de18.webp",
-   "description": "Region: USA\nSize: 127 GB\nGenre: Action, RPG\nRelease: December 14, 2022\nSource: pspkg.com\n\nThe Witcher 3: Wild Hunt – Complete Edition is an expansive single-player action RPG for PlayStation 5, developed by CD PROJEKT RED and published by CD PROJEKT. Step into the role of Geralt of Rivia, a highly trained monster hunter searching for Ciri, the Child of Prophecy, across a war-torn and monster-infested continent. This Complete Edition includes the base game, Hearts of Stone, Blood and Wine, and additional content for a vast dark-fantasy adventure. Release Date: December 14, 2022. Core Game Features: • Play as Geralt of Rivia: Use swordplay, witcher Signs, potions, bombs, and specialized equipment to hunt dangerous creatures as a professional monster slayer. • Explore a Vast Open World: Travel through the Northern Kingdoms, exploring cities, villages, forests, mountains, seas, caves, ruins, and hidden locations filled with quests and secrets. • Choices with Consequences: Make…",
-   "downloadSource": "https://pspkg.com/ps5/twiiiwhce-7504.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — The Witcher III Wild Hunt Complete Edition (127 GB)",
-     "url": "https://pspkg.com/ps5/download-twiiiwhce-7504.html"
-    }
-   ]
-  },
-  {
    "titleId": "PPSA13580",
    "title": "Blasphemous II",
    "createdAt": "2026-04-12T00:00:00.000Z",
@@ -16340,23 +16408,6 @@
     {
      "name": "PSPKG — Custom Mech Wars Ultimate Edition (size n/a)",
      "url": "https://pspkg.com/ps5/download-cmwue-13810.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13809",
-   "title": "Cronos The New Dawn",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Cronos%20The%20New%20Dawn.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Cronos%20The%20New%20Dawn.webp",
-   "description": "Genre: Horror\nRelease: 2025-09-03\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/ctnd-13809.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Cronos The New Dawn (size n/a)",
-     "url": "https://pspkg.com/ps5/download-ctnd-13809.html"
     }
    ]
   },
