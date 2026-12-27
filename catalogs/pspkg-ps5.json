@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-26T22:54:46Z",
+ "generatedAt": "2026-12-27T05:02:13Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1288,
  "packages": [
+  {
+   "titleId": "PSPK13860",
+   "title": "Kingdom Come Deliverance 2 Royal Edition",
+   "createdAt": "2026-09-26T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Kingdom%20Come%20Deliverance%202%20Royal%20Edition.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Kingdom%20Come%20Deliverance%202%20Royal%20Edition.webp",
+   "description": "Genre: Role Playing Games\nRelease: 2025-02-04\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/kcd2re-13860.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Kingdom Come Deliverance 2 Royal Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-kcd2re-13860.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA08194",
    "title": "Asterigos Curse of the Stars",
@@ -15949,23 +15966,6 @@
     {
      "name": "PSPKG — Lies of P: Overture (size n/a)",
      "url": "https://pspkg.com/ps5/download-lopo-13861.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13860",
-   "title": "Kingdom Come Deliverance 2 Royal Edition",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Kingdom%20Come%20Deliverance%202%20Royal%20Edition.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Kingdom%20Come%20Deliverance%202%20Royal%20Edition.webp",
-   "description": "Genre: Role Playing Games\nRelease: 2025-02-04\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/kcd2re-13860.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Kingdom Come Deliverance 2 Royal Edition (size n/a)",
-     "url": "https://pspkg.com/ps5/download-kcd2re-13860.html"
     }
    ]
   },
