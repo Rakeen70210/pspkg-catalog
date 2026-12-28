@@ -2,10 +2,265 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-28T05:34:17Z",
+ "generatedAt": "2026-12-28T17:49:16Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1291,
+ "packageCount": 1296,
  "packages": [
+  {
+   "titleId": "PSPK14642",
+   "title": "The Legend of Zelda: Tears of the Kingdom",
+   "createdAt": "2026-12-11T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
+   "description": "Publisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 12/05/2023\nSource: pspkg.com\n\nThe Legend of Zelda: Tears of the Kingdom - PS5 (Unofficial Port) - The sequel to Breath of the Wild: decide your own path through the vast landscapes of Hyrule and the mysterious islands floating in the skies above, now running natively on PS5 as an unofficial port. New powers, a bigger adventure: • Ultrahand: Build anything - pick up, move and rotate objects, then attach them to create bridges, vehicles and more. • Fuse: Upgrade your gear - attach objects to your weapon, shield or arrows to boost their power or add new effects. • Ascend & Recall: Bend the rules - pass up through ceilings and cliffs, or reverse an object's movement to ride it back the way it came. • Unofficial port: Native Switch to PS5 port - not an official release. Keywords: The Legend of Zelda, Tears of the Kingdom, TOTK, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
+   "downloadSource": "https://pspkg.com/ps5/tloztotk-14642.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Legend of Zelda: Tears of the Kingdom (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tloztotk-14642.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14988",
+   "title": "Star Fox",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/sf-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/sf-1.webp",
+   "description": "Developer: Velan Studios\nPublisher: Nintendo\nGenre: Shooter\nRelease: 25/06/2026\nSource: pspkg.com\n\nStar Fox - PS5 (Unofficial Port) - Fox McCloud and his wingmen are back. Take off in the Arwing with Falco, Peppy and Slippy and fight to take the Lylat system back from Andross, one planet at a time, now on PS5 as an unofficial port. Game Features: • Team Star Fox: Fox, Falco, Peppy and Slippy return for a new space adventure. • Arwing combat: Fast aerial and space battles against enemy fleets and huge bosses. • Lylat system: Choose your route between planets on the system map. • Local multiplayer: Up to 4 players on the same system. • Unofficial port: Switch 2 to PS5 port not an official release. Keywords: Star Fox, PS5, Unofficial Port, Switch 2, Nintendo, Fox McCloud, Arwing, shooter",
+   "downloadSource": "https://pspkg.com/ps5/sf-1-14988.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Star Fox (size n/a)",
+     "url": "https://pspkg.com/ps5/download-sf-1-14988.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14987",
+   "title": "Super Mario Maker 2",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/smm2.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/smm2.webp",
+   "description": "Developer: Nintendo\nPublisher: Nintendo\nGenre: Platform\nRelease: 28/06/2019\nSource: pspkg.com\n\nSuper Mario Maker 2 - PS5 (Unofficial Port) - Break the rules and build the Super Mario courses of your dreams, then play them. Create with a huge set of tools, course parts and features, or jump into Story Mode, now on PS5 as an unofficial port. Game Features: • Course Maker: Build your own side-scrolling courses with slopes, On/Off switches and many more parts. • Story Mode: Built-in courses made by Nintendo to help rebuild Princess Peach's castle. • Game styles: Several Super Mario styles including Super Mario 3D World. • Play together: Local multiplayer for up to 4 players on the same system. • Unofficial port: Switch to PS5 port not an official release. Keywords: Super Mario Maker 2, PS5, Unofficial Port, Switch, Nintendo, Mario, course maker, platformer",
+   "downloadSource": "https://pspkg.com/ps5/smm2-14987.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Super Mario Maker 2 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-smm2-14987.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14986",
+   "title": "Mario Kart 8 Deluxe",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mk8d.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mk8d.webp",
+   "description": "Developer: Nintendo\nPublisher: Nintendo\nGenre: Racing\nRelease: 28/04/2017\nSource: pspkg.com\n\nMario Kart 8 Deluxe - PS5 (Unofficial Port) - Hit the road with the definitive version of Mario Kart 8. Race your friends or battle them in a revamped Battle Mode, with every track and character from the Wii U version plus new ones, now on PS5 as an unofficial port. Game Features: • Anti-gravity racing: Race on walls and ceilings on tracks set in the Mushroom Kingdom and beyond. • Battle Mode: Revamped battles on dedicated courses with eight battle courses to choose from. • Big roster: Returning and new racers such as the Inklings, King Boo, Dry Bones and Bowser Jr. • Local multiplayer: Up to 4 players on the same system. • Unofficial port: Switch to PS5 port not an official release. Keywords: Mario Kart 8 Deluxe, PS5, Unofficial Port, Switch, Nintendo, Mario, kart racing",
+   "downloadSource": "https://pspkg.com/ps5/mk8d-14986.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Mario Kart 8 Deluxe (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mk8d-14986.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14985",
+   "title": "The Legend of Zelda: Twilight Princess",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tloztp.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tloztp.webp",
+   "description": "Developer: Nintendo\nPublisher: Nintendo\nGenre: Action, Adventure\nRelease: 15/12/2006\nSource: pspkg.com\n\nThe Legend of Zelda: Twilight Princess - PS5 (Unofficial Port) - When an evil darkness enshrouds the land of Hyrule, a young farm boy named Link must awaken the hero, and the animal, within. Explore Hyrule as a human and as a wolf, now on PS5 as an unofficial port. Game Features: • Two forms: Play as Link and as a wolf with Midna guiding you through the Twilight. • Huge Hyrule: Ride your horse Epona across fields, villages and deep dungeons. • Classic Zelda gameplay: Puzzles, items and boss battles in a darker adventure. • Unofficial port: GameCube to PS5 port not an official release. Keywords: The Legend of Zelda Twilight Princess, PS5, Unofficial Port, GameCube, Nintendo, Link, Midna, Zelda",
+   "downloadSource": "https://pspkg.com/ps5/tloztp-14985.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Legend of Zelda: Twilight Princess (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tloztp-14985.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14984",
+   "title": "The Legend of Zelda: The Wind Waker",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tloztww.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tloztww.webp",
+   "description": "Developer: Nintendo\nPublisher: Nintendo\nGenre: Action, Adventure\nRelease: 02/05/2003\nSource: pspkg.com\n\nThe Legend of Zelda: The Wind Waker - PS5 (Unofficial Port) - Set sail across the Great Sea in a Legend of Zelda adventure with a unique cartoon-like look. Link leaves his island to rescue his kidnapped sister and is drawn into a much bigger quest, now on PS5 as an unofficial port. Game Features: • The Great Sea: Sail between islands and explore dungeons, towns and hidden secrets. • The Wind Waker: A magic conductor's baton that lets Link control the wind. • Unique art style: Cartoon-like animation that gave the game its distinctive look. • Classic Zelda gameplay: Puzzles, items and boss battles building on Ocarina of Time. • Unofficial port: GameCube to PS5 port not an official release. Keywords: The Legend of Zelda The Wind Waker, Wind Waker HD, PS5, Unofficial Port, GameCube, Nintendo, Link, Zelda",
+   "downloadSource": "https://pspkg.com/ps5/tloztww-14984.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Legend of Zelda: The Wind Waker (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tloztww-14984.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14643",
+   "title": "Pokémon Pokopia",
+   "createdAt": "2026-12-11T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/pokemon-pokopia.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/pokemon-pokopia.webp",
+   "description": "Developer: Koei Tecmo Games Co.\nPublisher: Nintendo\nGenre: Simulation\nRelease: 05/03/2026\nSource: pspkg.com\n\nPokémon Pokopia - PS5 (Unofficial Port) - A relaxing Pokémon life simulation devoted to crafting, creating and building: play as a Ditto that has transformed to look like a human and build a cozy new life with Pokémon, now running natively on PS5 as an unofficial port. Shape the world with Pokémon: • Build a paradise: Craft cozy towns - cultivate the land, build homes and decorate a world where Pokémon want to live. • Ditto's transformations: Learn Pokémon moves - borrow the abilities of the Pokémon you befriend to reshape the land around you. • The slow life: Farming and decorating - grow crops, furnish houses and welcome new Pokémon to your growing community. • Unofficial port: Native Switch 2 to PS5 port - not an official release. Keywords: Pokémon Pokopia, Pokopia, Pokemon, Ditto, life simulation, PS5, Unofficial Port, Switch 2, Nintendo, Koei Tecmo",
+   "downloadSource": "https://pspkg.com/ps5/pp-3-14643.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Pokémon Pokopia (size n/a)",
+     "url": "https://pspkg.com/ps5/download-pp-3-14643.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14911",
+   "title": "The Legend of Zelda Breath of the Wild",
+   "createdAt": "2026-12-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
+   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 03/03/2017\nSource: pspkg.com\n\nThe Legend of Zelda Breath of the Wild - PS5 (Unofficial Port) - Link wakes from a 100-year slumber with no memories and sets out across the ruined kingdom of Hyrule. Explore fields, forests and mountain peaks freely in this open-air adventure, now on PS5 as an unofficial port. Game Features: • Open world: A vast Hyrule to explore in any direction, climbing almost anything you see. • Survival: Hunt, gather and cook to restore health and withstand heat and cold. • Shrines: Over 100 puzzle shrines built around physics and the Sheikah Slate runes. • Combat: Weapons, bows and shields to use creatively against the monsters of Hyrule. • Unofficial port: Switch to PS5 port , not an official release. Keywords: The Legend of Zelda, Breath of the Wild, BotW, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
+   "downloadSource": "https://pspkg.com/ps5/tlozbotw-14911.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Legend of Zelda Breath of the Wild (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tlozbotw-14911.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14612",
+   "title": "Mario Kart World",
+   "createdAt": "2026-12-07T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
+   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Racing, Multiplayer\nRelease: 05/06/2025\nSource: pspkg.com\n\nMario Kart World - PS5 (Unofficial Port) - Hit the open road with Mario and friends and race across a sprawling, interconnected world, now on PS5 as an unofficial port. A world of racing awaits: • An interconnected world: Drive between courses and regions like the Mushroom Kingdom, Crown City and Starview Peak. • Race with friends: Up to 4 players on one system and up to 24 racers online. • Knockout Tour: Survive elimination checkpoints across long routes that link the courses. • Unofficial port: Fan-made PS5 port , not an official release. Keywords: Mario Kart World, PS5, Unofficial Port, Nintendo, kart racing, multiplayer, Knockout Tour, Mushroom Kingdom",
+   "downloadSource": "https://pspkg.com/ps5/mkw-14612.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Mario Kart World (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mkw-14612.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14618",
+   "title": "Donkey Kong Bananza",
+   "createdAt": "2026-12-08T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/donkey-kong-bananza.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/donkey-kong-bananza.webp",
+   "description": "Publisher: Nintendo\nGenre: Action, Adventure, Platform\nRelease: 17/07/2025\nSource: pspkg.com\n\nDonkey Kong Bananza - PS5 (Unofficial Port) - Nintendo s brand-new 3D platforming action adventure starring Donkey Kong, originally on Nintendo Switch 2, now running on PS5 as an unofficial port. Game Features: • Smash everything: Punch and break through the terrain to carve your own path. • A vast underground world: Join Donkey Kong and Pauline as they smash their way toward the planet s core. • Full of surprises: An adventure packed with mayhem and bananas from start to finish. • Unofficial port: Native Switch 2 to PS5 port not an official release. Keywords: Donkey Kong Bananza, Donkey Kong, Pauline, PS5, Unofficial Port, Switch 2, Nintendo, 3D platformer",
+   "downloadSource": "https://pspkg.com/ps5/dkb-14618.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Donkey Kong Bananza (size n/a)",
+     "url": "https://pspkg.com/ps5/download-dkb-14618.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14659",
+   "title": "Orbitals",
+   "createdAt": "2026-12-13T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/orbitals.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/orbitals.webp",
+   "description": "Size: 10.6 GB\nDeveloper: Shapefarm\nPublisher: Kepler Interactive\nGenre: Action, Adventure, Puzzle\nRelease: 03/09/2026\nSource: pspkg.com\n\nOrbitals - PS5 - An intergalactic 2-player co-op puzzle adventure set in a retro anime world, now running on PS5 as an unofficial port from Nintendo Switch 2. Go beyond, together: • Maki and Omura: Two explorers leave the cosmic storm around their crumbling home station to find help and save their settlement. • Built for co-op: Asymmetric 2-player teamwork where each character has different tools to solve puzzles and face danger. • Retro anime style: Hand-crafted cutscenes by Studio Massket and an original soundtrack in the spirit of classic anime. • Unofficial port: Nintendo Switch 2 to PS5 port , not an official release. Keywords: Orbitals, Shapefarm, Kepler Interactive, PS5, Co-op, Puzzle Adventure, Retro Anime, Maki, Omura, Switch 2, Unofficial Port.",
+   "downloadSource": "https://pspkg.com/ps5/o-2-14659.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Orbitals (10.6 GB)",
+     "url": "https://pspkg.com/ps5/download-o-2-14659.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14910",
+   "title": "Mario Tennis Fever",
+   "createdAt": "2026-12-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mtf.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mtf.webp",
+   "description": "Developer: Camelot Software Planning\nPublisher: Nintendo\nGenre: Sports\nRelease: 12/02/2026\nSource: pspkg.com\n\nMario Tennis Fever - PS5 (Unofficial Port) - Mario and friends hit the court for explosive, over-the-top tennis action. Charge the Fever Gauge, unleash powerful Fever Shots and play through a full set of modes, now on PS5 as an unofficial port. Game Features: • Fever Shots: 30 Fever Rackets with wild effects like freezing the court or shrinking your opponent. • Big roster: 38 playable characters from the Mario series, the largest in the series. • Adventure mode: Mario and friends turned into babies must relearn tennis on a remote island and beat its monsters. • Many modes: Tournament, Trial Towers and Mix it Up plus local matches for up to 4 players. • Unofficial port: Switch to PS5 port , not an official release. Keywords: Mario Tennis Fever, PS5, Unofficial Port, Switch 2, Nintendo, Mario, tennis, Fever Shots",
+   "downloadSource": "https://pspkg.com/ps5/mtf-14910.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Mario Tennis Fever (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mtf-14910.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14729",
+   "title": "Super Mario Odyssey",
+   "createdAt": "2026-12-17T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/super-mario-odyssey.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/super-mario-odyssey.webp",
+   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Adventure, Platform\nRelease: 27/10/2017\nSource: pspkg.com\n\nSuper Mario Odyssey - PS5 (Unofficial Port) - Join Mario on a globe-trotting 3D adventure beyond the Mushroom Kingdom to rescue Princess Peach from Bowser s wedding plans, now on PS5 as an unofficial port. A new journey with Cappy: • Cappy and capture: Throw Mario s new hat companion to take control of enemies, objects and creatures and use their abilities. • Sandbox kingdoms: Explore huge 3D worlds full of secrets, from New Donk City to sandy deserts and frozen lands, collecting Power Moons to fuel the Odyssey. • Two-player mode: One player controls Mario while a second player controls Cappy. • Unofficial port: Native Switch to PS5 port , not an official release. Keywords: Super Mario Odyssey, PS5, Unofficial Port, Switch, Nintendo, Mario, Cappy, 3D platformer, Power Moons",
+   "downloadSource": "https://pspkg.com/ps5/smo-14729.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Super Mario Odyssey (size n/a)",
+     "url": "https://pspkg.com/ps5/download-smo-14729.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14614",
+   "title": "The Legend of Zelda: Ocarina of Time",
+   "createdAt": "2026-12-07T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
+   "description": "Publisher: Nintendo\nGenre: Action, Adventure\nRelease: 05/11/2026\nSource: pspkg.com\n\nThe Legend of Zelda: Ocarina of Time - PS5 (Unofficial Port) - The classic adventure is reborn: Nintendo s Switch 2 remake of Link s original 3D journey, now running natively on PS5 as an unofficial port. The Hero of Time returns: • A legend remade: Hyrule rebuilt with a brand-new look and refreshed movement, combat and exploration. • Across time: Journey as young and adult Link to stop Ganondorf and save Princess Zelda. • Music is power: Play the ocarina's melodies to unlock secrets and shape your adventure. • Unofficial port: Native Switch 2 to PS5 port , not an official release. Keywords: The Legend of Zelda, Ocarina of Time, Remake, PS5, Unofficial Port, Switch 2, Nintendo, Link, Hyrule",
+   "downloadSource": "https://pspkg.com/ps5/tlozoot-14614.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Legend of Zelda: Ocarina of Time (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tlozoot-14614.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA04021",
+   "title": "The Witcher 3: Wild Hunt — Remastered",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
+   "description": "Developer: CD Projekt RED\nPublisher: CD Projekt RED\nGenre: Action, RPG\nRelease: 14/12/2022\nSource: pspkg.com\n\nThe Witcher 3: Wild Hunt — Remastered - PS5 - A modernized version of the generation-defining RPG by CD PROJEKT RED, with upgrades to visuals, performance and gameplay. Play as Geralt of Rivia, a monster slayer for hire, and travel across the war-torn Northern Kingdoms to find your adopted daughter Ciri before the Wild Hunt claims her power. Both expansions, Hearts of Stone and Blood and Wine, are included. Game Features: • Dark Fantasy World: Huge open regions — busy cities, ancient ruins and superstitious villages across the Northern Kingdoms. • Unforgettable Story: Search for Ciri — the Child of Prophecy, hunted by the spectral Wild Hunt. • Witcher's Arsenal: Swords, potions, bombs and magic — fight your foes the witcher way. • Modernized and Upgraded: Improved visuals and combat — an upgraded skill system and revamped gameplay. • Two Expansions: Hearts of Stone and Blood and Wine —…",
+   "downloadSource": "https://pspkg.com/ps5/tw3whr-14961.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Witcher 3: Wild Hunt — Remastered (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tw3whr-14961.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK06687",
    "title": "Tales of Arise",
@@ -143,23 +398,6 @@
    ]
   },
   {
-   "titleId": "PPSA04021",
-   "title": "The Witcher 3: Wild Hunt — Remastered",
-   "createdAt": "2026-12-27T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
-   "description": "Developer: CD Projekt RED\nPublisher: CD Projekt RED\nGenre: Action, RPG\nRelease: 14/12/2022\nSource: pspkg.com\n\nThe Witcher 3: Wild Hunt — Remastered - PS5 - A modernized version of the generation-defining RPG by CD PROJEKT RED, with upgrades to visuals, performance and gameplay. Play as Geralt of Rivia, a monster slayer for hire, and travel across the war-torn Northern Kingdoms to find your adopted daughter Ciri before the Wild Hunt claims her power. Both expansions, Hearts of Stone and Blood and Wine, are included. Game Features: • Dark Fantasy World: Huge open regions — busy cities, ancient ruins and superstitious villages across the Northern Kingdoms. • Unforgettable Story: Search for Ciri — the Child of Prophecy, hunted by the spectral Wild Hunt. • Witcher's Arsenal: Swords, potions, bombs and magic — fight your foes the witcher way. • Modernized and Upgraded: Improved visuals and combat — an upgraded skill system and revamped gameplay. • Two Expansions: Hearts of Stone and Blood and Wine —…",
-   "downloadSource": "https://pspkg.com/ps5/tw3whr-14961.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — The Witcher 3: Wild Hunt — Remastered (size n/a)",
-     "url": "https://pspkg.com/ps5/download-tw3whr-14961.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK13809",
    "title": "Cronos The New Dawn",
    "createdAt": "2026-09-26T00:00:00.000Z",
@@ -173,23 +411,6 @@
     {
      "name": "PSPKG — Cronos The New Dawn (size n/a)",
      "url": "https://pspkg.com/ps5/download-ctnd-13809.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14612",
-   "title": "Mario Kart World",
-   "createdAt": "2026-12-07T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
-   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Racing, Multiplayer\nRelease: 05/06/2025\nSource: pspkg.com\n\nMario Kart World - PS5 (Unofficial Port) - Hit the open road with Mario and friends and race across a sprawling, interconnected world, now on PS5 as an unofficial port. A world of racing awaits: • An interconnected world: Drive between courses and regions like the Mushroom Kingdom, Crown City and Starview Peak. • Race with friends: Up to 4 players on one system and up to 24 racers online. • Knockout Tour: Survive elimination checkpoints across long routes that link the courses. • Unofficial port: Fan-made PS5 port , not an official release. Keywords: Mario Kart World, PS5, Unofficial Port, Nintendo, kart racing, multiplayer, Knockout Tour, Mushroom Kingdom",
-   "downloadSource": "https://pspkg.com/ps5/mkw-14612.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Mario Kart World (size n/a)",
-     "url": "https://pspkg.com/ps5/download-mkw-14612.html"
     }
    ]
   },
@@ -619,23 +840,6 @@
    ]
   },
   {
-   "titleId": "PSPK14911",
-   "title": "The Legend of Zelda Breath of the Wild",
-   "createdAt": "2026-12-22T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tlozbotw.webp",
-   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 03/03/2017\nSource: pspkg.com\n\nThe Legend of Zelda Breath of the Wild - PS5 (Unofficial Port) - Link wakes from a 100-year slumber with no memories and sets out across the ruined kingdom of Hyrule. Explore fields, forests and mountain peaks freely in this open-air adventure, now on PS5 as an unofficial port. Game Features: • Open world: A vast Hyrule to explore in any direction, climbing almost anything you see. • Survival: Hunt, gather and cook to restore health and withstand heat and cold. • Shrines: Over 100 puzzle shrines built around physics and the Sheikah Slate runes. • Combat: Weapons, bows and shields to use creatively against the monsters of Hyrule. • Unofficial port: Switch to PS5 port , not an official release. Keywords: The Legend of Zelda, Breath of the Wild, BotW, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
-   "downloadSource": "https://pspkg.com/ps5/tlozbotw-14911.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — The Legend of Zelda Breath of the Wild (size n/a)",
-     "url": "https://pspkg.com/ps5/download-tlozbotw-14911.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK14929",
    "title": "Metroid Prime 4: Beyond",
    "createdAt": "2026-12-25T00:00:00.000Z",
@@ -1006,23 +1210,6 @@
     {
      "name": "PSPKG — Plants vs. Zombies: Replanted (size n/a)",
      "url": "https://pspkg.com/ps5/download-pvzr-14285.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14910",
-   "title": "Mario Tennis Fever",
-   "createdAt": "2026-12-22T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/mtf.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mtf.webp",
-   "description": "Developer: Camelot Software Planning\nPublisher: Nintendo\nGenre: Sports\nRelease: 12/02/2026\nSource: pspkg.com\n\nMario Tennis Fever - PS5 (Unofficial Port) - Mario and friends hit the court for explosive, over-the-top tennis action. Charge the Fever Gauge, unleash powerful Fever Shots and play through a full set of modes, now on PS5 as an unofficial port. Game Features: • Fever Shots: 30 Fever Rackets with wild effects like freezing the court or shrinking your opponent. • Big roster: 38 playable characters from the Mario series, the largest in the series. • Adventure mode: Mario and friends turned into babies must relearn tennis on a remote island and beat its monsters. • Many modes: Tournament, Trial Towers and Mix it Up plus local matches for up to 4 players. • Unofficial port: Switch to PS5 port , not an official release. Keywords: Mario Tennis Fever, PS5, Unofficial Port, Switch 2, Nintendo, Mario, tennis, Fever Shots",
-   "downloadSource": "https://pspkg.com/ps5/mtf-14910.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Mario Tennis Fever (size n/a)",
-     "url": "https://pspkg.com/ps5/download-mtf-14910.html"
     }
    ]
   },
@@ -1928,23 +2115,6 @@
    ]
   },
   {
-   "titleId": "PSPK14614",
-   "title": "The Legend of Zelda: Ocarina of Time",
-   "createdAt": "2026-12-07T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
-   "description": "Publisher: Nintendo\nGenre: Action, Adventure\nRelease: 05/11/2026\nSource: pspkg.com\n\nThe Legend of Zelda: Ocarina of Time - PS5 (Unofficial Port) - The classic adventure is reborn: Nintendo s Switch 2 remake of Link s original 3D journey, now running natively on PS5 as an unofficial port. The Hero of Time returns: • A legend remade: Hyrule rebuilt with a brand-new look and refreshed movement, combat and exploration. • Across time: Journey as young and adult Link to stop Ganondorf and save Princess Zelda. • Music is power: Play the ocarina's melodies to unlock secrets and shape your adventure. • Unofficial port: Native Switch 2 to PS5 port , not an official release. Keywords: The Legend of Zelda, Ocarina of Time, Remake, PS5, Unofficial Port, Switch 2, Nintendo, Link, Hyrule",
-   "downloadSource": "https://pspkg.com/ps5/tlozoot-14614.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — The Legend of Zelda: Ocarina of Time (size n/a)",
-     "url": "https://pspkg.com/ps5/download-tlozoot-14614.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK14799",
    "title": "Luigi's Mansion 3",
    "createdAt": "2026-12-18T00:00:00.000Z",
@@ -2570,23 +2740,6 @@
     {
      "name": "PSPKG — Necrophosis: Full Consciousness (size n/a)",
      "url": "https://pspkg.com/ps5/download-nfc-14788.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14729",
-   "title": "Super Mario Odyssey",
-   "createdAt": "2026-12-17T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/super-mario-odyssey.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/super-mario-odyssey.webp",
-   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Adventure, Platform\nRelease: 27/10/2017\nSource: pspkg.com\n\nSuper Mario Odyssey - PS5 (Unofficial Port) - Join Mario on a globe-trotting 3D adventure beyond the Mushroom Kingdom to rescue Princess Peach from Bowser s wedding plans, now on PS5 as an unofficial port. A new journey with Cappy: • Cappy and capture: Throw Mario s new hat companion to take control of enemies, objects and creatures and use their abilities. • Sandbox kingdoms: Explore huge 3D worlds full of secrets, from New Donk City to sandy deserts and frozen lands, collecting Power Moons to fuel the Odyssey. • Two-player mode: One player controls Mario while a second player controls Cappy. • Unofficial port: Native Switch to PS5 port , not an official release. Keywords: Super Mario Odyssey, PS5, Unofficial Port, Switch, Nintendo, Mario, Cappy, 3D platformer, Power Moons",
-   "downloadSource": "https://pspkg.com/ps5/smo-14729.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Super Mario Odyssey (size n/a)",
-     "url": "https://pspkg.com/ps5/download-smo-14729.html"
     }
    ]
   },
@@ -3543,23 +3696,6 @@
    ]
   },
   {
-   "titleId": "PSPK14659",
-   "title": "Orbitals",
-   "createdAt": "2026-12-13T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/orbitals.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/orbitals.webp",
-   "description": "Size: 10.6 GB\nDeveloper: Shapefarm\nPublisher: Kepler Interactive\nGenre: Action, Adventure, Puzzle\nRelease: 03/09/2026\nSource: pspkg.com\n\nOrbitals - PS5 - An intergalactic 2-player co-op puzzle adventure set in a retro anime world, now running on PS5 as an unofficial port from Nintendo Switch 2. Go beyond, together: • Maki and Omura: Two explorers leave the cosmic storm around their crumbling home station to find help and save their settlement. • Built for co-op: Asymmetric 2-player teamwork where each character has different tools to solve puzzles and face danger. • Retro anime style: Hand-crafted cutscenes by Studio Massket and an original soundtrack in the spirit of classic anime. • Unofficial port: Nintendo Switch 2 to PS5 port , not an official release. Keywords: Orbitals, Shapefarm, Kepler Interactive, PS5, Co-op, Puzzle Adventure, Retro Anime, Maki, Omura, Switch 2, Unofficial Port.",
-   "downloadSource": "https://pspkg.com/ps5/o-2-14659.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Orbitals (10.6 GB)",
-     "url": "https://pspkg.com/ps5/download-o-2-14659.html"
-    }
-   ]
-  },
-  {
    "titleId": "PPSA17599",
    "title": "Clair Obscur Expedition 33",
    "createdAt": "2026-04-12T00:00:00.000Z",
@@ -3573,23 +3709,6 @@
     {
      "name": "PSPKG — Clair Obscur Expedition 33 (62 GB)",
      "url": "https://pspkg.com/ps5/download-coe33-7515.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14643",
-   "title": "Pokémon Pokopia",
-   "createdAt": "2026-12-11T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/pokemon-pokopia.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/pokemon-pokopia.webp",
-   "description": "Developer: Koei Tecmo Games Co.\nPublisher: Nintendo\nGenre: Simulation\nRelease: 05/03/2026\nSource: pspkg.com\n\nPokémon Pokopia - PS5 (Unofficial Port) - A relaxing Pokémon life simulation devoted to crafting, creating and building: play as a Ditto that has transformed to look like a human and build a cozy new life with Pokémon, now running natively on PS5 as an unofficial port. Shape the world with Pokémon: • Build a paradise: Craft cozy towns - cultivate the land, build homes and decorate a world where Pokémon want to live. • Ditto's transformations: Learn Pokémon moves - borrow the abilities of the Pokémon you befriend to reshape the land around you. • The slow life: Farming and decorating - grow crops, furnish houses and welcome new Pokémon to your growing community. • Unofficial port: Native Switch 2 to PS5 port - not an official release. Keywords: Pokémon Pokopia, Pokopia, Pokemon, Ditto, life simulation, PS5, Unofficial Port, Switch 2, Nintendo, Koei Tecmo",
-   "downloadSource": "https://pspkg.com/ps5/pp-3-14643.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Pokémon Pokopia (size n/a)",
-     "url": "https://pspkg.com/ps5/download-pp-3-14643.html"
     }
    ]
   },
@@ -3760,40 +3879,6 @@
     {
      "name": "PSPKG — Taboo Trial (size n/a)",
      "url": "https://pspkg.com/ps5/download-tt-3-14644.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14642",
-   "title": "The Legend of Zelda: Tears of the Kingdom",
-   "createdAt": "2026-12-11T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
-   "description": "Publisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 12/05/2023\nSource: pspkg.com\n\nThe Legend of Zelda: Tears of the Kingdom - PS5 (Unofficial Port) - The sequel to Breath of the Wild: decide your own path through the vast landscapes of Hyrule and the mysterious islands floating in the skies above, now running natively on PS5 as an unofficial port. New powers, a bigger adventure: • Ultrahand: Build anything - pick up, move and rotate objects, then attach them to create bridges, vehicles and more. • Fuse: Upgrade your gear - attach objects to your weapon, shield or arrows to boost their power or add new effects. • Ascend & Recall: Bend the rules - pass up through ceilings and cliffs, or reverse an object's movement to ride it back the way it came. • Unofficial port: Native Switch to PS5 port - not an official release. Keywords: The Legend of Zelda, Tears of the Kingdom, TOTK, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
-   "downloadSource": "https://pspkg.com/ps5/tloztotk-14642.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — The Legend of Zelda: Tears of the Kingdom (size n/a)",
-     "url": "https://pspkg.com/ps5/download-tloztotk-14642.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14618",
-   "title": "Donkey Kong Bananza",
-   "createdAt": "2026-12-08T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/donkey-kong-bananza.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/donkey-kong-bananza.webp",
-   "description": "Publisher: Nintendo\nGenre: Action, Adventure, Platform\nRelease: 17/07/2025\nSource: pspkg.com\n\nDonkey Kong Bananza - PS5 (Unofficial Port) - Nintendo s brand-new 3D platforming action adventure starring Donkey Kong, originally on Nintendo Switch 2, now running on PS5 as an unofficial port. Game Features: • Smash everything: Punch and break through the terrain to carve your own path. • A vast underground world: Join Donkey Kong and Pauline as they smash their way toward the planet s core. • Full of surprises: An adventure packed with mayhem and bananas from start to finish. • Unofficial port: Native Switch 2 to PS5 port not an official release. Keywords: Donkey Kong Bananza, Donkey Kong, Pauline, PS5, Unofficial Port, Switch 2, Nintendo, 3D platformer",
-   "downloadSource": "https://pspkg.com/ps5/dkb-14618.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Donkey Kong Bananza (size n/a)",
-     "url": "https://pspkg.com/ps5/download-dkb-14618.html"
     }
    ]
   },
