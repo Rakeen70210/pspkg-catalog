@@ -2,10 +2,95 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-27T23:26:06Z",
+ "generatedAt": "2026-12-28T05:34:17Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1287,
+ "packageCount": 1291,
  "packages": [
+  {
+   "titleId": "PSPK06687",
+   "title": "Tales of Arise",
+   "createdAt": "2025-11-22T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Tales%20of%20Arise-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Tales%20of%20Arise-1.webp",
+   "description": "Genre: Compilation\nRelease: 2021\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/toa-6687.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Tales of Arise (size n/a)",
+     "url": "https://pspkg.com/ps5/download-toa-6687.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA13886",
+   "title": "Cactus Cowboy - Plants At War",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/ccpaw.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ccpaw.webp",
+   "description": "Developer: Cactus VR Studios\nPublisher: Cactus VR Studios\nGenre: Shooter, Action\nRelease: 23/02/2023\nSource: pspkg.com\n\nCactus Cowboy - Plants At War - PS5 (PS VR2) - When the bug army attacks Cacti Island, the Cacti Army sends you into battle. Fight alongside your comrade Emilio through trenches, cities and woods, and uncover the story behind the bugs' backstabbing attack in this WW2-themed VR story shooter. Game Features: • WW2-Style Battles: Trenches, cities and woods — across the whole of Cacti Island. • Story Campaign: Fight beside Emilio — and unravel why the bugs attacked. • Weapon Combat: Hands-on VR gunplay — takes your shooting skills to a new level. • New Friends and Skills: Grow as you fight — survive the relentless bug attacks. Keywords: Cactus Cowboy Plants At War PS5, Cactus Cowboy FPKG, PS VR2 shooter, Cactus VR Studios",
+   "downloadSource": "https://pspkg.com/ps5/ccpaw-14972.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Cactus Cowboy - Plants At War (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ccpaw-14972.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA18009",
+   "title": "Gorilla Tag",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/gt-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/gt-1.webp",
+   "description": "Developer: Another Axiom Inc.\nPublisher: Another Axiom Inc.\nGenre: Action, Multiplayer\nRelease: 08/11/2024\nSource: pspkg.com\n\nGorilla Tag - PS5 (PS VR2) - Reject humanity, become gorilla. Run, climb and jump through a virtual jungle using nothing but your hands and arms - no buttons, no sticks, no teleportation. Push off surfaces to leap and grab with both hands to climb. Game Features: • Arm Locomotion: Move with your hands only — easy to learn, hard to master. • Many Game Modes: Tag, Infection, Hunt and Paintbrawl — from small games to team slingshot battles. • Play Together: Public rooms or private lobbies — chase, hide or just hang out with friends. • Express Yourself: Rotating City store — buy and wear items to show your true monke. Keywords: Gorilla Tag PS5, Gorilla Tag FPKG, PS VR2, Another Axiom, VR multiplayer tag",
+   "downloadSource": "https://pspkg.com/ps5/gt-1-14969.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Gorilla Tag (size n/a)",
+     "url": "https://pspkg.com/ps5/download-gt-1-14969.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA13022",
+   "title": "Blur",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/b-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/b-1.webp",
+   "description": "Developer: Bizarre Creations\nPublisher: Activision\nGenre: Racing, Action, Multiplayer\nRelease: 25/05/2010\nSource: pspkg.com\n\nBlur - PS5 - A high-octane arcade racer from Bizarre Creations that fuses real-world locations and licensed cars with chaotic power-up combat. The PS3 classic, ported to PS5 (unofficial port). Game Features: • 20-Car Chaos: Race against 19 rivals — trade paint and unleash shunts, shields, nitro and mines in a frantic fight for the lead. • Real Cars, Real Places: Licensed cars on real-world tracks — from Los Angeles and San Francisco to Hackney and Barcelona. • Multiplayer Mayhem: Up to 4 players split-screen — powered-up racing with friends. Keywords: Blur PS5, PS3 to PS5 port, Blur FPKG, arcade racing, Bizarre Creations, Activision",
+   "downloadSource": "https://pspkg.com/ps5/b-1-14966.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Blur (size n/a)",
+     "url": "https://pspkg.com/ps5/download-b-1-14966.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA13020",
+   "title": "Prince of Persia The Forgotten Sands",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/poptfs.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/poptfs.webp",
+   "description": "Developer: Ubisoft Montréal\nPublisher: Ubisoft\nGenre: Action, Adventure, Platform\nRelease: 18/05/2010\nSource: pspkg.com\n\nPrince of Persia The Forgotten Sands - PS5 - Walk the path of a young warrior caught between the forces of Good and Evil. Defy a dark god and heal an ancient Persian kingdom of a deadly dark plague to save the world. The PS3 classic by Ubisoft Montreal, ported to PS5 (unofficial port). Game Features: • Acrobatic Platforming: Wall-runs, jumps and swings — traverse a besieged royal palace. • Elemental Powers: Control water and time — freeze waterfalls and rewind your mistakes. • Epic Battles: Fight hordes of sand creatures — combat that mixes swordplay with magic. Keywords: Prince of Persia The Forgotten Sands PS5, PS3 to PS5 port, Prince of Persia FPKG, Ubisoft",
+   "downloadSource": "https://pspkg.com/ps5/poptfs-14965.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Prince of Persia The Forgotten Sands (size n/a)",
+     "url": "https://pspkg.com/ps5/download-poptfs-14965.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA25717",
    "title": "End of Abyss",
@@ -21695,23 +21780,6 @@
     {
      "name": "PSPKG — Guilty Gear Strive (size n/a)",
      "url": "https://pspkg.com/ps5/download-ggs-6688.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK06687",
-   "title": "Tales of Arise",
-   "createdAt": "2025-11-22T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Tales%20of%20Arise-1.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Tales%20of%20Arise-1.webp",
-   "description": "Genre: Compilation\nRelease: 2021\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/toa-6687.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Tales of Arise (size n/a)",
-     "url": "https://pspkg.com/ps5/download-toa-6687.html"
     }
    ]
   },
