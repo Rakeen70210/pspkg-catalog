@@ -2,10 +2,95 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-28T17:49:16Z",
+ "generatedAt": "2026-12-28T23:57:00Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1296,
+ "packageCount": 1299,
  "packages": [
+  {
+   "titleId": "PPSA04813",
+   "title": "Outcast A New Beginning",
+   "createdAt": "2025-12-08T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Outcast%20A%20New%20Beginning%20PS5.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Outcast%20A%20New%20Beginning%20PS5.webp",
+   "description": "Region: USA\nSize: 45GB\nGenre: Action, Adventure, Open World\nRelease: 2024\nSource: pspkg.com\n\nOutcast: A New Beginning is an open-world science-fantasy action-adventure game developed by Appeal Studios and published by THQ Nordic for PS5. Return as Cutter Slade to the living alien world of Adelpha, where a new threat has enslaved the planet and the Talans need help reclaiming their home. Features - Explore a seamless alien world with diverse regions, wildlife, settlements, and ancient ruins. - Use a jetpack, glider, and versatile weapons to travel freely and fight enemies. - Meet the Talan people, complete quests, and help them resist an occupying force. - Customize weapons and abilities for a single-player adventure shaped by exploration and action. Gameplay Players decide how to approach missions across Adelpha, combining mobility, ranged combat, and special powers. Traversal and discovery are central to the experience, with a living world that rewards curiosity and lets…",
+   "downloadSource": "https://pspkg.com/ps5/oanb-7015.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Outcast A New Beginning (45GB)",
+     "url": "https://pspkg.com/ps5/download-oanb-7015.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA25839",
+   "title": "Garfield Kart 2 All You Can Drift",
+   "createdAt": "2026-09-03T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Garfield%20Kart%202%20All%20You%20Can%20Drift%20PS5.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Garfield%20Kart%202%20All%20You%20Can%20Drift%20PS5.webp",
+   "description": "Region: EUR\nSize: 10 GB\nGenre: Racing, Arcade\nRelease: 2025\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/gk2aycd-7890.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Garfield Kart 2 All You Can Drift (10 GB)",
+     "url": "https://pspkg.com/ps5/download-gk2aycd-7890.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA23805",
+   "title": "MACROSS -Shooting Insight-",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/msi.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/msi.webp",
+   "description": "Publisher: Red Art Games\nGenre: Shooter, Action\nRelease: 07/02/2025\nSource: pspkg.com\n\nMACROSS -Shooting Insight- - PS5 - A multi-dimensional shooting game based on the long-running MACROSS animated science fiction franchise. Pilots, songstresses and characters from five MACROSS series (Plus, 7, Zero, Frontier and Delta) meet in a completely original story after dimensional folds send them to the Battle 7. Game Features: • Original story: Five stories unfold with the fate of the galaxy at stake. • Several shooting styles: Vertical, horizontal and 360-degree shooting within each stage. • Power of songs: Fan-favorite songs from all featured series give buffs and debuffs in battle. • Languages: Japanese dub with English localization. Keywords: MACROSS Shooting Insight, PS5, shoot 'em up, Macross Frontier, Macross Delta, Red Art Games",
+   "downloadSource": "https://pspkg.com/ps5/msi-14991.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — MACROSS -Shooting Insight- (size n/a)",
+     "url": "https://pspkg.com/ps5/download-msi-14991.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA27582",
+   "title": "Rooftops & Alleys: The Parkour Game",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/ratpg.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ratpg.webp",
+   "description": "Publisher: Shine Research\nGenre: Sports\nRelease: 17/06/2025\nSource: pspkg.com\n\nRooftops & Alleys: The Parkour Game - PS5 - More than just a game about parkour and freerunning: land impossible trick combos, defy gravity and feel like you are flying. Solo or with friends, explore huge parkour-ready maps in total freedom and reach every corner to find time trials, trick challenges and more. Game Features: • Vertical maps: Huge, unique parkour environments to explore freely. • Tricks and combos: Discover, learn and master every move and their endless combo possibilities. • Your pigeon: Call it to scout new areas , fast travel and plan your routes. • Game modes: TAG, Capture the Flag and Trick Battles solo or with friends. • Creation tools: Level Editor and Replay Editor to build maps and capture your best lines. Keywords: Rooftops & Alleys, The Parkour Game, PS5, parkour, freerunning, Shine Research",
+   "downloadSource": "https://pspkg.com/ps5/ratpg-14990.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Rooftops & Alleys: The Parkour Game (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ratpg-14990.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA22451",
+   "title": "Crypt Custodian",
+   "createdAt": "2026-12-28T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/cc.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/cc.webp",
+   "description": "Publisher: Top Hat Studios\nGenre: Action, Adventure\nRelease: 27/08/2024\nSource: pspkg.com\n\nCrypt Custodian - PS5 - A charming metroidvania about cleaning up the afterlife. You play as Pluto, a mischievous cat who has just died and is sentenced to clean the afterlife forever. Explore the grounds around the palace, fight beasts with your trusty broom and gain new abilities to open up the world. Game Features: • Charming cast: Meet and befriend the other ghosts who live outside the palace and learn their stories. • Tons of upgrades: Solve puzzles and beat epic bosses to collect new upgrades and abilities and build your own play style. • Interconnected world: A vast landscape full of secrets to explore at your own pace. Keywords: Crypt Custodian, PS5, metroidvania, Pluto, Top Hat Studios, action adventure",
+   "downloadSource": "https://pspkg.com/ps5/cc-14989.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Crypt Custodian (size n/a)",
+     "url": "https://pspkg.com/ps5/download-cc-14989.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14642",
    "title": "The Legend of Zelda: Tears of the Kingdom",
@@ -10326,23 +10411,6 @@
    ]
   },
   {
-   "titleId": "PPSA25839",
-   "title": "Garfield Kart 2 All You Can Drift",
-   "createdAt": "2026-09-03T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Garfield%20Kart%202%20All%20You%20Can%20Drift%20PS5.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Garfield%20Kart%202%20All%20You%20Can%20Drift%20PS5.webp",
-   "description": "Region: EUR\nSize: 10 GB\nGenre: Racing, Arcade\nRelease: 2025\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/gk2aycd-7890.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Garfield Kart 2 All You Can Drift (10 GB)",
-     "url": "https://pspkg.com/ps5/download-gk2aycd-7890.html"
-    }
-   ]
-  },
-  {
    "titleId": "PPSA28495",
    "title": "Octopath Traveler 0 Digital Deluxe Edition",
    "createdAt": "2026-09-03T00:00:00.000Z",
@@ -18312,23 +18380,6 @@
     {
      "name": "PSPKG — Bleak Faith Forsaken (13GB)",
      "url": "https://pspkg.com/ps5/download-bff-7017.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA04813",
-   "title": "Outcast A New Beginning",
-   "createdAt": "2025-12-08T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Outcast%20A%20New%20Beginning%20PS5.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Outcast%20A%20New%20Beginning%20PS5.webp",
-   "description": "Region: USA\nSize: 45GB\nGenre: Action, Adventure, Open World\nRelease: 2024\nSource: pspkg.com\n\nOutcast: A New Beginning is an open-world science-fantasy action-adventure game developed by Appeal Studios and published by THQ Nordic for PS5. Return as Cutter Slade to the living alien world of Adelpha, where a new threat has enslaved the planet and the Talans need help reclaiming their home. Features - Explore a seamless alien world with diverse regions, wildlife, settlements, and ancient ruins. - Use a jetpack, glider, and versatile weapons to travel freely and fight enemies. - Meet the Talan people, complete quests, and help them resist an occupying force. - Customize weapons and abilities for a single-player adventure shaped by exploration and action. Gameplay Players decide how to approach missions across Adelpha, combining mobility, ranged combat, and special powers. Traversal and discovery are central to the experience, with a living world that rewards curiosity and lets…",
-   "downloadSource": "https://pspkg.com/ps5/oanb-7015.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Outcast A New Beginning (45GB)",
-     "url": "https://pspkg.com/ps5/download-oanb-7015.html"
     }
    ]
   },
