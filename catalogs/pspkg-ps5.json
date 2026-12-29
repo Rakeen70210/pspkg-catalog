@@ -2,10 +2,44 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-29T12:19:24Z",
+ "generatedAt": "2026-12-29T18:27:21Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1300,
+ "packageCount": 1303,
  "packages": [
+  {
+   "titleId": "PPSA24062",
+   "title": "FAIRY TAIL 2",
+   "createdAt": "2026-12-29T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/ft2.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ft2.webp",
+   "description": "Developer: Gust\nPublisher: Koei Tecmo\nGenre: RPG, Action\nRelease: 13/12/2024\nSource: pspkg.com\n\nFAIRY TAIL 2 - PS5 - A new RPG based on the magical battle fantasy FAIRY TAIL, depicting the Alvarez Empire Arc, the climax of the original story. Play as Natsu, Lucy and the Fairy Tail Guild against Emperor Spriggan (Zeref), the Spriggan 12 and the Black Dragon Acnologia. Game Features: • Story: the Alvarez Empire Arc — relive the dramatic finale of the original series. • Battles: redesigned real-time combat — powerful magic and character Mode Change. • Exploration: the Kingdom of Fiore in 3D — seamless fields with no loading breaks. Keywords: FAIRY TAIL 2 PS5, Fairy Tail 2 download, Fairy Tail 2 FPKG, anime RPG PS5, Gust KOEI TECMO",
+   "downloadSource": "https://pspkg.com/ps5/ft2-14995.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — FAIRY TAIL 2 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ft2-14995.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA23677",
+   "title": "Planet of Lana II",
+   "createdAt": "2026-12-29T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/polii.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/polii.webp",
+   "description": "Developer: Wishfully Studios AB\nPublisher: Thunderful Publishing AB\nGenre: Adventure, Puzzle, Platform\nRelease: 05/03/2026\nSource: pspkg.com\n\nPlanet of Lana II - PS5 - A cinematic puzzle-adventure across a hand-painted world where nature meets technology. Guide an older, more agile Lana and her loyal companion Mui on a journey that uncovers the long-buried truths of their planet. Game Features: • Story: a world shaken by new technology — greed and imbalance pull Lana and Mui into a journey of discovery. • World: frozen peaks, deep oceans and forgotten ruins — told without spoken dialogue, through music and an alien language. • Companionship: Lana and Mui work together — their bond is the key to moving forward. • Puzzles & Movement: natural puzzles and fluid agility — wall jumps, momentum and timing guide your path. Keywords: Planet of Lana II PS5, Planet of Lana 2 download, Children of the Leaf PS5, puzzle adventure PS5, Planet of Lana 2 FPKG",
+   "downloadSource": "https://pspkg.com/ps5/polii-14994.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Planet of Lana II (size n/a)",
+     "url": "https://pspkg.com/ps5/download-polii-14994.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK13901",
    "title": "REANIMAL",
@@ -20,6 +54,57 @@
     {
      "name": "PSPKG — REANIMAL (size n/a)",
      "url": "https://pspkg.com/ps5/download-r-3-13901.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK13809",
+   "title": "Cronos The New Dawn",
+   "createdAt": "2026-09-26T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Cronos%20The%20New%20Dawn.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Cronos%20The%20New%20Dawn.webp",
+   "description": "Genre: Horror\nRelease: 2025-09-03\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/ctnd-13809.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Cronos The New Dawn (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ctnd-13809.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA41320",
+   "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/ylatilde.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ylatilde.webp",
+   "description": "Developer: Playtonic Limited\nPublisher: Playtonic Limited\nGenre: Platform, Adventure, Puzzle\nRelease: 15/12/2026\nSource: pspkg.com\n\nYooka-Laylee and the Impossible Lair: Definitive Edition - PS5 - One of the best platforming adventures of its generation is back, enhanced for PlayStation 5. Yooka & Laylee return for a full-scale 2.5D adventure, with a 3D Overworld that s an adventure in its own right, levels you can alter to create new ways to play, and Capital B s Impossible Lair waiting to test your skills. Game Features: • Optimized for PS5: 4K resolution at 120fps — enhanced lighting, ambient occlusion and higher-fidelity shadows. • 2.5D Platforming: Run, jump, roll and dodge — then take on each level again in radically altered forms. • More Than a Hub: An adventure-filled Overworld — solve its mysteries and open new routes to more levels. • Bee-at the Impossible Lair: Rescue the Royal Beettalion — every bee saved is one more hit you can survive. • Extras Included: Two orchestrated soundtracks — plus the…",
+   "downloadSource": "https://pspkg.com/ps5/ylatilde-14963.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Yooka-Laylee and the Impossible Lair: Definitive Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ylatilde-14963.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA30451",
+   "title": "BeamNG.drive",
+   "createdAt": "2026-12-29T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/bd.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/bd.webp",
+   "description": "Developer: BeamNG GmbH\nPublisher: BeamNG GmbH\nGenre: Simulation, Racing\nRelease: 19/10/2026\nSource: pspkg.com\n\nBeamNG.drive - PS5 - A deeply realistic driving sandbox built on a soft-body physics engine that simulates every part of a vehicle in real time, so every drive, jump and crash behaves just like the real thing. Game Features: • Soft-body physics: true-to-life damage — crashes deform each part of the vehicle realistically. • Vehicles: dozens of customizable cars and trucks — tune wheels, suspension, engines and more. • Environments: 12+ open-world maps — jungles, deserts, city streets and fast highways. • Game Modes: free roam, missions and scenarios — from simple deliveries to building your own tests. Keywords: BeamNG.drive PS5, BeamNG PS5 download, driving simulator PS5, soft-body physics game, BeamNG.drive FPKG",
+   "downloadSource": "https://pspkg.com/ps5/bd-14993.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — BeamNG.drive (size n/a)",
+     "url": "https://pspkg.com/ps5/download-bd-14993.html"
     }
    ]
   },
@@ -530,40 +615,6 @@
     {
      "name": "PSPKG — End of Abyss (size n/a)",
      "url": "https://pspkg.com/ps5/download-eoa-14960.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA41320",
-   "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
-   "createdAt": "2026-12-27T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/ylatilde.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ylatilde.webp",
-   "description": "Developer: Playtonic Limited\nPublisher: Playtonic Limited\nGenre: Platform, Adventure, Puzzle\nRelease: 15/12/2026\nSource: pspkg.com\n\nYooka-Laylee and the Impossible Lair: Definitive Edition - PS5 - One of the best platforming adventures of its generation is back, enhanced for PlayStation 5. Yooka & Laylee return for a full-scale 2.5D adventure, with a 3D Overworld that s an adventure in its own right, levels you can alter to create new ways to play, and Capital B s Impossible Lair waiting to test your skills. Game Features: • Optimized for PS5: 4K resolution at 120fps — enhanced lighting, ambient occlusion and higher-fidelity shadows. • 2.5D Platforming: Run, jump, roll and dodge — then take on each level again in radically altered forms. • More Than a Hub: An adventure-filled Overworld — solve its mysteries and open new routes to more levels. • Bee-at the Impossible Lair: Rescue the Royal Beettalion — every bee saved is one more hit you can survive. • Extras Included: Two orchestrated soundtracks — plus the…",
-   "downloadSource": "https://pspkg.com/ps5/ylatilde-14963.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Yooka-Laylee and the Impossible Lair: Definitive Edition (size n/a)",
-     "url": "https://pspkg.com/ps5/download-ylatilde-14963.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13809",
-   "title": "Cronos The New Dawn",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Cronos%20The%20New%20Dawn.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Cronos%20The%20New%20Dawn.webp",
-   "description": "Genre: Horror\nRelease: 2025-09-03\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/ctnd-13809.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Cronos The New Dawn (size n/a)",
-     "url": "https://pspkg.com/ps5/download-ctnd-13809.html"
     }
    ]
   },
