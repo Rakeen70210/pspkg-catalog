@@ -2,10 +2,61 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-30T06:42:59Z",
+ "generatedAt": "2026-12-30T12:50:06Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1305,
+ "packageCount": 1306,
  "packages": [
+  {
+   "titleId": "PPSA91107",
+   "title": "Quantum Break",
+   "createdAt": "2026-12-30T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/qb.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/qb.webp",
+   "description": "Size: 40 GB\nDeveloper: Remedy Entertainment\nPublisher: Xbox Game Studios\nGenre: Action, Shooter\nRelease: 05/04/2016\nSource: pspkg.com\n\nQuantum Break - PS5 (PC Port) - Remedy's time-bending action game where a time-travel experiment gone wrong fractures time itself, and your choices shape both the game and its live-action show. Game Features: • Time powers: stop, rush and shield with time as the world freezes and shatters around you. • Choices that matter: play as the villain at key junctions and change how the story unfolds. • Game meets show: live-action episodes starring Shawn Ashmore, Aidan Gillen and Dominic Monaghan. Keywords: Quantum Break PS5, PC Port, Remedy Entertainment, Xbox Game Studios, PPSA91107",
+   "downloadSource": "https://pspkg.com/ps5/qb-14999.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Quantum Break (40 GB)",
+     "url": "https://pspkg.com/ps5/download-qb-14999.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA04021",
+   "title": "The Witcher 3: Wild Hunt — Remastered",
+   "createdAt": "2026-12-27T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
+   "description": "Developer: CD Projekt RED\nPublisher: CD Projekt RED\nGenre: Action, RPG\nRelease: 14/12/2022\nSource: pspkg.com\n\nThe Witcher 3: Wild Hunt — Remastered - PS5 - A modernized version of the generation-defining RPG by CD PROJEKT RED, with upgrades to visuals, performance and gameplay. Play as Geralt of Rivia, a monster slayer for hire, and travel across the war-torn Northern Kingdoms to find your adopted daughter Ciri before the Wild Hunt claims her power. Both expansions, Hearts of Stone and Blood and Wine, are included. Game Features: • Dark Fantasy World: Huge open regions — busy cities, ancient ruins and superstitious villages across the Northern Kingdoms. • Unforgettable Story: Search for Ciri — the Child of Prophecy, hunted by the spectral Wild Hunt. • Witcher's Arsenal: Swords, potions, bombs and magic — fight your foes the witcher way. • Modernized and Upgraded: Improved visuals and combat — an upgraded skill system and revamped gameplay. • Two Expansions: Hearts of Stone and Blood and Wine —…",
+   "downloadSource": "https://pspkg.com/ps5/tw3whr-14961.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Witcher 3: Wild Hunt — Remastered (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tw3whr-14961.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK13901",
+   "title": "REANIMAL",
+   "createdAt": "2026-09-26T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/REANIMAL-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/REANIMAL-1.webp",
+   "description": "Genre: Horror\nRelease: 2026-02-13\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/r-3-13901.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — REANIMAL (size n/a)",
+     "url": "https://pspkg.com/ps5/download-r-3-13901.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA24488",
    "title": "Yet Another Zombie Survivors",
@@ -88,23 +139,6 @@
     {
      "name": "PSPKG — Planet of Lana II (size n/a)",
      "url": "https://pspkg.com/ps5/download-polii-14994.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13901",
-   "title": "REANIMAL",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/REANIMAL-1.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/REANIMAL-1.webp",
-   "description": "Genre: Horror\nRelease: 2026-02-13\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/r-3-13901.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — REANIMAL (size n/a)",
-     "url": "https://pspkg.com/ps5/download-r-3-13901.html"
     }
    ]
   },
@@ -530,23 +564,6 @@
     {
      "name": "PSPKG — The Legend of Zelda: Ocarina of Time (size n/a)",
      "url": "https://pspkg.com/ps5/download-tlozoot-14614.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA04021",
-   "title": "The Witcher 3: Wild Hunt — Remastered",
-   "createdAt": "2026-12-27T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tw3whr.webp",
-   "description": "Developer: CD Projekt RED\nPublisher: CD Projekt RED\nGenre: Action, RPG\nRelease: 14/12/2022\nSource: pspkg.com\n\nThe Witcher 3: Wild Hunt — Remastered - PS5 - A modernized version of the generation-defining RPG by CD PROJEKT RED, with upgrades to visuals, performance and gameplay. Play as Geralt of Rivia, a monster slayer for hire, and travel across the war-torn Northern Kingdoms to find your adopted daughter Ciri before the Wild Hunt claims her power. Both expansions, Hearts of Stone and Blood and Wine, are included. Game Features: • Dark Fantasy World: Huge open regions — busy cities, ancient ruins and superstitious villages across the Northern Kingdoms. • Unforgettable Story: Search for Ciri — the Child of Prophecy, hunted by the spectral Wild Hunt. • Witcher's Arsenal: Swords, potions, bombs and magic — fight your foes the witcher way. • Modernized and Upgraded: Improved visuals and combat — an upgraded skill system and revamped gameplay. • Two Expansions: Hearts of Stone and Blood and Wine —…",
-   "downloadSource": "https://pspkg.com/ps5/tw3whr-14961.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — The Witcher 3: Wild Hunt — Remastered (size n/a)",
-     "url": "https://pspkg.com/ps5/download-tw3whr-14961.html"
     }
    ]
   },
