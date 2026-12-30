@@ -2,10 +2,61 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-29T18:27:21Z",
+ "generatedAt": "2026-12-30T00:35:11Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1303,
+ "packageCount": 1305,
  "packages": [
+  {
+   "titleId": "PPSA24488",
+   "title": "Yet Another Zombie Survivors",
+   "createdAt": "2026-12-29T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/yazs.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/yazs.webp",
+   "description": "Developer: Awesome Games Studio Sp. z o. o.\nPublisher: Awesome Games Studio Sp. z o. o.\nGenre: Action, Shooter\nRelease: 20/08/2026\nSource: pspkg.com\n\nYet Another Zombie Survivors - PS5 - A simple but addictive reverse bullet hell where you build a squad and fight off thousands of the undead. Game Features: • Auto-shooting squad: your characters aim and fire on their own so you can jump straight into the action. • Build your team: perks, support skills and gear to find the strongest synergies, from a lone SWAT soldier to a full mercenary crew. • Permanent upgrades: shape your progression and reset any time to try a new specialization. Keywords: Yet Another Zombie Survivors PS5, YAZS, survivors-like, Awesome Games Studio, PPSA24488",
+   "downloadSource": "https://pspkg.com/ps5/yazs-14998.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Yet Another Zombie Survivors (size n/a)",
+     "url": "https://pspkg.com/ps5/download-yazs-14998.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA25406",
+   "title": "Attack on Titan 3",
+   "createdAt": "2026-12-29T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/aot3.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/aot3.webp",
+   "description": "Developer: Omega Force\nPublisher: Koei Tecmo\nGenre: Action\nRelease: 10/12/2026\nSource: pspkg.com\n\nAttack on Titan 3 - PS5 - The full Attack on Titan story from beginning to end, with new story developments, the Nine Titans and rebuilt memorable scenes. Game Features: • Vertical Maneuvering: soar freely through the air and take down Titans that now move in more varied, unpredictable ways. • Exterior Missions: lead your own squad outside the walls and decide whether to advance or retreat. • Simplified controls: optional easy mode so anyone can pull off veteran Scout maneuvers. Keywords: Attack on Titan 3 PS5, AOT 3, Shingeki no Kyojin, Omega Force, Koei Tecmo, PPSA25406",
+   "downloadSource": "https://pspkg.com/ps5/aot3-14997.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Attack on Titan 3 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-aot3-14997.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA30451",
+   "title": "BeamNG.drive",
+   "createdAt": "2026-12-29T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/bd.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/bd.webp",
+   "description": "Developer: BeamNG GmbH\nPublisher: BeamNG GmbH\nGenre: Simulation, Racing\nRelease: 19/10/2026\nSource: pspkg.com\n\nBeamNG.drive - PS5 - A deeply realistic driving sandbox built on a soft-body physics engine that simulates every part of a vehicle in real time, so every drive, jump and crash behaves just like the real thing. Game Features: • Soft-body physics: true-to-life damage — crashes deform each part of the vehicle realistically. • Vehicles: dozens of customizable cars and trucks — tune wheels, suspension, engines and more. • Environments: 12+ open-world maps — jungles, deserts, city streets and fast highways. • Game Modes: free roam, missions and scenarios — from simple deliveries to building your own tests. Keywords: BeamNG.drive PS5, BeamNG PS5 download, driving simulator PS5, soft-body physics game, BeamNG.drive FPKG",
+   "downloadSource": "https://pspkg.com/ps5/bd-14993.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — BeamNG.drive (size n/a)",
+     "url": "https://pspkg.com/ps5/download-bd-14993.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA24062",
    "title": "FAIRY TAIL 2",
@@ -88,23 +139,6 @@
     {
      "name": "PSPKG — Yooka-Laylee and the Impossible Lair: Definitive Edition (size n/a)",
      "url": "https://pspkg.com/ps5/download-ylatilde-14963.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA30451",
-   "title": "BeamNG.drive",
-   "createdAt": "2026-12-29T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/bd.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/bd.webp",
-   "description": "Developer: BeamNG GmbH\nPublisher: BeamNG GmbH\nGenre: Simulation, Racing\nRelease: 19/10/2026\nSource: pspkg.com\n\nBeamNG.drive - PS5 - A deeply realistic driving sandbox built on a soft-body physics engine that simulates every part of a vehicle in real time, so every drive, jump and crash behaves just like the real thing. Game Features: • Soft-body physics: true-to-life damage — crashes deform each part of the vehicle realistically. • Vehicles: dozens of customizable cars and trucks — tune wheels, suspension, engines and more. • Environments: 12+ open-world maps — jungles, deserts, city streets and fast highways. • Game Modes: free roam, missions and scenarios — from simple deliveries to building your own tests. Keywords: BeamNG.drive PS5, BeamNG PS5 download, driving simulator PS5, soft-body physics game, BeamNG.drive FPKG",
-   "downloadSource": "https://pspkg.com/ps5/bd-14993.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — BeamNG.drive (size n/a)",
-     "url": "https://pspkg.com/ps5/download-bd-14993.html"
     }
    ]
   },
