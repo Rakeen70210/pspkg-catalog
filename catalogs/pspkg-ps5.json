@@ -2,27 +2,10 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-30T18:58:49Z",
+ "generatedAt": "2026-12-31T01:06:42Z",
  "source": "https://pspkg.com/ps5/",
  "packageCount": 1307,
  "packages": [
-  {
-   "titleId": "PPSA20824",
-   "title": "Yars Rising",
-   "createdAt": "2026-12-30T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/yr-1.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/yr-1.webp",
-   "description": "Developer: WayForward Technologies\nPublisher: Atari, Inc.\nGenre: Action, Adventure, Platform, Stealth\nRelease: 10/09/2024\nSource: pspkg.com\n\nYars Rising - PS5 - a 2D action-adventure from WayForward based on Atari s classic Yars franchise. Play as hacker Emi Kimura, hired to infiltrate the QoTech corporation and uncover the secrets hidden inside its walls. Run, jump, sneak and hack your way through a stylish side-scrolling world where every system can be broken into. Game Features: • Hacker Heroine: Emi Kimura unlocks new abilities as she digs deeper into the QoTech conspiracy. • Run, Jump, Sneak: fluid 2D platforming mixed with stealth sections and boss fights. • Hacking Minigames: arcade challenges inspired by the original Yars Revenge, built into the story. • Metroidvania Exploration: interconnected facilities with secrets and upgrades to discover. • Stylish Presentation: anime-inspired art and a vibrant soundtrack from WayForward. Keywords: Yars Rising PS5, Yars Rising FPKG, WayForward, Atari, 2D action platformer…",
-   "downloadSource": "https://pspkg.com/ps5/yr-1-15000.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Yars Rising (size n/a)",
-     "url": "https://pspkg.com/ps5/download-yr-1-15000.html"
-    }
-   ]
-  },
   {
    "titleId": "PSPK13808",
    "title": "Crimson Desert Deluxe Edition",
@@ -37,6 +20,23 @@
     {
      "name": "PSPKG — Crimson Desert Deluxe Edition (size n/a)",
      "url": "https://pspkg.com/ps5/download-cdde-13808.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA20824",
+   "title": "Yars Rising",
+   "createdAt": "2026-12-30T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/yr-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/yr-1.webp",
+   "description": "Developer: WayForward Technologies\nPublisher: Atari, Inc.\nGenre: Action, Adventure, Platform, Stealth\nRelease: 10/09/2024\nSource: pspkg.com\n\nYars Rising - PS5 - a 2D action-adventure from WayForward based on Atari s classic Yars franchise. Play as hacker Emi Kimura, hired to infiltrate the QoTech corporation and uncover the secrets hidden inside its walls. Run, jump, sneak and hack your way through a stylish side-scrolling world where every system can be broken into. Game Features: • Hacker Heroine: Emi Kimura unlocks new abilities as she digs deeper into the QoTech conspiracy. • Run, Jump, Sneak: fluid 2D platforming mixed with stealth sections and boss fights. • Hacking Minigames: arcade challenges inspired by the original Yars Revenge, built into the story. • Metroidvania Exploration: interconnected facilities with secrets and upgrades to discover. • Stylish Presentation: anime-inspired art and a vibrant soundtrack from WayForward. Keywords: Yars Rising PS5, Yars Rising FPKG, WayForward, Atari, 2D action platformer…",
+   "downloadSource": "https://pspkg.com/ps5/yr-1-15000.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Yars Rising (size n/a)",
+     "url": "https://pspkg.com/ps5/download-yr-1-15000.html"
     }
    ]
   },
