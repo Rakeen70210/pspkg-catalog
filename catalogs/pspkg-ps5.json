@@ -2,10 +2,78 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-31T07:14:43Z",
+ "generatedAt": "2026-12-31T13:22:50Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1307,
+ "packageCount": 1308,
  "packages": [
+  {
+   "titleId": "PPSA19633",
+   "title": "Planet Coaster 2 Deluxe Edition",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/pc2de.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/pc2de.webp",
+   "description": "Developer: Frontier Developments plc\nPublisher: Frontier Developments plc\nGenre: Simulation, Strategy\nRelease: 06/11/2024\nSource: pspkg.com\n\nPlanet Coaster 2 Deluxe Edition - PS5 - The sequel to the coaster park simulator. Build the theme parks of your dreams, combine water rides with roller coasters and keep your guests thrilled and happy. Game Features: • Creative Building: Improved building and path tools let you create true-to-life parks with plazas, pools and custom terrain. • Nine Themes: Pirate, Western, Viking, Mythology and more with thousands of customizable themed pieces. • Water and Coaster Rides: Piece-by-piece construction to mix splash rides, water slides and coasters. • Park Management: Manage staff, finances and guests to grow a successful park. DLCs merged. Keywords: Planet Coaster 2 Deluxe Edition PS5, theme park simulator, roller coaster, management, FPKG, Dump",
+   "downloadSource": "https://pspkg.com/ps5/pc2de-15005.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Planet Coaster 2 Deluxe Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-pc2de-15005.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA02965",
+   "title": "Maid of Sker",
+   "createdAt": "2026-12-19T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/maid-of-sker.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/maid-of-sker.webp",
+   "description": "Size: 8.3 GB\nPublisher: Wales Interactive Ltd.\nGenre: Horror, Stealth\nRelease: 2020-07-28\nSource: pspkg.com\n\nMaid of Sker - PS5 - A first-person survival horror set in 1898 in a remote hotel with a dark past from Welsh folklore. Armed only with a defensive sound device, use stealth to hide from the Quiet Ones, enemies that hunt you by sound. Keywords: Maid of Sker, survival horror, stealth, Welsh folklore, PS5, PPSA02965",
+   "downloadSource": "https://pspkg.com/ps5/mos-14836.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Maid of Sker (8.3 GB)",
+     "url": "https://pspkg.com/ps5/download-mos-14836.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA30304",
+   "title": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
+   "createdAt": "2026-11-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
+   "description": "Genre: RPG, Simulation\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/aredtshd-14544.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Atelier Ryza: Ever Darkness & the Secret Hideout DX (size n/a)",
+     "url": "https://pspkg.com/ps5/download-aredtshd-14544.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14609",
+   "title": "Hela: of Mice & Magic",
+   "createdAt": "2026-12-07T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/hela-of-mice-magic.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hela-of-mice-magic.webp",
+   "description": "Developer: Windup Games\nPublisher: Knights Peak Interactive\nGenre: Adventure, Open World, Multiplayer\nRelease: 01/12/2026\nSource: pspkg.com\n\nHela: of Mice & Magic - PS5 - Step into the paws of a brave little mouse in this heartwarming 3D open-world adventure inspired by Scandinavian folklore. Help a kind witch care for her land, alone or together with friends in split-screen or online co-op. Game Features: • Tiny heroes, big adventure: Explore a vast open world from the perspective of a small but agile mouse. • Heal the world: Acts of kindness transform the characters and the land around you. • Play together: Team up with friends in local split-screen or online co-op. • Curiosity first: The world gives you the tools and you decide what to do with them. Keywords: Hela, of Mice & Magic, PS5, Windup Games, Knights Peak, co-op, mouse, Scandinavian folklore, open world",
+   "downloadSource": "https://pspkg.com/ps5/homm-14609.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Hela: of Mice & Magic (size n/a)",
+     "url": "https://pspkg.com/ps5/download-homm-14609.html"
+    }
+   ]
+  },
   {
    "titleId": "PSPK14799",
    "title": "Luigi's Mansion 3",
@@ -836,23 +904,6 @@
     {
      "name": "PSPKG — Atelier Ryza 2 Lost Legends & the Secret Fairy DX (size n/a)",
      "url": "https://pspkg.com/ps5/download-ar2lltsfd-14541.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA30304",
-   "title": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
-   "description": "Genre: RPG, Simulation\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/aredtshd-14544.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Atelier Ryza: Ever Darkness & the Secret Hideout DX (size n/a)",
-     "url": "https://pspkg.com/ps5/download-aredtshd-14544.html"
     }
    ]
   },
@@ -2587,23 +2638,6 @@
     {
      "name": "PSPKG — The Shore Enhanced Edition (15.6 GB)",
      "url": "https://pspkg.com/ps5/download-tsee-14837.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA02965",
-   "title": "Maid of Sker",
-   "createdAt": "2026-12-19T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/maid-of-sker.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/maid-of-sker.webp",
-   "description": "Size: 8.3 GB\nPublisher: Wales Interactive Ltd.\nGenre: Horror, Stealth\nRelease: 2020-07-28\nSource: pspkg.com\n\nMaid of Sker - PS5 - A first-person survival horror set in 1898 in a remote hotel with a dark past from Welsh folklore. Armed only with a defensive sound device, use stealth to hide from the Quiet Ones, enemies that hunt you by sound. Keywords: Maid of Sker, survival horror, stealth, Welsh folklore, PS5, PPSA02965",
-   "downloadSource": "https://pspkg.com/ps5/mos-14836.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Maid of Sker (8.3 GB)",
-     "url": "https://pspkg.com/ps5/download-mos-14836.html"
     }
    ]
   },
@@ -4644,23 +4678,6 @@
     {
      "name": "PSPKG — Edge of Memories (size n/a)",
      "url": "https://pspkg.com/ps5/download-eom-14610.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14609",
-   "title": "Hela: of Mice & Magic",
-   "createdAt": "2026-12-07T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/hela-of-mice-magic.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hela-of-mice-magic.webp",
-   "description": "Developer: Windup Games\nPublisher: Knights Peak Interactive\nGenre: Adventure, Open World, Multiplayer\nRelease: 01/12/2026\nSource: pspkg.com\n\nHela: of Mice & Magic - PS5 - Step into the paws of a brave little mouse in this heartwarming 3D open-world adventure inspired by Scandinavian folklore. Help a kind witch care for her land, alone or together with friends in split-screen or online co-op. Game Features: • Tiny heroes, big adventure: Explore a vast open world from the perspective of a small but agile mouse. • Heal the world: Acts of kindness transform the characters and the land around you. • Play together: Team up with friends in local split-screen or online co-op. • Curiosity first: The world gives you the tools and you decide what to do with them. Keywords: Hela, of Mice & Magic, PS5, Windup Games, Knights Peak, co-op, mouse, Scandinavian folklore, open world",
-   "downloadSource": "https://pspkg.com/ps5/homm-14609.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Hela: of Mice & Magic (size n/a)",
-     "url": "https://pspkg.com/ps5/download-homm-14609.html"
     }
    ]
   },
