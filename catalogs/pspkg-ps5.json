@@ -2,10 +2,95 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2026-12-31T13:22:50Z",
+ "generatedAt": "2026-12-31T19:31:01Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1308,
+ "packageCount": 1311,
  "packages": [
+  {
+   "titleId": "PSPK13889",
+   "title": "Outer Wilds",
+   "createdAt": "2026-09-26T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Outer%20Wilds.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Outer%20Wilds.webp",
+   "description": "Genre: Unique, Adventure, Adventure\nRelease: 2022-09-15\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/ow-13889.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Outer Wilds (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ow-13889.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK15012",
+   "title": "DreamWorks All-Star Kart Racing",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/daskr-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/daskr-1.webp",
+   "description": "Publisher: GameMill Entertainment LLC\nGenre: Racing\nRelease: 03/11/2023\nSource: pspkg.com\n\nDreamWorks All-Star Kart Racing - PS5 - High-speed kart racing with an all-star cast of DreamWorks characters. Race Shrek, Po, Tigress, Puss in Boots, Hiccup, Astrid, Boss Baby and more across 20 tracks inspired by favorite DreamWorks movies. Game Features: • All-Star Cast: 20 iconic DreamWorks characters to choose from, each with their own style. • 20 Karts: Hundreds of parts and accessories let you put your own twist on every kart. • Iconic Locations: Shrek's Swamp, Isle of Berk, Bergen Town and more tracks from the movies. • Trolls Power-Ups: Poppy, Branch and friends host the races and give you power-ups. Keywords: DreamWorks All-Star Kart Racing PS5, kart racing, Shrek, Kung Fu Panda, family racing",
+   "downloadSource": "https://pspkg.com/ps5/daskr-1-15012.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — DreamWorks All-Star Kart Racing (size n/a)",
+     "url": "https://pspkg.com/ps5/download-daskr-1-15012.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14331",
+   "title": "Super Meat Boy 3D",
+   "createdAt": "2026-11-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Super%20Meat%20Boy%203D.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Super%20Meat%20Boy%203D.webp",
+   "description": "Genre: Action\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/smb3-14331.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Super Meat Boy 3D (size n/a)",
+     "url": "https://pspkg.com/ps5/download-smb3-14331.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK15011",
+   "title": "DEMONS' NIGHT FEVER",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/dnf.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/dnf.webp",
+   "description": "Publisher: Arc System Works\nGenre: Strategy, RPG\nRelease: 22/10/2026\nSource: pspkg.com\n\nDEMONS' NIGHT FEVER - PS5 - A stat-raising strategy RPG where the more death you bring, the stronger you become. Help Giga Super Death, the most wicked Devil of all, who was turned into a baby, regain his lost power together with his new disciple Killshiro. Game Features: • Grid-Based Strategy: A new SRPG built on classic grid-based tactics. • Peon Exploitation System: Sacrifice your own allied Peons with Kill Skills to gain the advantage in battle. • Pure Evil Story: The Devil and his disciple set out to crush a false god. Keywords: DEMONS NIGHT FEVER PS5, strategy RPG, SRPG, Arc System Works, tactics",
+   "downloadSource": "https://pspkg.com/ps5/dnf-15011.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — DEMONS' NIGHT FEVER (size n/a)",
+     "url": "https://pspkg.com/ps5/download-dnf-15011.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK15010",
+   "title": "SCHiM",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b36a3a2e1112.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b36a3a2e1112.webp",
+   "description": "Publisher: Extra Nice B.V.\nGenre: Adventure, Platform, Puzzle\nRelease: 18/07/2024\nSource: pspkg.com\n\nSCHiM - PS5 - A game about jumping from shadow to shadow in a lively world. Your schim, the spirit attached to a person, gets separated from him early on, and you must find your way back while helping other characters and schim along the way. Game Features: • Shadow Jumping: Move only through shadows of objects, people and vehicles. • Abstract World: Each level has its own scenery with small interactive stories. • Help Others: Reunite characters with their schim as you travel through the world. Keywords: SCHiM PS5, shadow platformer, puzzle, indie, Extra Nice",
+   "downloadSource": "https://pspkg.com/ps5/s-1-15010.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — SCHiM (size n/a)",
+     "url": "https://pspkg.com/ps5/download-s-1-15010.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA19633",
    "title": "Planet Coaster 2 Deluxe Edition",
@@ -12298,23 +12383,6 @@
    ]
   },
   {
-   "titleId": "PSPK14331",
-   "title": "Super Meat Boy 3D",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Super%20Meat%20Boy%203D.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Super%20Meat%20Boy%203D.webp",
-   "description": "Genre: Action\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/smb3-14331.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Super Meat Boy 3D (size n/a)",
-     "url": "https://pspkg.com/ps5/download-smb3-14331.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK14330",
    "title": "Subnautica",
    "createdAt": "2026-11-24T00:00:00.000Z",
@@ -16102,23 +16170,6 @@
     {
      "name": "PSPKG — Painkiller (size n/a)",
      "url": "https://pspkg.com/ps5/download-p-2-13890.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13889",
-   "title": "Outer Wilds",
-   "createdAt": "2026-09-26T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Outer%20Wilds.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Outer%20Wilds.webp",
-   "description": "Genre: Unique, Adventure, Adventure\nRelease: 2022-09-15\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/ow-13889.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Outer Wilds (size n/a)",
-     "url": "https://pspkg.com/ps5/download-ow-13889.html"
     }
    ]
   },
