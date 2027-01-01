@@ -2,10 +2,282 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2027-01-01T13:55:39Z",
+ "generatedAt": "2027-01-01T20:05:15Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1316,
+ "packageCount": 1325,
  "packages": [
+  {
+   "titleId": "PPSA12460",
+   "title": "Walkabout Mini Golf",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/wmg.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/wmg.webp",
+   "description": "Developer: Mighty Coconut, LLC\nPublisher: Mighty Coconut, LLC\nGenre: Sports, Simulation, Multiplayer\nRelease: 11/05/2023\nSource: pspkg.com\n\nWalkabout Mini Golf - PS5 (PS VR2) - Escape into a fun and beautiful world filled with some of the best mini golf courses in VR. Play alone, meet new players, or challenge your friends in a private game with up to 8 people - with realistic physics that suit hardcore golfers and casual players alike. Game Features: • Unique Courses: 18-hole courses to master — plus a harder Night Mode for every course. • Play Together: Solo, 1v1 online or private rooms — up to 8 players, with cross-play. • Realistic Physics: Putting that feels like the real thing — easy to pick up, hard to master. • Collect and Explore: 188+ hidden custom balls — and treasure hunts that unlock special putters. Keywords: Walkabout Mini Golf PS5, Walkabout Mini Golf FPKG, PS VR2, Mighty Coconut, VR mini golf",
+   "downloadSource": "https://pspkg.com/ps5/wmg-15027.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Walkabout Mini Golf (size n/a)",
+     "url": "https://pspkg.com/ps5/download-wmg-15027.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK15026",
+   "title": "The Dungeon of Naheulbeuk: The Amulet of Chaos",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tdontaoc.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tdontaoc.webp",
+   "description": "Developer: Artefacts Studio S.A.S.\nPublisher: Dear Villagers\nGenre: RPG, Strategy\nRelease: 2021-12-03\nSource: pspkg.com\n\nThe Dungeon of Naheulbeuk: The Amulet of Chaos - PS5 - A turn-based tactical RPG full of humor from Artefacts Studio and Dear Villagers, based on John Lang's parody universe. Lead a clumsy, inexperienced team of unlikely heroes through a dungeon full of chaos. Game Features: • Heroes: Seven classic RPG characters Ranger, Elf, Dwarf, Barbarian, Magician, Ogre and Thief, each with a skill tree. • Battles: Turn-based tactical combat with support moves between team members and an adaptive difficulty. • Enemies: More than 100 monsters plus epic boss battles that need strength and smarts. Keywords: The Dungeon of Naheulbeuk, The Amulet of Chaos, PS5, tactical RPG, Artefacts Studio, Dear Villagers",
+   "downloadSource": "https://pspkg.com/ps5/tdontaoc-15026.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Dungeon of Naheulbeuk: The Amulet of Chaos (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tdontaoc-15026.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA09894",
+   "title": "Unicorn Overlord",
+   "createdAt": "2026-09-03T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Unicorn%20Overlord%20PS5.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Unicorn%20Overlord%20PS5.webp",
+   "description": "Region: HK\nSize: 6.8 GB\nGenre: Tactical RPG\nRelease: 2024\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/uo-7888.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Unicorn Overlord (6.8 GB)",
+     "url": "https://pspkg.com/ps5/download-uo-7888.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA10595",
+   "title": "Tekken 8",
+   "createdAt": "2026-04-12T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b28d24fe24ba.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b28d24fe24ba.webp",
+   "description": "Region: USA\nSize: 151GB\nDeveloper: Bandai Namco Studio Inc – TEKKEN Project Team\nPublisher: Bandai Namco Entertainment America Inc.\nGenre: Fighting\nRelease: January 26, 2024\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/t8-7398.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Tekken 8 (151GB)",
+     "url": "https://pspkg.com/ps5/download-t8-7398.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA98200",
+   "title": "God of War Ascension",
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/gowa.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/gowa.webp",
+   "description": "Developer: Santa Monica Studio\nPublisher: Sony Computer Entertainment\nGenre: Action, Adventure\nRelease: 12/03/2013\nSource: pspkg.com\n\nGod of War Ascension - PS5 - The prequel to the entire God of War series from Santa Monica Studio, originally released on PlayStation 3. Before he became a god, Kratos was a man bound by a blood oath to Ares, the god of war. Follow his path from deception and rage to his fight to break that bond and seek redemption. Game Features: • Origin story: Kratos before the Ghost of Sparta — see how his rage was born after Ares tricked him. • Brutal combat: Blades of Chaos — reworked combat and weapon system against the darkest creatures of Greek mythology. • Puzzles and scale: Huge environments and new puzzles — solve intricate challenges across massive locations. Keywords: God of War Ascension PS5, God of War Ascension PS3 to PS5 port, Kratos, PPSA98200, PS5 FPKG",
+   "downloadSource": "https://pspkg.com/ps5/gowa-15013.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — God of War Ascension (size n/a)",
+     "url": "https://pspkg.com/ps5/download-gowa-15013.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK15025",
+   "title": "Harvest Moon: The Winds of Anthos",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/hmtwoa.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/hmtwoa.webp",
+   "description": "Developer: Natsume, Appci Inc.\nPublisher: Natsume\nGenre: Simulation, RPG\nRelease: 2023-09-26\nSource: pspkg.com\n\nHarvest Moon: The Winds of Anthos - PS5 - A farming adventure from Natsume. Ten years after a volcanic eruption cut the villages of Anthos apart, you find the Harvest Goddess s message in a bottle and set out to revive her, the Harvest Sprites, and reconnect every village. Game Features: • Expando-Farm: Farm anywhere in Anthos from snowy mountains to beautiful beaches. • Animals: Cows, chickens and sheep plus exotic animals and unique pets like wolves and Bengal tigers. • Village life: Contests, festivals and marriage with 5 bachelors and 5 bachelorettes to woo. • Exploration: Seeds, mines and mounts and fast travel with the Harvest Goddess s Warp Statues. Keywords: Harvest Moon The Winds of Anthos, PS5, Natsume, farming, simulation, Anthos",
+   "downloadSource": "https://pspkg.com/ps5/hmtwoa-15025.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Harvest Moon: The Winds of Anthos (size n/a)",
+     "url": "https://pspkg.com/ps5/download-hmtwoa-15025.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK15024",
+   "title": "VARLET",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/v-1.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/v-1.webp",
+   "description": "Developer: FURYU CORP.\nPublisher: FURYU CORP.\nGenre: RPG\nRelease: 2025-08-27\nSource: pspkg.com\n\nVARLET - PS5 - A school-life RPG about self-discovery from FURYU. After transferring to Kousei Academy, the protagonist finds a strange other world called a Glitch hidden inside the school and must fight alongside friends to save the academy. Game Features: • School life: Student Support Services helping classmates with their problems and spending time after school. • Battles: Timeline Command system fight as a supportive Leader or a powerful Ruler. • Triad Stats: Light and Dark Triad your choices shape Morality, Sympathy, Narcissism and more. Keywords: VARLET, PS5, FURYU, school life RPG, Kousei Academy, Glitch, Timeline Command",
+   "downloadSource": "https://pspkg.com/ps5/v-1-15024.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — VARLET (size n/a)",
+     "url": "https://pspkg.com/ps5/download-v-1-15024.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA09865",
+   "title": "Neon White",
+   "createdAt": "2026-12-21T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/nw.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/nw.webp",
+   "description": "Developer: Angel Matrix LLC\nPublisher: Annapurna Interactive\nGenre: Action, Shooter, Platform\nRelease: 2022-12-13\nSource: pspkg.com\n\nNeon White - PS5 - a lightning-fast first-person action game about exterminating demons in Heaven. You are White, an assassin handpicked from Hell to compete with other demon slayers for a chance to live permanently in Heaven, but the other assassins seem strangely familiar. Game Features: • Soul Cards: Attack or move use cards as weapons or discard them for unique movement abilities. • Speedrunning: Best times combine cards cleverly to discover massive shortcuts. • Story: Heaven's mysteries get to know the other assassins and uncover your past life. Keywords: Neon White, Annapurna Interactive, PS5, First-Person, Action, Speedrun, Platformer",
+   "downloadSource": "https://pspkg.com/ps5/nw-14901.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Neon White (size n/a)",
+     "url": "https://pspkg.com/ps5/download-nw-14901.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK15023",
+   "title": "TMNT: Turtles In Time Re-Shelled",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/ttitrs.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ttitrs.webp",
+   "description": "Developer: Ubisoft Singapore\nPublisher: Ubisoft\nGenre: Fighting, Action\nRelease: 2009-09-10\nSource: pspkg.com\n\nTMNT: Turtles In Time Re-Shelled (Unofficial Port) - PS5 - An unofficial PS5 port of the PS3 version of Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled, Ubisoft s 3D remake of the 1991 arcade beat em up. Leonardo, Donatello, Michelangelo and Raphael travel through time to stop Shredder and Krang. Game Features: • 3D remake: Rebuilt graphics of the classic Turtles in Time arcade game. • Four turtles: Each with his own weapon and his own strengths and weaknesses. • Co-op brawling: Up to 4 players fighting the Foot Clan together. • Unofficial port: Fan-made PS5 port of the PS3 version, not an official release. Keywords: TMNT Turtles in Time Re-Shelled, PS5, unofficial port, PS3 to PS5, Ubisoft, beat em up, co-op",
+   "downloadSource": "https://pspkg.com/ps5/ttitrs-15023.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — TMNT: Turtles In Time Re-Shelled (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ttitrs-15023.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK15022",
+   "title": "Earthworm Jim HD",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/ejh.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/ejh.webp",
+   "description": "Developer: Gameloft S.E.\nPublisher: Gameloft S.E.\nGenre: Platform, Action\nRelease: 2010-08-03\nSource: pspkg.com\n\nEarthworm Jim HD (Unofficial Port) - PS5 - An unofficial PS5 port of the PS3 version of Earthworm Jim HD, Gameloft s high-definition remake of the classic 16-bit platformer. Suit up as Jim and take on Psy-Crow, Evil the Cat and Queen Slug-for-a-Butt to save Princess What s-Her-Name. Game Features: • HD remake: Redrawn high-definition graphics of the original game's levels. • Co-op mode: Local and online play for 2-4 players across 15 multiplayer levels. • Classic action: Run, shoot and whip your way through wacky worlds and boss fights. • Unofficial port: Fan-made PS5 port of the PS3 version, not an official release. Keywords: Earthworm Jim HD, PS5, unofficial port, PS3 to PS5, Gameloft, platformer, co-op",
+   "downloadSource": "https://pspkg.com/ps5/ejh-15022.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Earthworm Jim HD (size n/a)",
+     "url": "https://pspkg.com/ps5/download-ejh-15022.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA07789",
+   "title": "Shredders",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/s-20.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/s-20.webp",
+   "description": "Developer: I-Illusions SPRL\nPublisher: I-Illusions SPRL\nGenre: Sports\nRelease: 06/12/2022\nSource: pspkg.com\n\nShredders - PS5 - A love letter to snowboarding, inspired by classic snowboarding films and games. Break into the snowboarding event of the year to win a wildcard entry to an exclusive invitational — master park riding, buttering, rails and massive kickers to earn your place among the pros. Game Features: • Story: sponsored videos with Lisa open the door to a whole new world of pro riders and snowmobiles. • Pro moves: learn from real riders and take your chance at the invitational. • Freedom to ride: parks, rails and huge kickers across the Frozen Wood resort. Keywords: Shredders PS5, Shredders PS5 Folder, PPSA07789, snowboarding game",
+   "downloadSource": "https://pspkg.com/ps5/s-20-15021.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Shredders (size n/a)",
+     "url": "https://pspkg.com/ps5/download-s-20-15021.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA38292",
+   "title": "Metro 2033 Redux",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/m2033r.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/m2033r.webp",
+   "description": "Developer: 4A Games Limited\nPublisher: Deep Silver\nGenre: Shooter, Action, Horror\nRelease: 25/08/2014\nSource: pspkg.com\n\nMetro 2033 Redux - PS5 - In 2013 an apocalyptic event turned the Earth's surface into a poisonous wasteland, and the survivors took refuge deep in the Moscow underground. The year is 2033: as Artyom, raised underground, one fateful event sends you on a desperate mission to the heart of the Metro to warn the remnants of mankind of a terrible threat. Game Features: • Updated for PS5: native PS5 and PS5 Pro support with true 4K at 60 FPS or upscaled 4K at 120 FPS with PSSR. • Better visuals: sharper textures, shadows and lighting plus improved particles, animation and sound. • A desperate journey: from the catacombs to the surface where your actions decide the fate of mankind. Keywords: Metro 2033 Redux PS5, Metro 2033 Enhanced PS5 FPKG, PPSA38292, Metro Redux",
+   "downloadSource": "https://pspkg.com/ps5/m2033r-15020.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Metro 2033 Redux (size n/a)",
+     "url": "https://pspkg.com/ps5/download-m2033r-15020.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA38240",
+   "title": "Metro Last Light Redux",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mllr.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mllr.webp",
+   "description": "Developer: 4A Games Limited\nPublisher: Deep Silver\nGenre: Shooter, Action, Horror\nRelease: 25/08/2014\nSource: pspkg.com\n\nMetro Last Light Redux - PS5 - It is the year 2034. Beneath the ruins of post-apocalyptic Moscow, the remnants of mankind are besieged by deadly threats from outside and within, while the station-cities of the Metro fight for a doomsday device from the military vaults of D6. As Artyom, burdened by guilt but driven by hope, you hold the key to survival. Game Features: • Updated for PS5: native PS5 and PS5 Pro support with true 4K at 60 FPS or upscaled 4K at 120 FPS with PSSR. • Better visuals: sharper textures, shadows and lighting plus improved particles, animation and sound. • Survival horror: mutants in the catacombs and a poisoned world on the surface. Keywords: Metro Last Light Redux PS5, Metro Last Light Enhanced PS5 FPKG, PPSA38240, Metro Redux",
+   "downloadSource": "https://pspkg.com/ps5/mllr-15019.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Metro Last Light Redux (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mllr-15019.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14863",
+   "title": "Monster High Skulltimate Secrets",
+   "createdAt": "2026-12-21T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/mhss.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mhss.webp",
+   "description": "Publisher: Outright Games\nGenre: Adventure\nRelease: 29/10/2024\nSource: pspkg.com\n\nMonster High Skulltimate Secrets - PS5 - It's your first day at Monster High, where strange events are happening and the school needs your help. Game Features: • Your own monster: Create a unique character with skills and scary-chic looks. • Your beasties: Explore with Clawdeen, Draculaura and Frankie and find creeperific clues. • School mystery: Uncover the secret of the doors and the ancient keys. Keywords: Monster High, Skulltimate Secrets, kids, adventure, PS5",
+   "downloadSource": "https://pspkg.com/ps5/mhss-14863.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Monster High Skulltimate Secrets (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mhss-14863.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14861",
+   "title": "DreamWorks Gabby's Dollhouse: Ready to Party",
+   "createdAt": "2026-12-21T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/dgdrtp.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/dgdrtp.webp",
+   "description": "Publisher: Outright Games\nGenre: Adventure, Platform\nRelease: 19/09/2025\nSource: pspkg.com\n\nDreamWorks Gabby s Dollhouse: Ready to Party - PS5 - Throw the greatest party ever with Gabby and Pandy Paws across the magical rooms of the Dollhouse. Game Features: • Magical worlds: From Crafting World to Caturn and Mermaid-lantis. • Play together: Challenges and minigames solo or in local co-op. • Party prep: Find party items and cute outfits to customize Gabby. Keywords: Gabby s Dollhouse, DreamWorks, kids, party, PS5",
+   "downloadSource": "https://pspkg.com/ps5/dgdrtp-14861.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — DreamWorks Gabby's Dollhouse: Ready to Party (size n/a)",
+     "url": "https://pspkg.com/ps5/download-dgdrtp-14861.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14642",
+   "title": "The Legend of Zelda: Tears of the Kingdom",
+   "createdAt": "2026-12-11T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
+   "description": "Publisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 12/05/2023\nSource: pspkg.com\n\nThe Legend of Zelda: Tears of the Kingdom - PS5 (Unofficial Port) - The sequel to Breath of the Wild: decide your own path through the vast landscapes of Hyrule and the mysterious islands floating in the skies above, now running natively on PS5 as an unofficial port. New powers, a bigger adventure: • Ultrahand: Build anything - pick up, move and rotate objects, then attach them to create bridges, vehicles and more. • Fuse: Upgrade your gear - attach objects to your weapon, shield or arrows to boost their power or add new effects. • Ascend & Recall: Bend the rules - pass up through ceilings and cliffs, or reverse an object's movement to ride it back the way it came. • Unofficial port: Native Switch to PS5 port - not an official release. Keywords: The Legend of Zelda, Tears of the Kingdom, TOTK, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
+   "downloadSource": "https://pspkg.com/ps5/tloztotk-14642.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Legend of Zelda: Tears of the Kingdom (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tloztotk-14642.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA04880",
    "title": "Railway Empire 2",
@@ -139,40 +411,6 @@
     {
      "name": "PSPKG — 007 First Light (size n/a)",
      "url": "https://pspkg.com/ps5/download-007fl-13993.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA10595",
-   "title": "Tekken 8",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b28d24fe24ba.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b28d24fe24ba.webp",
-   "description": "Region: USA\nSize: 151GB\nDeveloper: Bandai Namco Studio Inc – TEKKEN Project Team\nPublisher: Bandai Namco Entertainment America Inc.\nGenre: Fighting\nRelease: January 26, 2024\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/t8-7398.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Tekken 8 (151GB)",
-     "url": "https://pspkg.com/ps5/download-t8-7398.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA98200",
-   "title": "God of War Ascension",
-   "createdAt": "2026-12-31T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/gowa.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/gowa.webp",
-   "description": "Developer: Santa Monica Studio\nPublisher: Sony Computer Entertainment\nGenre: Action, Adventure\nRelease: 12/03/2013\nSource: pspkg.com\n\nGod of War Ascension - PS5 - The prequel to the entire God of War series from Santa Monica Studio, originally released on PlayStation 3. Before he became a god, Kratos was a man bound by a blood oath to Ares, the god of war. Follow his path from deception and rage to his fight to break that bond and seek redemption. Game Features: • Origin story: Kratos before the Ghost of Sparta — see how his rage was born after Ares tricked him. • Brutal combat: Blades of Chaos — reworked combat and weapon system against the darkest creatures of Greek mythology. • Puzzles and scale: Huge environments and new puzzles — solve intricate challenges across massive locations. Keywords: God of War Ascension PS5, God of War Ascension PS3 to PS5 port, Kratos, PPSA98200, PS5 FPKG",
-   "downloadSource": "https://pspkg.com/ps5/gowa-15013.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — God of War Ascension (size n/a)",
-     "url": "https://pspkg.com/ps5/download-gowa-15013.html"
     }
    ]
   },
@@ -853,23 +1091,6 @@
     {
      "name": "PSPKG — Crypt Custodian (size n/a)",
      "url": "https://pspkg.com/ps5/download-cc-14989.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14642",
-   "title": "The Legend of Zelda: Tears of the Kingdom",
-   "createdAt": "2026-12-11T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
-   "description": "Publisher: Nintendo\nGenre: Action, Adventure, Open World\nRelease: 12/05/2023\nSource: pspkg.com\n\nThe Legend of Zelda: Tears of the Kingdom - PS5 (Unofficial Port) - The sequel to Breath of the Wild: decide your own path through the vast landscapes of Hyrule and the mysterious islands floating in the skies above, now running natively on PS5 as an unofficial port. New powers, a bigger adventure: • Ultrahand: Build anything - pick up, move and rotate objects, then attach them to create bridges, vehicles and more. • Fuse: Upgrade your gear - attach objects to your weapon, shield or arrows to boost their power or add new effects. • Ascend & Recall: Bend the rules - pass up through ceilings and cliffs, or reverse an object's movement to ride it back the way it came. • Unofficial port: Native Switch to PS5 port - not an official release. Keywords: The Legend of Zelda, Tears of the Kingdom, TOTK, PS5, Unofficial Port, Switch, Nintendo, Link, Hyrule",
-   "downloadSource": "https://pspkg.com/ps5/tloztotk-14642.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — The Legend of Zelda: Tears of the Kingdom (size n/a)",
-     "url": "https://pspkg.com/ps5/download-tloztotk-14642.html"
     }
    ]
   },
@@ -1826,23 +2047,6 @@
    ]
   },
   {
-   "titleId": "PPSA09865",
-   "title": "Neon White",
-   "createdAt": "2026-12-21T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/nw.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/nw.webp",
-   "description": "Developer: Angel Matrix LLC\nPublisher: Annapurna Interactive\nGenre: Action, Shooter, Platform\nRelease: 2022-12-13\nSource: pspkg.com\n\nNeon White - PS5 - a lightning-fast first-person action game about exterminating demons in Heaven. You are White, an assassin handpicked from Hell to compete with other demon slayers for a chance to live permanently in Heaven, but the other assassins seem strangely familiar. Game Features: • Soul Cards: Attack or move use cards as weapons or discard them for unique movement abilities. • Speedrunning: Best times combine cards cleverly to discover massive shortcuts. • Story: Heaven's mysteries get to know the other assassins and uncover your past life. Keywords: Neon White, Annapurna Interactive, PS5, First-Person, Action, Speedrun, Platformer",
-   "downloadSource": "https://pspkg.com/ps5/nw-14901.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Neon White (size n/a)",
-     "url": "https://pspkg.com/ps5/download-nw-14901.html"
-    }
-   ]
-  },
-  {
    "titleId": "PPSA20515",
    "title": "Enotria The Last Song Deluxe Edition",
    "createdAt": "2025-12-08T00:00:00.000Z",
@@ -2438,23 +2642,6 @@
    ]
   },
   {
-   "titleId": "PSPK14863",
-   "title": "Monster High Skulltimate Secrets",
-   "createdAt": "2026-12-21T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/mhss.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/mhss.webp",
-   "description": "Publisher: Outright Games\nGenre: Adventure\nRelease: 29/10/2024\nSource: pspkg.com\n\nMonster High Skulltimate Secrets - PS5 - It's your first day at Monster High, where strange events are happening and the school needs your help. Game Features: • Your own monster: Create a unique character with skills and scary-chic looks. • Your beasties: Explore with Clawdeen, Draculaura and Frankie and find creeperific clues. • School mystery: Uncover the secret of the doors and the ancient keys. Keywords: Monster High, Skulltimate Secrets, kids, adventure, PS5",
-   "downloadSource": "https://pspkg.com/ps5/mhss-14863.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Monster High Skulltimate Secrets (size n/a)",
-     "url": "https://pspkg.com/ps5/download-mhss-14863.html"
-    }
-   ]
-  },
-  {
    "titleId": "PSPK14862",
    "title": "Inspector Gadget - MAD Time Party",
    "createdAt": "2026-12-21T00:00:00.000Z",
@@ -2468,23 +2655,6 @@
     {
      "name": "PSPKG — Inspector Gadget - MAD Time Party (size n/a)",
      "url": "https://pspkg.com/ps5/download-igmtp-14862.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14861",
-   "title": "DreamWorks Gabby's Dollhouse: Ready to Party",
-   "createdAt": "2026-12-21T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/dgdrtp.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/dgdrtp.webp",
-   "description": "Publisher: Outright Games\nGenre: Adventure, Platform\nRelease: 19/09/2025\nSource: pspkg.com\n\nDreamWorks Gabby s Dollhouse: Ready to Party - PS5 - Throw the greatest party ever with Gabby and Pandy Paws across the magical rooms of the Dollhouse. Game Features: • Magical worlds: From Crafting World to Caturn and Mermaid-lantis. • Play together: Challenges and minigames solo or in local co-op. • Party prep: Find party items and cute outfits to customize Gabby. Keywords: Gabby s Dollhouse, DreamWorks, kids, party, PS5",
-   "downloadSource": "https://pspkg.com/ps5/dgdrtp-14861.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — DreamWorks Gabby's Dollhouse: Ready to Party (size n/a)",
-     "url": "https://pspkg.com/ps5/download-dgdrtp-14861.html"
     }
    ]
   },
@@ -10781,23 +10951,6 @@
     {
      "name": "PSPKG — NHL 26 (51 GB)",
      "url": "https://pspkg.com/ps5/download-n26-7886.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PPSA09894",
-   "title": "Unicorn Overlord",
-   "createdAt": "2026-09-03T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Unicorn%20Overlord%20PS5.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Unicorn%20Overlord%20PS5.webp",
-   "description": "Region: HK\nSize: 6.8 GB\nGenre: Tactical RPG\nRelease: 2024\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/uo-7888.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Unicorn Overlord (6.8 GB)",
-     "url": "https://pspkg.com/ps5/download-uo-7888.html"
     }
    ]
   },
