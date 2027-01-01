@@ -2,10 +2,163 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2027-01-01T07:47:15Z",
+ "generatedAt": "2027-01-01T13:55:39Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1312,
+ "packageCount": 1316,
  "packages": [
+  {
+   "titleId": "PPSA04880",
+   "title": "Railway Empire 2",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/re2.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/re2.webp",
+   "description": "Developer: Gaming Minds Studios GmbH\nPublisher: Kalypso media\nGenre: Strategy, Simulation\nRelease: 25/05/2023\nSource: pspkg.com\n\nRailway Empire 2 - PS5 - Take over a small railway company in the early 1800s and turn your steam engines into the workhorses of the economy. Connect cities and companies with an ever-growing network of rail lines, bridges and tunnels, outsmart your rivals and grow into the biggest railway company on the continent during the Industrial Revolution. Game Features: • Huge maps: the whole US and continental Europe on two sprawling maps, plus detailed regional maps. • 60 famous locomotives: freight and passenger trains to drive the economy and the growth of cities. • Smarter building: automatic signals and bigger stations — bridges with more than 4 tracks and stations with up to 8. • Many ways to play: a 5-chapter campaign and 14 scenarios plus Free Play, construction mode and online co-op. Keywords: Railway Empire 2 PS5, Railway Empire 2 PS5 Folder, PPSA04880, railway tycoon strategy",
+   "downloadSource": "https://pspkg.com/ps5/re2-15018.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Railway Empire 2 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-re2-15018.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK13997",
+   "title": "Marvel's Wolverine",
+   "createdAt": "2026-10-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
+   "description": "Developer: Insomniac Games\nPublisher: Sony Interactive Entertainment\nGenre: Action, Adventure, Fighting\nRelease: 15/09/2026\nSource: pspkg.com\n\nMarvel s Wolverine - PS5 - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game from Insomniac Games. A vengeful journey through the world of mutants: • An Original, Gripping Story: Follow Logan three years after leaving his team, as he rejoins Team X in their darkest hour to confront his forgotten past and save mutants from Bolivar Trask. • Brutal, Fast-Paced Combat: Use adamantium claws in fast, fluid close-quarters combat, and evolve with swappable Techniques and Adaptations to eviscerate your enemies with relentless rage. • Global Locations: Travel the world from the frozen Canadian wilderness to the narrow streets of Tokyo and the island nation of Madripoor, in a journey full of thrilling set pieces. • Play as Wolverine: Unleash unbridled fury and unrivaled resilience in a strictly single-player, character-driven…",
+   "downloadSource": "https://pspkg.com/ps5/mw-13997.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Marvel's Wolverine (size n/a)",
+     "url": "https://pspkg.com/ps5/download-mw-13997.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA99201",
+   "title": "Super Mario Bros. Wonder",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/smbw.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/smbw.webp",
+   "description": "Developer: Nintendo EPD\nPublisher: Nintendo\nGenre: Platform, Action\nRelease: 26/03/2026\nSource: pspkg.com\n\nSuper Mario Bros. Wonder - PS5 - The expanded Nintendo Switch 2 Edition of Super Mario Bros. Wonder, now ported to PS5 with the new Meetup in Bellabel Park content. Every course hides its own Wonder Flower — grab it and anything can happen, from moving pipes and tilting ground to singing Piranha Plants and space walks. Game Features: • Wonder Flowers: a surprise in every course — you might even transform into something totally new. • Bellabel Park: 17 local attractions co-op and competitive fun for up to four players. • Play together: 1-4 players on the same console, with friends or family. • Switch 2 Edition: higher frame rate and resolution plus the new Bellabel Park area. Keywords: Super Mario Bros. Wonder PS5, Super Mario Bros. Wonder Switch to PS5 port, PPSA99201, Meetup in Bellabel Park, MJL",
+   "downloadSource": "https://pspkg.com/ps5/smbw-15017.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Super Mario Bros. Wonder (size n/a)",
+     "url": "https://pspkg.com/ps5/download-smbw-15017.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14366",
+   "title": "UFC 6",
+   "createdAt": "2026-11-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/UFC%206.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/UFC%206.webp",
+   "description": "Genre: Sports\nRelease: 2026-06-19\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/u6-14366.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — UFC 6 (size n/a)",
+     "url": "https://pspkg.com/ps5/download-u6-14366.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA01445",
+   "title": "Warhammer: Chaosbane - Slayer Edition",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/wcse.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/wcse.webp",
+   "description": "Developer: Eko Software\nPublisher: NACON SA\nGenre: Action, Adventure, RPG\nRelease: 17/11/2020\nSource: pspkg.com\n\nWarhammer: Chaosbane - Slayer Edition - PS5 - An action RPG hack and slash set in the Warhammer Fantasy world, where war and magic have torn the Old World apart and the hordes of Chaos are rising. Choose a hero from four character classes and fight alone or with up to four players in local or online co-op, wielding some of the most powerful artefacts of the Old World. Game Features: • Four classes: 4 character classes — each with unique gameplay, skills and equipment. • Huge bestiary: more than 70 Chaos monsters plus epic boss battles against the servants of the Chaos Gods. • Built for co-op: solo or up to 4 players locally or online, with classes designed to work together. • High replay value: story, boss rush and endless dungeons for a long run of loot and fights. Keywords: Warhammer Chaosbane Slayer Edition PS5, Warhammer Chaosbane PS5 FPKG, PPSA01445, hack and slash, action RPG",
+   "downloadSource": "https://pspkg.com/ps5/wcse-15016.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Warhammer: Chaosbane - Slayer Edition (size n/a)",
+     "url": "https://pspkg.com/ps5/download-wcse-15016.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA24109",
+   "title": "Sugardew Island",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/si.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/si.webp",
+   "description": "Developer: rokaplay GmbH\nPublisher: Silver Lining Interactive Ltd.\nGenre: Simulation\nRelease: 07/03/2025\nSource: pspkg.com\n\nSugardew Island - PS5 - A cozy farming game inspired by the classic Harvest Moon games, where you run your own farm shop on a quiet island. Care for your animals and crops, sell your goods to the cute Forest Folk and heal the Harmony Tree to bring the island back to life. Game Features: • Farming: plants, fertilizer and fresh produce to stock your shop. • Your farm shop: sell and haggle with the Forest Folk over prices. • Animals and pets: feed, bond and name them and let your pets follow you around. • Harmony Tree quests: fulfil small orders to restore balance and upgrade the island. • Upgrades and friends: better house, barn and tools and friendships or more with the locals. Keywords: Sugardew Island PS5, Sugardew Island PS5 Folder, PPSA24109, cozy farming game",
+   "downloadSource": "https://pspkg.com/ps5/si-15015.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Sugardew Island (size n/a)",
+     "url": "https://pspkg.com/ps5/download-si-15015.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK14181",
+   "title": "Duskfade",
+   "createdAt": "2026-11-24T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/Duskfade.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Duskfade.webp",
+   "description": "Genre: Action\nRelease: 2026-08-13\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/d-7-14181.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Duskfade (size n/a)",
+     "url": "https://pspkg.com/ps5/download-d-7-14181.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PSPK13993",
+   "title": "007 First Light",
+   "createdAt": "2026-09-29T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
+   "description": "Developer: IO Interactive\nPublisher: IO Interactive, Amazon MGM Studios\nGenre: Action, Adventure\nRelease: 27/05/2026\nSource: pspkg.com\n\n007 First Light - PS5 - Discover the origin story of the world s most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behind HITMAN. Earn the Number. Become the legend: • A Reimagined Origin: Follow a young, resourceful, and sometimes reckless James Bond as he earns his place in MI6 s newly revived Double 0 program, uncovering the events that forge a legend. • Your Approach, Your Mission: Go silent or go loud — fight with fists or firepower, use high-tech gadgets to infiltrate, or bluff your way past guards. Every mission offers complete freedom in how you execute it. • A Cinematic Espionage Adventure: Embark on missions across breathtaking locations , drive iconic vehicles, and pursue a rogue agent who is always one step ahead in a globe-trotting campaign. • Replayable Stealth Action: Test your skills and replay favorite missions with additional…",
+   "downloadSource": "https://pspkg.com/ps5/007fl-13993.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — 007 First Light (size n/a)",
+     "url": "https://pspkg.com/ps5/download-007fl-13993.html"
+    }
+   ]
+  },
+  {
+   "titleId": "PPSA10595",
+   "title": "Tekken 8",
+   "createdAt": "2026-04-12T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/6b28d24fe24ba.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b28d24fe24ba.webp",
+   "description": "Region: USA\nSize: 151GB\nDeveloper: Bandai Namco Studio Inc – TEKKEN Project Team\nPublisher: Bandai Namco Entertainment America Inc.\nGenre: Fighting\nRelease: January 26, 2024\nSource: pspkg.com",
+   "downloadSource": "https://pspkg.com/ps5/t8-7398.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Tekken 8 (151GB)",
+     "url": "https://pspkg.com/ps5/download-t8-7398.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA98200",
    "title": "God of War Ascension",
@@ -1074,40 +1227,6 @@
     {
      "name": "PSPKG — Mortal Kombat 1 (77GB)",
      "url": "https://pspkg.com/ps5/download-mk1-7260.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13993",
-   "title": "007 First Light",
-   "createdAt": "2026-09-29T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
-   "description": "Developer: IO Interactive\nPublisher: IO Interactive, Amazon MGM Studios\nGenre: Action, Adventure\nRelease: 27/05/2026\nSource: pspkg.com\n\n007 First Light - PS5 - Discover the origin story of the world s most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behind HITMAN. Earn the Number. Become the legend: • A Reimagined Origin: Follow a young, resourceful, and sometimes reckless James Bond as he earns his place in MI6 s newly revived Double 0 program, uncovering the events that forge a legend. • Your Approach, Your Mission: Go silent or go loud — fight with fists or firepower, use high-tech gadgets to infiltrate, or bluff your way past guards. Every mission offers complete freedom in how you execute it. • A Cinematic Espionage Adventure: Embark on missions across breathtaking locations , drive iconic vehicles, and pursue a rogue agent who is always one step ahead in a globe-trotting campaign. • Replayable Stealth Action: Test your skills and replay favorite missions with additional…",
-   "downloadSource": "https://pspkg.com/ps5/007fl-13993.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — 007 First Light (size n/a)",
-     "url": "https://pspkg.com/ps5/download-007fl-13993.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK13997",
-   "title": "Marvel's Wolverine",
-   "createdAt": "2026-10-01T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
-   "description": "Developer: Insomniac Games\nPublisher: Sony Interactive Entertainment\nGenre: Action, Adventure, Fighting\nRelease: 15/09/2026\nSource: pspkg.com\n\nMarvel s Wolverine - PS5 - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game from Insomniac Games. A vengeful journey through the world of mutants: • An Original, Gripping Story: Follow Logan three years after leaving his team, as he rejoins Team X in their darkest hour to confront his forgotten past and save mutants from Bolivar Trask. • Brutal, Fast-Paced Combat: Use adamantium claws in fast, fluid close-quarters combat, and evolve with swappable Techniques and Adaptations to eviscerate your enemies with relentless rage. • Global Locations: Travel the world from the frozen Canadian wilderness to the narrow streets of Tokyo and the island nation of Madripoor, in a journey full of thrilling set pieces. • Play as Wolverine: Unleash unbridled fury and unrivaled resilience in a strictly single-player, character-driven…",
-   "downloadSource": "https://pspkg.com/ps5/mw-13997.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Marvel's Wolverine (size n/a)",
-     "url": "https://pspkg.com/ps5/download-mw-13997.html"
     }
    ]
   },
@@ -5698,23 +5817,6 @@
     {
      "name": "PSPKG — Valor Mortis (size n/a)",
      "url": "https://pspkg.com/ps5/download-vm-14371.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14366",
-   "title": "UFC 6",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/UFC%206.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/UFC%206.webp",
-   "description": "Genre: Sports\nRelease: 2026-06-19\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/u6-14366.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — UFC 6 (size n/a)",
-     "url": "https://pspkg.com/ps5/download-u6-14366.html"
     }
    ]
   },
@@ -14933,23 +15035,6 @@
    ]
   },
   {
-   "titleId": "PPSA10595",
-   "title": "Tekken 8",
-   "createdAt": "2026-04-12T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/6b28d24fe24ba.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/6b28d24fe24ba.webp",
-   "description": "Region: USA\nSize: 151GB\nDeveloper: Bandai Namco Studio Inc – TEKKEN Project Team\nPublisher: Bandai Namco Entertainment America Inc.\nGenre: Fighting\nRelease: January 26, 2024\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/t8-7398.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Tekken 8 (151GB)",
-     "url": "https://pspkg.com/ps5/download-t8-7398.html"
-    }
-   ]
-  },
-  {
    "titleId": "PPSA03061",
    "title": "Void tRrLM();++ //Void Terrarium++",
    "createdAt": "2026-04-12T00:00:00.000Z",
@@ -15796,23 +15881,6 @@
     {
      "name": "PSPKG — eBaseball PRO SPIRIT 2026 (size n/a)",
      "url": "https://pspkg.com/ps5/download-eps2026-14184.html"
-    }
-   ]
-  },
-  {
-   "titleId": "PSPK14181",
-   "title": "Duskfade",
-   "createdAt": "2026-11-24T00:00:00.000Z",
-   "version": "",
-   "category": "game",
-   "posterUrl": "https://img.pspkg.com/ps5/image/Duskfade.webp",
-   "originalPosterUrl": "https://img.pspkg.com/ps5/image/Duskfade.webp",
-   "description": "Genre: Action\nRelease: 2026-08-13\nSource: pspkg.com",
-   "downloadSource": "https://pspkg.com/ps5/d-7-14181.html",
-   "downloadLinks": [
-    {
-     "name": "PSPKG — Duskfade (size n/a)",
-     "url": "https://pspkg.com/ps5/download-d-7-14181.html"
     }
    ]
   },
