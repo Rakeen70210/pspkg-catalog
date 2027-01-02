@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2027-01-02T02:13:27Z",
+ "generatedAt": "2027-01-02T08:21:27Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1326,
+ "packageCount": 1327,
  "packages": [
+  {
+   "titleId": "PPSA13292",
+   "title": "Galaxy Kart VR",
+   "createdAt": "2027-01-02T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/gkv.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/gkv.webp",
+   "description": "Developer: VRMonkey\nPublisher: VRMonkey\nGenre: Racing, Multiplayer\nRelease: 24/03/2023\nSource: pspkg.com\n\nGalaxy Kart VR - PS5 - An arcade kart racer for PlayStation VR2 from VRMonkey, built around combat and each driver's own skill. Across a galaxy full of wild racers, a huge championship decides who is the best driver of all — grab power-ups with your own hands and blast your rivals off the track. Game Features: • Space Racing: 18 unique courses and 6 tournaments across the galaxy. • Unique Racers: Characters with their own special skills — pick your driver and master their ability. • Hands-On Power-Ups: 9 power-ups grabbed and used with your hands in true VR style. • Multiplayer: Crossplay online races for up to 6 players with voice chat. Keywords: Galaxy Kart VR PS5, Galaxy Kart PS VR2, VRMonkey, VR kart racing, PPSA13292",
+   "downloadSource": "https://pspkg.com/ps5/gkv-15029.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — Galaxy Kart VR (size n/a)",
+     "url": "https://pspkg.com/ps5/download-gkv-15029.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA05004",
    "title": "The Outlast Trials",
