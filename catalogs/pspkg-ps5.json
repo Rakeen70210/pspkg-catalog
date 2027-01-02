@@ -2,10 +2,27 @@
  "name": "PSPKG PS5",
  "description": "PS5 games catalog generated from pspkg.com/ps5/",
  "version": 1,
- "generatedAt": "2027-01-01T20:05:15Z",
+ "generatedAt": "2027-01-02T02:13:27Z",
  "source": "https://pspkg.com/ps5/",
- "packageCount": 1325,
+ "packageCount": 1326,
  "packages": [
+  {
+   "titleId": "PPSA05004",
+   "title": "The Outlast Trials",
+   "createdAt": "2027-01-01T00:00:00.000Z",
+   "version": "",
+   "category": "game",
+   "posterUrl": "https://img.pspkg.com/ps5/image/tot.webp",
+   "originalPosterUrl": "https://img.pspkg.com/ps5/image/tot.webp",
+   "description": "Developer: Red Barrels\nPublisher: Red Barrels\nGenre: Horror, Stealth, Survival, Multiplayer\nRelease: 05/03/2024\nSource: pspkg.com\n\nThe Outlast Trials - PS5 - Red Barrels invites you to experience mind-numbing terror, this time with friends. Set during the Cold War, you are a test subject trapped in a Murkoff facility. Go through the trials alone or in a team - if you survive long enough and complete the therapy, Murkoff will let you leave... but will you be the same? Game Features: • Co-op Horror: Play solo or with up to 4 players — survive the trials together. • Deadly Trials: Brutal experiments and twisted enemies — sneak, hide and outsmart them. • Prime Assets: Powerful adversaries — face Murkoff's most dangerous creations. • Grow Stronger: Upgrade your Rig and skills — to last longer in each trial. Keywords: The Outlast Trials PS5, The Outlast Trials Folder, Red Barrels, co-op horror, Murkoff",
+   "downloadSource": "https://pspkg.com/ps5/tot-15028.html",
+   "downloadLinks": [
+    {
+     "name": "PSPKG — The Outlast Trials (size n/a)",
+     "url": "https://pspkg.com/ps5/download-tot-15028.html"
+    }
+   ]
+  },
   {
    "titleId": "PPSA12460",
    "title": "Walkabout Mini Golf",
